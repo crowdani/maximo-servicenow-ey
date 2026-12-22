@@ -1,0 +1,21 @@
+{
+  "member": [
+    {
+      "status_description": "Active",
+      "laborcraftrate": [
+        {
+          "localref": "{{BASE}}/api/os/mxapilabor/_TlIwMDAxL05XUkFJTA--/laborcraftrate/0-4",
+          "rate": 0.0,
+          "craft": "TRK"
+        }
+      ],
+      "href": "{{BASE}}/api/os/mxapilabor/_TlIwMDAxL05XUkFJTA--",
+      "orgid": "NWRAIL",
+      "laborcode": "NR0001",
+      "status": "ACTIVE"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "call": "POST changeStatus on a work order",
+  "purpose": "Lifecycle: WAPPR -> APPR (approve) -> INPRG (start) -> COMP (complete) -> CLOSE. Also DEFERRED (stop) and CAN (cancel).",
+  "used_by_app": "rr.create_plan, wo_start, wo_complete, close_event, wo_exception",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "status",
+      "x-method-override": "PATCH"
+    },
+    "query": {
+      "lean": "1",
+      "action": "wsmethod:changeStatus"
+    },
+    "body": {
+      "status": "APPR",
+      "memo": "Approved by planner Sam Patel"
+    }
+  },
+  "response": {
+    "status": 204,
+    "source": "SHAPE: 204 No Content"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "WO href id",
+        "source": "workorder/07 Location, or GET wonum with oslc.select=href"
+      },
+      "status": {
+        "is": "target",
+        "allowed": "APPR | INPRG | COMP | CLOSE | DEFERRED | CAN",
+        "payload_for_each": "same body, change status + memo"
+      },
+      "memo": {
+        "limit": "50 characters"
+      }
+    },
+    "notes": [
+      "Other bodies used: {\"status\":\"INPRG\",\"memo\":\"Started by Jordan Reyes\"}, {\"status\":\"COMP\",\"memo\":\"Completed; signed off by ...\"}, {\"status\":\"CLOSE\",\"memo\":\"Closure gate passed\"}, {\"status\":\"DEFERRED\",\"memo\":\"Stopped by ...\"}.",
+      "Start only from APPR (or resume from DEFERRED). Close only after COMP."
+    ]
+  }
+}

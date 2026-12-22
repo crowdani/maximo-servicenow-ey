@@ -1,0 +1,46 @@
+{
+  "call": "GET service requests for an event",
+  "purpose": "SRs raised from an incident (inspection / intervention / TSR).",
+  "used_by_app": "rr.event_bundle",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapisr",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "origrecordid=\"1032\" and origrecordclass=\"INCIDENT\" and class=\"SR\"",
+      "oslc.select": "ticketid,description,status,reportdate,reportedby",
+      "oslc.pageSize": "100",
+      "oslc.orderBy": "-reportdate"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "reportdate": "2026-12-21T17:41:42+00:00",
+        "description": "RR-PROPOSAL: heat resilience regime change (1 levers)",
+        "reportedby": "RCHEN",
+        "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzMw--",
+        "ticketid": "1033",
+        "status": "CLOSED"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid + origrecordclass": {
+        "is": "owning incident",
+        "links_to": "incident.ticketid"
+      },
+      "ticketid": {
+        "is": "SR number"
+      }
+    }
+  }
+}

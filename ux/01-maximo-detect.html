@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>1 · Maximo – Early warning & evidence assembly</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top mx"><div class="logo">IBM <b>Maximo</b> Monitor · Predict</div><div class="search">Search assets, alerts, sites…</div><div class="sp"></div><div class="user">Automated agent · Risk Correlation Service <span class="avatar" style="background:#78a9ff;color:#161616">M</span></div></div>
+<div class="persona"><span class="pill">PERSONA 1 · Detect</span><span class="name">Maximo</span><span class="role">Early warning and evidence assembly (system persona – no manual input required)</span><span class="quote">“I see the risk early”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>Heat-stress risk: Track Section TS-1142 (Up Main, 41+200 – 41+950)</h1><div class="sub">Correlated 14 minutes ago · Threshold breach forecast in 38 h · Event <b>EVT-2041</b> raised</div></div>
+<div class="actions"><span class="btn">View raw feeds</span><span class="btn primary">Open ServiceNow event</span></div></div>
+
+<div class="c12 kpis">
+ <div class="kpi risk"><div class="v">87</div><div class="l">Composite risk score (0–100)</div></div>
+ <div class="kpi warn"><div class="v">38 h</div><div class="l">Time to threshold breach</div></div>
+ <div class="kpi"><div class="v">82%</div><div class="l">Evidence confidence</div></div>
+ <div class="kpi"><div class="v">5 / 5</div><div class="l">Evidence sources correlated</div></div>
+ <div class="kpi ok"><div class="v">0</div><div class="l">Duplicate alerts suppressed → 11</div></div>
+</div>
+
+<div class="c8 card"><h3>Evidence assembled from five sources</h3>
+<table><tr><th>Source</th><th>Signal</th><th>Finding</th><th>Weight</th></tr>
+<tr><td><b>Weather forecast</b></td><td>Rail temp forecast (°C)</td><td>Peaks 53 °C on Thu 14:00 — above 48 °C stress-free limit</td><td><div class="bar risk"><i style="width:90%"></i></div></td></tr>
+<tr><td><b>Telemetry</b></td><td>Track sensor TS-1142-S3</td><td>Lateral movement +2.1 mm over 6 h; rail temp rising 1.4 °C/h</td><td><div class="bar risk"><i style="width:78%"></i></div></td></tr>
+<tr><td><b>Asset condition</b></td><td>Last geometry run / defects</td><td>Ballast shortfall at 41+620; buckling history 2019</td><td><div class="bar risk"><i style="width:85%"></i></div></td></tr>
+<tr><td><b>Planned work</b></td><td>Maximo schedule</td><td>Tamping WO-88231 scheduled Fri — after breach window</td><td><div class="bar warn"><i style="width:55%"></i></div></td></tr>
+<tr><td><b>Access</b></td><td>Possession plan</td><td>Line block LB-0412 available Wed 01:00–05:00</td><td><div class="bar ok"><i style="width:40%"></i></div></td></tr></table></div>
+
+<div class="c4 card"><h3>Forecast vs threshold</h3>
+<svg viewBox="0 0 300 170" width="100%"><rect x="30" y="10" width="260" height="130" fill="#fafbfc" stroke="#dfe3e8"/>
+<line x1="30" y1="55" x2="290" y2="55" stroke="#da1e28" stroke-dasharray="5 4"/><text x="34" y="51" font-size="10" fill="#da1e28">48 °C limit</text>
+<polyline fill="none" stroke="#0f62fe" stroke-width="3" points="30,120 70,112 110,96 150,70 190,42 230,30 270,50 290,70"/>
+<polyline fill="none" stroke="#8d96a0" stroke-width="2" stroke-dasharray="3 3" points="30,122 70,115 110,100"/>
+<circle cx="190" cy="42" r="5" fill="#da1e28"/><text x="140" y="30" font-size="10" fill="#da1e28">53 °C peak</text>
+<text x="30" y="156" font-size="10" fill="#5b6672">Now</text><text x="150" y="156" font-size="10" fill="#5b6672">+24 h</text><text x="250" y="156" font-size="10" fill="#5b6672">+48 h</text></svg>
+<div class="small muted">Blue = forecast · grey dashed = measured</div></div>
+
+<div class="c6 card"><h3>Escalation rule check <span class="tag t-ok">PASSED</span></h3>
+<div class="chk on"><i>✓</i>Risk score ≥ 70 (87)</div>
+<div class="chk on"><i>✓</i>Vulnerable asset + forecast intersect</div>
+<div class="chk on"><i>✓</i>No existing open event for TS-1142</div>
+<div class="chk on"><i>✓</i>Planned work does not already mitigate</div>
+<div class="chk on"><i>✓</i>Lead time ≥ minimum action window (24 h)</div>
+<div class="auto" style="margin-top:10px"><b>Governed automation:</b> only contextualised, meaningful risk is escalated. Low-score signals are logged, not alerted.</div></div>
+
+<div class="c6 card"><h3>Alert payload sent to ServiceNow <span class="sys"><span class="mx">MAXIMO</span>→<span class="sn">SN</span></span></h3>
+<dl class="kv"><dt>Asset</dt><dd>TS-1142 · Continuous welded rail</dd><dt>Event type</dt><dd>Heat-induced buckling risk</dd><dt>Recommended action</dt><dd>Inspect + intervene + consider TSR</dd><dt>Evidence pack</dt><dd>5 sources · 14 attachments</dd><dt>Routed to</dt><dd>Alex – Track Maintenance Engineer</dd><dt>Correlation ID</dt><dd>CORR-7F31-2041</dd></dl>
+<div style="margin-top:12px"><span class="btn primary">Sent · acknowledged by ServiceNow</span></div></div>
+</div>
+<div class="footnav"><a href="index.html">⌂ Journey</a> · Next → <a href="02-alex-judge.html">2 Alex · Judge</a></div>
+</div></body></html>

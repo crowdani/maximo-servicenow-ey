@@ -1,0 +1,20 @@
+[
+  {
+    "assetnum": "TS-1142-S3",
+    "siteid": "WALES",
+    "assetmeter": [
+      {
+        "metername": "LATMOVE",
+        "active": true,
+        "avgcalcmethod": "ALL",
+        "linearassetmeterid": 0
+      },
+      {
+        "metername": "RAILTEMP",
+        "active": true,
+        "avgcalcmethod": "ALL",
+        "linearassetmeterid": 0
+      }
+    ]
+  }
+]

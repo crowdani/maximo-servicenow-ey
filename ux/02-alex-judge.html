@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>2 · Alex – Engineering judgement</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top"><div class="logo">ServiceNow <b>●</b> Rail Resilience Workspace</div><div class="search">Search events, assets, requests…</div><div class="sp"></div><div class="user">Alex Moreno <span class="avatar">AM</span></div></div>
+<div class="persona"><span class="pill">PERSONA 2 · Judge</span><span class="name">Alex</span><span class="role">Track Maintenance Engineer – accountable engineering judgement</span><span class="quote">“I decide what the evidence means”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>EVT-2041 · Heat buckling risk – TS-1142</h1><div class="sub">Assigned to you · SLA: decision due in 4 h · <span class="tag t-risk">HIGH</span> <span class="tag t-warn">AWAITING ENGINEERING DECISION</span></div></div>
+<div class="actions"><span class="btn">Open in Maximo</span><span class="btn">Ask Sam for options</span></div></div>
+
+<div class="c8 card"><div class="tabs"><span class="on">Evidence</span><span>Asset history</span><span>Local knowledge</span><span>Audit trail</span></div>
+<div class="kpis" style="margin-bottom:12px">
+<div class="kpi risk"><div class="v">87</div><div class="l">Risk score</div></div>
+<div class="kpi warn"><div class="v">38 h</div><div class="l">Time available to act</div></div>
+<div class="kpi"><div class="v">82%</div><div class="l">Confidence <span class="tag t-warn">1 gap</span></div></div></div>
+<h3>Rail temperature forecast and sensor readings</h3>
+<svg viewBox="0 0 560 150" width="100%"><rect x="30" y="8" width="520" height="116" fill="#fafbfc" stroke="#dfe3e8"/><line x1="30" y1="44" x2="550" y2="44" stroke="#da1e28" stroke-dasharray="5 4"/>
+<text x="36" y="40" font-size="10" fill="#da1e28">Stress-free limit 48 °C</text>
+<polyline fill="none" stroke="#0f62fe" stroke-width="3" points="30,100 120,92 210,76 300,50 390,30 480,40 550,62"/>
+<polyline fill="none" stroke="#6929c4" stroke-width="2" points="30,104 100,98 170,86"/>
+<text x="36" y="142" font-size="10" fill="#5b6672">Now</text><text x="280" y="142" font-size="10" fill="#5b6672">+24 h</text><text x="500" y="142" font-size="10" fill="#5b6672">+48 h</text></svg>
+<h3 style="margin-top:12px">Data validation</h3>
+<div class="chk on"><i>✓</i>Sensor S3 calibration in date (checked 12 d ago)</div>
+<div class="chk on"><i>✓</i>Forecast model agreement: 4 of 5 models above limit</div>
+<div class="chk off"><i>!</i>Ballast profile at 41+620 not inspected since March <span class="tag t-warn">GAP → request inspection</span></div>
+<h3 style="margin-top:12px">Local knowledge</h3>
+<div class="field"><div class="input" style="min-height:48px">Cutting faces south – sustains higher rail temps than forecast grid. Prior buckle 2019 at 41+640.</div></div></div>
+
+<div class="c4"><div class="decision"><h3>Engineering decision</h3>
+<div class="choices"><span class="choice on">Escalate</span><span class="choice">Hold</span><span class="choice">Downgrade</span><span class="choice">Monitor</span></div>
+<div class="field"><label>Rationale (required – recorded in audit trail)</label><textarea class="input">Local ballast shortfall + south-facing cutting raises exposure above model. Act within window.</textarea></div>
+<div class="field"><label>Certainty</label><div class="bar warn"><i style="width:82%"></i></div></div>
+<div class="field"><label>Requests to raise (creates Maximo requests)</label>
+<div class="chk on"><i>✓</i>Inspection – 41+500–41+800 (within 12 h)</div>
+<div class="chk on"><i>✓</i>Intervention – ballast top-up & de-stress check</div>
+<div class="chk on"><i>✓</i>Temporary Speed Restriction – 20 mph (proposed)</div></div>
+<span class="btn primary block">Submit decision & requests</span></div>
+<div class="auto" style="margin-top:12px"><b>Automation:</b> on submit, ServiceNow records rationale, creates Maximo SRs for inspection & intervention and routes to Sam – no re-keying.</div></div>
+</div>
+<div class="footnav"><a href="01-maximo-detect.html">← 1 Maximo</a> · <a href="index.html">⌂ Journey</a> · <a href="03-sam-plan.html">3 Sam · Plan →</a></div>
+</div></body></html>

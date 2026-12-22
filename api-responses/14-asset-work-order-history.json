@@ -1,0 +1,63 @@
+{
+  "member": [
+    {
+      "description": "Heat-risk response - 9001040992 (1035)",
+      "jpnum": "JP-CWR-04",
+      "origrecordid": "1035",
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-",
+      "status_description": "Approved",
+      "wopriority": 1,
+      "worktype": "EM",
+      "wonum": "19288",
+      "schedfinish": "2026-12-22T05:00:00+00:00",
+      "schedstart": "2026-12-22T01:00:00+00:00",
+      "origrecordclass": "INCIDENT",
+      "status": "APPR"
+    },
+    {
+      "actstart": "2026-12-21T17:39:43+00:00",
+      "description": "Heat-risk response - 9001040992 (1032)",
+      "jpnum": "JP-CWR-04",
+      "origrecordid": "1032",
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-",
+      "status_description": "Closed",
+      "wopriority": 1,
+      "worktype": "EM",
+      "wonum": "19281",
+      "schedfinish": "2026-12-22T03:39:13+00:00",
+      "schedstart": "2026-12-21T23:39:13+00:00",
+      "actfinish": "2026-12-21T17:41:13+00:00",
+      "origrecordclass": "INCIDENT",
+      "status": "CLOSE"
+    },
+    {
+      "actstart": "2026-08-23T01:00:00+00:00",
+      "description": "Completed inspection 9001040992 ELR SWM2",
+      "jpnum": "JP-TRK-VIS",
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvV08tOTAwMTA0MDk5Mi1I",
+      "status_description": "Closed",
+      "wopriority": 1,
+      "worktype": "PM",
+      "wonum": "WO-9001040992-H",
+      "schedfinish": "2026-08-23T05:00:00+00:00",
+      "schedstart": "2026-08-23T01:00:00+00:00",
+      "actfinish": "2026-08-23T05:00:00+00:00",
+      "status": "CLOSE"
+    },
+    {
+      "description": "Main line inspection 9001040992 ELR SWM2",
+      "jpnum": "JP-TRK-VIS",
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvV08tOTAwMTA0MDk5Mi1J",
+      "status_description": "Waiting on approval",
+      "wopriority": 1,
+      "worktype": "PM",
+      "wonum": "WO-9001040992-I",
+      "schedfinish": "2027-01-27T05:00:00+00:00",
+      "schedstart": "2027-01-27T01:00:00+00:00",
+      "status": "WAPPR"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 4
+  }
+}

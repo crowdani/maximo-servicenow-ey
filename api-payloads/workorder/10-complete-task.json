@@ -1,0 +1,44 @@
+{
+  "call": "POST changeStatus COMP on a task",
+  "purpose": "Tick off one job-plan step.",
+  "used_by_app": "rr.wo_task",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODk-",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "status",
+      "x-method-override": "PATCH"
+    },
+    "query": {
+      "lean": "1",
+      "action": "wsmethod:changeStatus"
+    },
+    "body": {
+      "status": "COMP",
+      "memo": "Step completed by Jordan Reyes"
+    }
+  },
+  "response": {
+    "status": 204,
+    "source": "SHAPE: 204 No Content"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "TASK href id",
+        "decode": "base64('WALES/<task wonum>')",
+        "source": "workorder/03 `href` of the task with the wanted `taskid`"
+      },
+      "parent WO must be INPRG": {
+        "is": "precondition"
+      }
+    },
+    "notes": [
+      "Do not PATCH job-plan task rows themselves; only change status on the task WORK ORDER record."
+    ]
+  }
+}

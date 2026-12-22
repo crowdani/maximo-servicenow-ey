@@ -1,0 +1,68 @@
+[
+  {
+    "laborcode": "AMORENO",
+    "personid": "AMORENO",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE",
+    "laborcraftrate": [
+      {
+        "craft": "TRK",
+        "defaultcraft": true,
+        "inherit": false,
+        "rate": 0.0
+      }
+    ]
+  },
+  {
+    "laborcode": "SPATEL",
+    "personid": "SPATEL",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE",
+    "laborcraftrate": [
+      {
+        "craft": "GEN",
+        "defaultcraft": true,
+        "inherit": false,
+        "rate": 0.0
+      }
+    ]
+  },
+  {
+    "laborcode": "JREYES",
+    "personid": "JREYES",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE",
+    "laborcraftrate": [
+      {
+        "craft": "TRK",
+        "defaultcraft": true,
+        "inherit": false,
+        "rate": 0.0
+      }
+    ]
+  },
+  {
+    "laborcode": "MELLIS",
+    "personid": "MELLIS",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE"
+  },
+  {
+    "laborcode": "RCHEN",
+    "personid": "RCHEN",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE"
+  },
+  {
+    "laborcode": "TBROOKS",
+    "personid": "TBROOKS",
+    "orgid": "NWRAIL",
+    "worksite": "WALES",
+    "status": "ACTIVE"
+  }
+]

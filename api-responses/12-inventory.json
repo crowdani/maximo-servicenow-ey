@@ -1,0 +1,25 @@
+{
+  "member": [
+    {
+      "invbalances": [
+        {
+          "localref": "{{BASE}}/api/os/mxapiinventory/_QkFMTEFTVC1UL05SSVRFTVMvU1RSLUNXTUJBQ0gvV0FMRVM-/invbalances/0-2",
+          "physcnt": 45.8,
+          "curbal": 31.8,
+          "binnum": "A1"
+        }
+      ],
+      "avblbalance": 31.8,
+      "orgid": "NWRAIL",
+      "issueunit": "TONNE",
+      "itemnum": "BALLAST-T",
+      "siteid": "WALES",
+      "curbaltotal": 31.8,
+      "location": "STR-CWMBACH",
+      "href": "{{BASE}}/api/os/mxapiinventory/_QkFMTEFTVC1UL05SSVRFTVMvU1RSLUNXTUJBQ0gvV0FMRVM-"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

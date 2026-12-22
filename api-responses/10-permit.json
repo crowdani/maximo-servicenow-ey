@@ -1,0 +1,51 @@
+{
+  "member": [
+    {
+      "status_description": "Issued",
+      "description": "Line block for 9001040992 (scenario)",
+      "permitvalidity": 4,
+      "orgid": "NWRAIL",
+      "permitunits_description": "Hours",
+      "permitunits": "HOURS",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "plusgperworkiss": [
+        {
+          "plusgpermitworkid": 99,
+          "comments": "Issued - scenario",
+          "localref": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-/plusgperworkiss/0-41",
+          "issuspend": false,
+          "finishdate": "2026-12-21T22:08:10+00:00",
+          "issuenum": 1,
+          "plusgperworkissid": 41,
+          "startdate": "2026-12-21T18:08:10+00:00",
+          "extnum": 0,
+          "signoffdate": "2026-12-21T18:08:10+00:00",
+          "shiftchange": false,
+          "isaccepted": false,
+          "personid": "CROW",
+          "issued": true,
+          "isextension": false
+        }
+      ],
+      "href": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-",
+      "permitworknum": "1006",
+      "plusgperworkappr": [
+        {
+          "approved": true,
+          "plusgpermitworkid": 99,
+          "comments": "Approved - scenario",
+          "signoffdate": "2026-12-21T18:08:10+00:00",
+          "localref": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-/plusgperworkappr/0-61",
+          "plusgperworkapprid": 61,
+          "personid": "CROW",
+          "extnum": 0
+        }
+      ],
+      "status": "ISSUED"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

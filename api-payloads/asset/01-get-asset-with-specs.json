@@ -1,0 +1,74 @@
+{
+  "call": "GET asset (mxapiasset) with its specifications",
+  "purpose": "Everything the screens need to know about a track section: status, location, health and the heat limit / prediction held as specifications.",
+  "used_by_app": "rr.asset_info",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiasset",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "assetnum=\"9001040992\" and siteid=\"WALES\"",
+      "oslc.select": "assetnum,description,location,assethealth,status,priority,classstructureid,description_longdescription,assetspec{assetattrid,numvalue,alnvalue}",
+      "oslc.pageSize": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "description_longdescription": "ELR SWM2, track ID 1100 (UP MAIN FAST).\nMileage 170.1184 to 171.1077 (miles.yards).\nOwnership: Network Rail 100%.\nSource: NWR Track Model 20261123, ASSET_ID 9001040992 version 21.\nContains Ordnance Survey data (c) Crown copyright and database rights 2026 OS AC0000849662. Information only, not for safety-critical decisions.\n\nMAINTENANCE PROFILE (ILLUSTRATIVE DEMO DATA)\nType: Main line (Up main fast); ownership group NR.\nLine speed 90 mph; 56E1 rail on concrete mono-block sleepers; continuous welded rail, stress-free 27 C, heat limit 48 C.\nRoutine inspection every 4 weeks (job plan JP-TRK-VIS);  ...[trimmed]",
+        "classstructureid": "2338",
+        "description": "48.0 degC, 53.0|0.966|2026-12-22|12|scenario, Main line, Up main fast, 1100, SWM2, 170.1184 to 171.1",
+        "priority": 1,
+        "assethealth": 100.0,
+        "assetnum": "9001040992",
+        "assetspec": [
+          {
+            "assetattrid": "RRMAXTEMP",
+            "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--/assetspecclass/0-3084",
+            "numvalue": 48.0
+          }
+        ],
+        "location": "ELR-SWM2",
+        "href": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--",
+        "status": "OPERATING"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "asset key (with siteid)",
+        "links_to": "incident.assetnum, wo.assetnum, sr.assetnum, permit.assetnum; sensor asset is assetnum + '-S3'",
+        "source": "your track-section id (NWR ASSET_ID)"
+      },
+      "location": {
+        "is": "ELR-<code> location",
+        "links_to": "locations.location"
+      },
+      "classstructureid": {
+        "is": "asset class structure",
+        "links_to": "needed in call 03 when writing specs",
+        "source": "this response"
+      },
+      "assetspec[].assetattrid": {
+        "is": "specification attribute",
+        "meaning": "RRMAXTEMP = heat limit (numvalue, C). RRPREDICTION = alnvalue 'peak|probability|date|hours|model'. RRTRKUSE/RRTRKCAT/RRTRKID = track descriptors"
+      },
+      "assetspec[].localref": {
+        "is": "URL of the spec row",
+        "contains": "<assetHrefId>/assetspecclass/<index>-<assetspecid>"
+      }
+    },
+    "notes": [
+      "Spec values: numbers live in `numvalue`, text in `alnvalue`.",
+      "RRPREDICTION alnvalue example '53.0|0.966|2026-12-22|12|scenario' = forecast peak C | probability | date | hours-to-breach | model name."
+    ]
+  }
+}

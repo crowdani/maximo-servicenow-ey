@@ -1,0 +1,104 @@
+{
+  "WO-88305": {
+    "os": "mxapiwodetail",
+    "where": "wonum=\"WO-88305\" and siteid=\"WALES\"",
+    "files": [
+      {
+        "file": "WO-88305-after-41+620.png",
+        "mime": "image/png",
+        "description": "AFTER photo 41+620"
+      },
+      {
+        "file": "WO-88305-after-41+640.png",
+        "mime": "image/png",
+        "description": "AFTER photo 41+640"
+      },
+      {
+        "file": "WO-88305-before-41+620.png",
+        "mime": "image/png",
+        "description": "BEFORE photo 41+620"
+      },
+      {
+        "file": "WO-88305-before-41+640.png",
+        "mime": "image/png",
+        "description": "BEFORE photo 41+640"
+      }
+    ]
+  },
+  "EVT-2041": {
+    "os": "mxapiincident",
+    "where": "ticketid=\"EVT-2041\"",
+    "files": [
+      {
+        "file": "forecast-pack-01-grid.csv",
+        "mime": "text/csv",
+        "description": "Evidence pack: forecast-pack-01-grid"
+      },
+      {
+        "file": "forecast-pack-02-peak.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: forecast-pack-02-peak"
+      },
+      {
+        "file": "forecast-pack-03-cutting-effect.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: forecast-pack-03-cutting-effect"
+      },
+      {
+        "file": "geometry-01-last-run.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: geometry-01-last-run"
+      },
+      {
+        "file": "geometry-02-defects.csv",
+        "mime": "text/csv",
+        "description": "Evidence pack: geometry-02-defects"
+      },
+      {
+        "file": "geometry-03-history.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: geometry-03-history"
+      },
+      {
+        "file": "inspection-01-last-visit.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: inspection-01-last-visit"
+      },
+      {
+        "file": "inspection-02-interval.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: inspection-02-interval"
+      },
+      {
+        "file": "inspection-03-notes.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: inspection-03-notes"
+      },
+      {
+        "file": "possession-01-LB-0412.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: possession-01-LB-0412"
+      },
+      {
+        "file": "possession-02-impact.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: possession-02-impact"
+      },
+      {
+        "file": "telemetry-01-s3-lateral.csv",
+        "mime": "text/csv",
+        "description": "Evidence pack: telemetry-01-s3-lateral"
+      },
+      {
+        "file": "telemetry-02-s3-rail-temp.csv",
+        "mime": "text/csv",
+        "description": "Evidence pack: telemetry-02-s3-rail-temp"
+      },
+      {
+        "file": "telemetry-03-sensor-health.txt",
+        "mime": "text/plain",
+        "description": "Evidence pack: telemetry-03-sensor-health"
+      }
+    ]
+  }
+}

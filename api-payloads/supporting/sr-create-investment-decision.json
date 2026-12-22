@@ -1,0 +1,71 @@
+{
+  "call": "POST create investment decision (SR)",
+  "purpose": "Taylor's Monitor / Renew / Adapt decision. A newer decision closes earlier ones on the same asset.",
+  "used_by_app": "rr.invest",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapisr",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "ticketid"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "class": "SR",
+      "description": "RR-INVEST: Adapt 9001040992 cost=0.9M",
+      "description_longdescription": "4 breaches and 21 TSR days; adapt the ballast regime",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "reportedby": "TBROOKS"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapisr/_U1IvMTAzNA--"
+    },
+    "body": {
+      "ticketid": "1034"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "section",
+        "links_to": "asset/01"
+      },
+      "description": {
+        "is": "'RR-INVEST: <Monitor|Renew|Adapt> <assetnum> cost=<n>M'",
+        "parsed_by": "regex in rr.invest_decisions"
+      },
+      "description_longdescription": {
+        "is": "the rationale (mandatory; it is the audit record)"
+      }
+    },
+    "notes": [
+      "Superseding: changeStatus {\"status\":\"CLOSED\",\"memo\":\"Superseded by a newer investment decision\"} on each earlier RR-INVEST SR for the asset."
+    ]
+  },
+  "readback_sample": {
+    "source": "LIVE (SR 1034)",
+    "body": {
+      "description_longdescription": "4 breaches and 21 TSR days; adapt the ballast regime",
+      "reportdate": "2026-12-21T17:41:46+00:00",
+      "description": "RR-INVEST: Adapt 9001040992 cost=0.9M",
+      "reportedby": "TBROOKS",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzNA--",
+      "class": "SR",
+      "ticketid": "1034",
+      "status": "CLOSED"
+    }
+  }
+}

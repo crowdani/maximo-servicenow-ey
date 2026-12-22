@@ -1,0 +1,47 @@
+[
+  {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Measurement 1: lateral alignment before +2.4 mm (limit +/-1.0)"
+  },
+  {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Measurement 2: lateral alignment after +0.4 mm (limit +/-1.0)"
+  },
+  {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Measurement 3: ballast depth at 41+620 before 85 mm (limit >= 150)"
+  },
+  {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Measurement 4: ballast depth at 41+620 after 158 mm (limit >= 150)"
+  },
+  {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Measurement 5: rail temp margin -5 C (53 forecast, stress-free 48)"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "call": "GET active labour",
+  "purpose": "Who can be booked on a WO.",
+  "used_by_app": "rr.labour list",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapilabor",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "orgid=\"NWRAIL\" and status=\"ACTIVE\"",
+      "oslc.select": "laborcode,laborcraftrate{craft}",
+      "oslc.pageSize": "50"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "laborcraftrate": [
+          {
+            "localref": "{{BASE}}/api/os/mxapilabor/_TlIwMDAxL05XUkFJTA--/laborcraftrate/0-4",
+            "craft": "TRK"
+          }
+        ],
+        "href": "{{BASE}}/api/os/mxapilabor/_TlIwMDAxL05XUkFJTA--",
+        "laborcode": "NR0001"
+      },
+      {
+        "laborcraftrate": [
+          {
+            "localref": "{{BASE}}/api/os/mxapilabor/_TlIwMDAyL05XUkFJTA--/laborcraftrate/0-5",
+            "craft": "SIG"
+          }
+        ],
+        "href": "{{BASE}}/api/os/mxapilabor/_TlIwMDAyL05XUkFJTA--",
+        "laborcode": "NR0002"
+      },
+      {
+        "laborcraftrate": [
+          {
+            "localref": "{{BASE}}/api/os/mxapilabor/_TlIwMDAzL05XUkFJTA--/laborcraftrate/0-6",
+            "craft": "TEL"
+          }
+        ],
+        "href": "{{BASE}}/api/os/mxapilabor/_TlIwMDAzL05XUkFJTA--",
+        "laborcode": "NR0003"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "laborcode": {
+        "is": "worker id",
+        "links_to": "labtrans.laborcode (workorder/12)"
+      },
+      "laborcraftrate[].craft": {
+        "is": "craft",
+        "links_to": "labtrans.craft, wplabor.craft"
+      }
+    }
+  }
+}

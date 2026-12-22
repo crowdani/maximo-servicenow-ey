@@ -1,0 +1,85 @@
+{
+  "member": [
+    {
+      "status_description": "New",
+      "description_longdescription": "Raised from the Judge app. Rationale: Forecast peaks 53 °C against the 48 °C limit; ballast shortfall at 00+120, cracked sleeper at 00+155.",
+      "reportdate": "2026-12-21T23:36:30+00:00",
+      "class_description": "Service Request",
+      "description": "Temporary Speed Restriction 20 mph on 9001040992 (1035)",
+      "reportedby": "AMORENO",
+      "origrecordid": "1035",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzOA--",
+      "class": "SR",
+      "ticketid": "1038",
+      "origrecordclass": "INCIDENT",
+      "status": "NEW"
+    },
+    {
+      "status_description": "New",
+      "description_longdescription": "Raised from the Judge app. Rationale: Forecast peaks 53 °C against the 48 °C limit; ballast shortfall at 00+120, cracked sleeper at 00+155.",
+      "reportdate": "2026-12-21T23:36:30+00:00",
+      "class_description": "Service Request",
+      "description": "Intervene on 9001040992: ballast top-up and de-stress (1035)",
+      "reportedby": "AMORENO",
+      "origrecordid": "1035",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzNw--",
+      "class": "SR",
+      "ticketid": "1037",
+      "origrecordclass": "INCIDENT",
+      "status": "NEW"
+    },
+    {
+      "status_description": "New",
+      "description_longdescription": "Raised from the Judge app. Rationale: Forecast peaks 53 °C against the 48 °C limit; ballast shortfall at 00+120, cracked sleeper at 00+155.",
+      "reportdate": "2026-12-21T23:36:30+00:00",
+      "class_description": "Service Request",
+      "description": "Inspect 9001040992 for heat-induced buckling risk (1035)",
+      "reportedby": "AMORENO",
+      "origrecordid": "1035",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzNg--",
+      "class": "SR",
+      "ticketid": "1036",
+      "origrecordclass": "INCIDENT",
+      "status": "NEW"
+    },
+    {
+      "status_description": "Closed",
+      "description_longdescription": "4 breaches and 21 TSR days; adapt the ballast regime",
+      "reportdate": "2026-12-21T17:41:46+00:00",
+      "class_description": "Service Request",
+      "description": "RR-INVEST: Adapt 9001040992 cost=0.9M",
+      "reportedby": "TBROOKS",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzNA--",
+      "class": "SR",
+      "ticketid": "1034",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "description_longdescription": "Levers:\n- Raise the alert threshold earlier on repeat sections\n\nNote: After 1032",
+      "reportdate": "2026-12-21T17:41:42+00:00",
+      "class_description": "Service Request",
+      "description": "RR-PROPOSAL: heat resilience regime change (1 levers)",
+      "reportedby": "RCHEN",
+      "origrecordid": "1032",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzMw--",
+      "class": "SR",
+      "ticketid": "1033",
+      "origrecordclass": "INCIDENT",
+      "status": "CLOSED"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 5
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "call": "GET asset specification rows (assetspecclass child)",
+  "purpose": "Read the assetspecid + classstructureid that Maximo needs before a spec can be updated.",
+  "used_by_app": "rr.ensure_specs",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--/assetspecclass",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.select": "assetspecid,assetattrid,classstructureid,numvalue,alnvalue,linearassetspecid"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "assetattrid": "RRMAXTEMP",
+        "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--/assetspecclass/0-3084",
+        "assetspecid": 3084,
+        "classstructureid": "2338",
+        "linearassetspecid": 0,
+        "numvalue": 48.0
+      },
+      {
+        "assetattrid": "RRPREDICTION",
+        "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--/assetspecclass/1-3085",
+        "assetspecid": 3085,
+        "classstructureid": "2338",
+        "alnvalue": "53.0|0.966|2026-12-22|12|scenario",
+        "linearassetspecid": 0
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "path .../mxapiasset/<assetHrefId>/assetspecclass": {
+        "is": "child collection of the asset",
+        "assetHrefId": "_OTAwMTA0MDk5Mi9XQUxFUw-- = base64('9001040992/WALES')",
+        "source": "href from call 01 (add oslc.select=href)"
+      },
+      "assetspecid": {
+        "is": "row id of this spec",
+        "links_to": "send back unchanged in call 03",
+        "source": "this response"
+      },
+      "classstructureid": {
+        "is": "class structure the attribute belongs to",
+        "links_to": "send back unchanged in call 03",
+        "source": "this response"
+      }
+    }
+  }
+}

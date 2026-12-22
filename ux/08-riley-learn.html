@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>8 · Riley – Maintenance learning</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top"><div class="logo">ServiceNow <b>●</b> Asset Strategy Studio</div><div class="search">Search regimes, asset classes, defects…</div><div class="sp"></div><div class="user">Riley Chen <span class="avatar">RC</span></div></div>
+<div class="persona"><span class="pill">PERSONA 8 · Improve</span><span class="name">Riley</span><span class="role">Asset Strategy Manager – maintenance learning and regime improvement</span><span class="quote">“I look for the pattern”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>Heat resilience pattern analysis · CWR track · North Route</h1><div class="sub">Last 24 months · 312 heat events · 41 sections · 9 repeat locations</div></div>
+<div class="actions"><span class="btn">Filter: route / asset class</span><span class="btn primary">Draft regime change proposal</span></div></div>
+
+<div class="c12 kpis">
+<div class="kpi risk"><div class="v">9</div><div class="l">Repeat-exposure sections</div></div>
+<div class="kpi warn"><div class="v">31 h</div><div class="l">Median response (alert → work complete)</div></div>
+<div class="kpi risk"><div class="v">23%</div><div class="l">Repeat defects within 12 months</div></div>
+<div class="kpi"><div class="v">186</div><div class="l">Days under TSR (24 mo)</div></div>
+<div class="kpi ok"><div class="v">100%</div><div class="l">Events closed with evidence</div></div></div>
+
+<div class="c7 card"><h3>Pattern chain: exposure → defects → restrictions → response → regime</h3>
+<svg viewBox="0 0 640 200" width="100%">
+<g font-size="11" fill="#5b6672"><text x="4" y="30">TS-1142</text><text x="4" y="58">TS-0987</text><text x="4" y="86">TS-1201</text><text x="4" y="114">TS-0766</text><text x="4" y="142">TS-1330</text></g>
+<g font-size="10" fill="#5b6672" text-anchor="middle"><text x="130" y="170">Exposure</text><text x="250" y="170">Defects</text><text x="370" y="170">Restrictions</text><text x="490" y="170">Response (h)</text></g>
+<g fill="#da1e28"><rect x="100" y="18" width="80" height="14" opacity=".9"/><rect x="100" y="46" width="64" height="14" opacity=".8"/><rect x="100" y="74" width="56" height="14" opacity=".7"/><rect x="100" y="102" width="44" height="14" opacity=".55"/><rect x="100" y="130" width="34" height="14" opacity=".45"/></g>
+<g fill="#b28600"><rect x="220" y="18" width="60" height="14"/><rect x="220" y="46" width="48" height="14"/><rect x="220" y="74" width="30" height="14"/><rect x="220" y="102" width="40" height="14"/><rect x="220" y="130" width="14" height="14"/></g>
+<g fill="#6929c4"><rect x="340" y="18" width="60" height="14"/><rect x="340" y="46" width="44" height="14"/><rect x="340" y="74" width="38" height="14"/><rect x="340" y="102" width="20" height="14"/><rect x="340" y="130" width="16" height="14"/></g>
+<g fill="#0f62fe"><rect x="460" y="18" width="90" height="14"/><rect x="460" y="46" width="56" height="14"/><rect x="460" y="74" width="46" height="14"/><rect x="460" y="102" width="30" height="14"/><rect x="460" y="130" width="28" height="14"/></g></svg>
+<p class="small muted">TS-1142 repeats across all four measures – a strategic issue, not a one-off event.</p></div>
+
+<div class="c5 card"><h3>Root-cause drivers</h3>
+<table><tr><th>Cause</th><th>Share</th></tr>
+<tr><td>Ballast shortfall</td><td><div class="bar risk"><i style="width:72%"></i></div></td></tr>
+<tr><td>Inspection interval too long</td><td><div class="bar warn"><i style="width:55%"></i></div></td></tr>
+<tr><td>Threshold set too late</td><td><div class="bar warn"><i style="width:46%"></i></div></td></tr>
+<tr><td>Job plan gaps</td><td><div class="bar"><i style="width:28%"></i></div></td></tr></table></div>
+
+<div class="c12 card"><h3>Proposed governed changes <span class="tag t-purple">DRAFT · REQUIRES REVIEW</span></h3>
+<table><tr><th>Lever</th><th>Current</th><th>Proposed</th><th>Evidence</th><th>Impact (modelled)</th><th>Approver</th><th></th></tr>
+<tr><td><b>Alert threshold</b></td><td>Risk ≥ 70</td><td>Risk ≥ 60 on vulnerable CWR</td><td>14 late alerts</td><td>+12 h lead time</td><td>Engineering Authority</td><td><span class="btn">Include</span></td></tr>
+<tr><td><b>Inspection interval</b></td><td>12 months</td><td>6 months (pre-summer) – 9 sections</td><td>Ballast shortfall 72%</td><td>–18% repeat defects</td><td>Asset Standards</td><td><span class="btn">Include</span></td></tr>
+<tr><td><b>Preventive maintenance</b></td><td>Annual tamping</td><td>Pre-season ballast top-up</td><td>9 repeat sections</td><td>–11 TSR days/yr</td><td>Route Director</td><td><span class="btn">Include</span></td></tr>
+<tr><td><b>Job plan</b></td><td>JP-CWR-04</td><td>Add ballast-depth step + sensor check</td><td>Field data WO-88305</td><td>–2 h rework</td><td>Standards</td><td><span class="btn">Include</span></td></tr></table></div>
+</div>
+<div class="footnav"><a href="07-maximo-closure.html">← 7 Maximo</a> · <a href="index.html">⌂ Journey</a> · <a href="09-taylor-invest.html">9 Taylor · Invest →</a></div>
+</div></body></html>

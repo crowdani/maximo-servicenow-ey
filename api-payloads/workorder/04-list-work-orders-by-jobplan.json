@@ -1,0 +1,44 @@
+{
+  "call": "GET work orders by job plan and status",
+  "purpose": "The technician's task list: all open CWR work.",
+  "used_by_app": "rr.my_tasks",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "jpnum=\"JP-CWR-04\" and status in [\"APPR\",\"INPRG\",\"DEFERRED\",\"COMP\"]",
+      "oslc.select": "wonum,status,assetnum,description,origrecordid",
+      "oslc.pageSize": "50"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "description": "Heat-risk response - 9001040992 (1035)",
+        "assetnum": "9001040992",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-",
+        "wonum": "19288",
+        "status": "APPR"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "jpnum": {
+        "is": "job plan filter",
+        "links_to": "supporting/jobplan"
+      },
+      "origrecordid": {
+        "is": "owning incident ticketid"
+      }
+    }
+  }
+}

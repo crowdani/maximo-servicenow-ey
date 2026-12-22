@@ -1,0 +1,185 @@
+{
+  "asset": {
+    "assetnum": "9001040992",
+    "classstructureid": "2338",
+    "description": "48.0 degC, 53.0|0.966|2026-12-22|12|scenario, Main line, Up main fast, 1100, SWM2, 170.1184 to 171.1",
+    "details": "ELR SWM2, track ID 1100 (UP MAIN FAST).\nMileage 170.1184 to 171.1077 (miles.yards).\nOwnership: Network Rail 100%.\nSource: NWR Track Model 20261123, ASSET_ID 9001040992 version 21.\nContains Ordnance Survey data (c) Crown copyright and database rights 2026 OS AC0000849662. Information only, not for safety-critical decisions.\n\nMAINTENANCE PROFILE (ILLUSTRATIVE DEMO DATA)\nType: Main line (Up main fast); ownership group NR.\nLine speed 90 mph; 56E1 rail on concrete mono-block sleepers; continuous welded rail, stress-free 27 C, heat limit 48 C.\nRoutine inspection every 4 weeks (job plan JP-TRK-VIS); hazards: RRHTBUCK, RRHOTRL, RRMANHND, RRTRAFFC, RRACCESS, RRELEC.\nPossession/permit regime: PERMIT level 3, night working. Work zone WZ-CDF.",
+    "health": 100.0,
+    "location": "ELR-SWM2",
+    "status": "OPERATING"
+  },
+  "assetnum": "9001040992",
+  "hazards": [
+    {
+      "description": "Heat buckling: sudden rail movement",
+      "hazardid": "RRHTBUCK",
+      "precautions": [
+        {
+          "description": "Measure rail temperature before starting; no work above the limit without the TSR in force",
+          "precautionid": "RRP103"
+        },
+        {
+          "description": "Stop work and tell the Route Controller at once if the rail moves, cracks or makes noise",
+          "precautionid": "RRP102"
+        },
+        {
+          "description": "Approach the kink from the cess side only; never stand in line with a visibly kinked rail",
+          "precautionid": "RRP101"
+        }
+      ],
+      "source": "ASSET"
+    },
+    {
+      "description": "Hot rail: contact burns and heat stress",
+      "hazardid": "RRHOTRL",
+      "precautions": [
+        {
+          "description": "Carry drinking water; rest break at least every 45 minutes when working in the sun",
+          "precautionid": "RRP302"
+        },
+        {
+          "description": "Heat-resistant gloves; no bare-skin contact with rail above 45 C",
+          "precautionid": "RRP301"
+        }
+      ],
+      "source": "ASSET"
+    },
+    {
+      "description": "Manual handling: ballast, clamps, sleepers",
+      "hazardid": "RRMANHND",
+      "precautions": [
+        {
+          "description": "Two-person lift for rail clamps; use the tamper and ballast wagon for ballast, not shovels",
+          "precautionid": "RRP401"
+        }
+      ],
+      "source": "ASSET"
+    },
+    {
+      "description": "Live railway: trains at line speed",
+      "hazardid": "RRTRAFFC",
+      "precautions": [
+        {
+          "description": "Brief the whole crew on the nearest position of safety and the refuge points",
+          "precautionid": "RRP203"
+        },
+        {
+          "description": "Hold a valid PTS card; test the lookout and warning system before starting",
+          "precautionid": "RRP202"
+        },
+        {
+          "description": "Work only inside the issued line block LB-0412 and under COSS protection",
+          "precautionid": "RRP201"
+        }
+      ],
+      "source": "ASSET"
+    },
+    {
+      "description": "Access: steep embankment and uneven ballast",
+      "hazardid": "RRACCESS",
+      "precautions": [
+        {
+          "description": "Use the designated access point only; ankle-support safety boots; torch after dark",
+          "precautionid": "RRP501"
+        }
+      ],
+      "source": "ASSET"
+    },
+    {
+      "description": "Electrified line: overhead equipment may be live nearby",
+      "hazardid": "RRELEC",
+      "precautions": [
+        {
+          "description": "Keep tools, ladders and long items at least 2 m from any overhead line equipment",
+          "precautionid": "RRP602"
+        },
+        {
+          "description": "Confirm OLE isolation with the Route Controller; treat every wire as live until proved dead",
+          "precautionid": "RRP601"
+        }
+      ],
+      "source": "ASSET"
+    }
+  ],
+  "location": {
+    "description": "Engineering Line Reference SWM2 - 666 track lines",
+    "details": "",
+    "location": "ELR-SWM2"
+  },
+  "permits": [
+    {
+      "description": "Line block for 9001040992 (scenario)",
+      "permitworknum": "1006",
+      "status": "ISSUED"
+    }
+  ],
+  "siteid": "WALES",
+  "workorders": [
+    {
+      "description": "Main line inspection 9001040992 ELR SWM2",
+      "jpnum": "JP-TRK-VIS",
+      "origrecordid": "",
+      "status": "WAPPR",
+      "tasks": [
+        {
+          "description": "PTS card, COSS briefing and line block checked; lookout system tested",
+          "task": "10"
+        },
+        {
+          "description": "Walk the line: rail, fastenings, sleepers, ballast shoulder and drainage",
+          "task": "20"
+        },
+        {
+          "description": "Measure ballast depth every 20 m; record anything under 150 mm",
+          "task": "30"
+        },
+        {
+          "description": "Check rail temperature against the asset limit; record neutral temperature on CWR",
+          "task": "40"
+        },
+        {
+          "description": "Record defects with mileage; report any kink or alignment shift at once",
+          "task": "50"
+        },
+        {
+          "description": "Hand back to the Route Controller and file the inspection record",
+          "task": "60"
+        }
+      ],
+      "wonum": "WO-9001040992-I"
+    },
+    {
+      "description": "Heat-risk response - 9001040992 (1035)",
+      "jpnum": "JP-CWR-04",
+      "origrecordid": "1035",
+      "status": "APPR",
+      "tasks": [
+        {
+          "description": "Brief crew, confirm line block LB-0412 and PTS/COSS protection",
+          "task": "10"
+        },
+        {
+          "description": "Inspect ballast profile and measure ballast depth at 41+300 to 41+700",
+          "task": "20"
+        },
+        {
+          "description": "Top up ballast (14.2 t) and tamp",
+          "task": "30"
+        },
+        {
+          "description": "Fit rail clamps at distressed fastenings",
+          "task": "40"
+        },
+        {
+          "description": "De-stress check and record rail neutral temperature",
+          "task": "50"
+        },
+        {
+          "description": "Sensor check TS-1142-S3 and capture before/after photos",
+          "task": "60"
+        }
+      ],
+      "wonum": "19288"
+    }
+  ]
+}

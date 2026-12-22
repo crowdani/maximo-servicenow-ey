@@ -1,0 +1,64 @@
+{
+  "title": "Maximo REST conventions used by every call in this folder",
+  "placeholders": {
+    "{{BASE}}": "https://<your-mas-host>/maximo",
+    "{{MAXIMO_APIKEY}}": "Maximo API key (header `apikey`)"
+  },
+  "fixed_values_in_this_demo": {
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "jobplan": "JP-CWR-04",
+    "demo_asset": "9001040992",
+    "demo_incident": "1032 (closed) and 1035 (live)",
+    "demo_work_order": "19281 (closed) and 19288 (live)"
+  },
+  "common_headers": {
+    "apikey": "{{MAXIMO_APIKEY}}",
+    "Accept": "application/json",
+    "x-public-uri": "{{BASE}}/api"
+  },
+  "common_query": {
+    "lean": "1  (plain JSON, no oslc: prefixes; always send it)"
+  },
+  "read": "GET {{BASE}}/api/os/<object-structure>?oslc.where=...&oslc.select=...&oslc.pageSize=...&oslc.orderBy=...  -> {\"member\":[...]}",
+  "create": "POST {{BASE}}/api/os/<object-structure>   header `properties: f1,f2` ; returns 201 + Location header (the new record's href)",
+  "update": "POST <record href>   headers `x-method-override: PATCH`, `patchtype: MERGE`, `properties`. Child tables are sent as arrays.",
+  "status_change": "POST <record href>?action=wsmethod:changeStatus  body {\"status\":\"APPR\",\"memo\":\"<=50 chars\"}  headers `x-method-override: PATCH`, `properties: status`",
+  "scripts": "GET {{BASE}}/api/script/<SCRIPTNAME>?param=value",
+  "href_encoding": {
+    "rule": "The last path segment of any Maximo href is '_' + base64(<key parts joined by '/'>) with '=' replaced by '-'. It is NOT a database id. Easier: query by the business key (wonum, assetnum, ticketid) with oslc.select=href and use the href returned.",
+    "examples": {
+      "WO 19281 (key SITEID/WONUM)": {
+        "key": "WALES/19281",
+        "id": "_V0FMRVMvMTkyODE-"
+      },
+      "asset 9001040992 (key ASSETNUM/SITEID)": {
+        "key": "9001040992/WALES",
+        "id": "_OTAwMTA0MDk5Mi9XQUxFUw--"
+      },
+      "incident 1032 (key CLASS/TICKETID)": {
+        "key": "INCIDENT/1032",
+        "id": "_SU5DSURFTlQvMTAzMg--"
+      },
+      "worklog 102": {
+        "key": "102",
+        "id": "_MTAy"
+      }
+    }
+  },
+  "child_rows": "Child rows carry `localref` (a usable URL) and `href: http://childkey#...` (NOT usable). Always use `localref`.",
+  "id_chain": {
+    "asset": "assetnum (9001040992) is the root. Sensor asset = <assetnum>-S3.",
+    "incident": "incident.assetnum -> asset.assetnum ; incident.ticketid is the event number (1035)",
+    "work_order": "wo.origrecordid + wo.origrecordclass='INCIDENT' -> incident.ticketid ; wo.assetnum -> asset ; wo.jpnum -> job plan ; wo.plusgpermitworknum -> permit",
+    "tasks": "task.parent -> wo.wonum ; task.wonum is the task's own number (19282...) ; task.taskid is the step (10..60)",
+    "worklog": "worklog.recordkey + worklog.class ('INCIDENT'|'WORKORDER') -> owning record's ticketid|wonum",
+    "labour_actuals": "labtrans.refwo -> wo.wonum ; labtrans.laborcode -> labor.laborcode",
+    "materials": "matusetrans.itemnum + storeloc -> inventory.itemnum + location",
+    "follow_up_wo": "wo.origrecordid=<parent wonum> + origrecordclass='WORKORDER'",
+    "service_request": "sr.origrecordid=<incident ticketid> + origrecordclass='INCIDENT' ; sr.assetnum -> asset",
+    "attachments": "<owner href>/doclinks (owner = incident or WO)"
+  },
+  "rr_tag_convention": "Stage state is held in worklog descriptions that start with RR-DECISION, RR-PLAN, RR-REASSESS, RR-APPROVAL, RR-CLOSURE, RR-SIGNOFF, RR-DEFECT, RR-EXCEPTION. See worklog/02-create-worklog.json.",
+  "note": "Every Maximo URL in these files is {{BASE}} + path. {{BASE}} = https://<host>/maximo. {{MAXIMO_APIKEY}} is your Maximo API key and is never stored in this repo."
+}

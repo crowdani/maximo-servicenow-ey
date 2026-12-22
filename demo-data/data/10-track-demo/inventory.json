@@ -1,0 +1,210 @@
+[
+ {
+  "itemnum": "PAD-RAIL",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 4.2,
+    "stdcost": 4.2,
+    "lastcost": 4.2,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 4000,
+    "physcnt": 4000,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "CLIP-ECLIP",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 1.9,
+    "stdcost": 1.9,
+    "lastcost": 1.9,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 8000,
+    "physcnt": 8000,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "SLP-CONC",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 68.0,
+    "stdcost": 68.0,
+    "lastcost": 68.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 600,
+    "physcnt": 600,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "SLP-TMBR",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 74.0,
+    "stdcost": 74.0,
+    "lastcost": 74.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 300,
+    "physcnt": 300,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "FISHPLATE",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 21.0,
+    "stdcost": 21.0,
+    "lastcost": 21.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 200,
+    "physcnt": 200,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "SW-BLADE",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 2400.0,
+    "stdcost": 2400.0,
+    "lastcost": 2400.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 6,
+    "physcnt": 6,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "XING-NOSE",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 3100.0,
+    "stdcost": 3100.0,
+    "lastcost": 3100.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 4,
+    "physcnt": 4,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ },
+ {
+  "itemnum": "STRETCHER",
+  "itemsetid": "NRITEMS",
+  "location": "STR-CWMBACH",
+  "siteid": "WALES",
+  "orgid": "NWRAIL",
+  "status": "ACTIVE",
+  "issueunit": "EACH",
+  "orderunit": "EACH",
+  "invcost": [
+   {
+    "avgcost": 185.0,
+    "stdcost": 185.0,
+    "lastcost": 185.0,
+    "orgid": "NWRAIL"
+   }
+  ],
+  "invbalances": [
+   {
+    "curbal": 20,
+    "physcnt": 20,
+    "binnum": "B1",
+    "orgid": "NWRAIL"
+   }
+  ]
+ }
+]

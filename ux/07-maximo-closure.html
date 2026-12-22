@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>7 · Maximo – Evidence-based closure & lineage</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top mx"><div class="logo">IBM <b>Maximo</b> Manage · Closure Gate</div><div class="search">Search work orders, assets…</div><div class="sp"></div><div class="user">Automated agent · Closure Verification <span class="avatar" style="background:#78a9ff;color:#161616">M</span></div></div>
+<div class="persona"><span class="pill">PERSONA 7 · Close</span><span class="name">Maximo</span><span class="role">Evidence-based closure and lineage (system persona; users see the gate result & timeline)</span><span class="quote">“I close only when complete”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>Closure verification · WO-88305 / EVT-2041 · TS-1142</h1><div class="sub">Triggered by Morgan’s approval AR-5517 · <span class="tag t-ok">ALL GATES PASSED – READY TO CLOSE</span></div></div>
+<div class="actions"><span class="btn">Navigate lineage</span><span class="btn primary">Close & update history (automatic)</span></div></div>
+
+<div class="c5 card"><h3>Closure gate</h3>
+<div class="chk on"><i>✓</i><div><b>Work verified</b><br><span class="small muted">All 6 steps complete · labour & materials reconciled (+0.2 t)</span></div></div>
+<div class="chk on"><i>✓</i><div><b>Evidence present</b><br><span class="small muted">4 photos · 5 measurements · 1 defect record</span></div></div>
+<div class="chk on"><i>✓</i><div><b>Engineering review</b><br><span class="small muted">Alex – reassessment signed 05:20</span></div></div>
+<div class="chk on"><i>✓</i><div><b>Operational approval</b><br><span class="small muted">Morgan – AR-5517 approved 06:05</span></div></div>
+<div class="chk on"><i>✓</i><div><b>Single update to asset & work history</b><br><span class="small muted">Idempotent write · confirmation received</span></div></div>
+<div class="auto" style="margin-top:10px"><b>If anything is missing</b> closure is blocked and the owner is notified (see blocked state →).</div></div>
+
+<div class="c7 card"><h3>Lineage – one navigable timeline</h3>
+<svg viewBox="0 0 640 120" width="100%"><line x1="40" y1="50" x2="600" y2="50" stroke="#198038" stroke-width="4"/>
+<g fill="#198038"><circle cx="40" cy="50" r="12"/><circle cx="152" cy="50" r="12"/><circle cx="264" cy="50" r="12"/><circle cx="376" cy="50" r="12"/><circle cx="488" cy="50" r="12"/><circle cx="600" cy="50" r="12"/></g>
+<g fill="#fff" font-size="12" text-anchor="middle"><text x="40" y="54">1</text><text x="152" y="54">2</text><text x="264" y="54">3</text><text x="376" y="54">4</text><text x="488" y="54">5</text><text x="600" y="54">6</text></g>
+<g font-size="12" font-weight="700" text-anchor="middle"><text x="40" y="84">Forecast</text><text x="152" y="84">Decision</text><text x="264" y="84">Work</text><text x="376" y="84">Evidence</text><text x="488" y="84">Approval</text><text x="600" y="84">Closure</text></g>
+<g font-size="10" fill="#5b6672" text-anchor="middle"><text x="40" y="100">Tue 09:12</text><text x="152" y="100">Tue 11:40</text><text x="264" y="100">Wed 04:42</text><text x="376" y="100">Wed 04:42</text><text x="488" y="100">Wed 06:05</text><text x="600" y="100">Wed 06:06</text></g></svg>
+<p class="small muted">Every node opens the underlying record: forecast pack, rationale, work order, photos, approval.</p></div>
+
+<div class="c6 card"><h3>Asset record updated once <span class="sys"><span class="mx">MAXIMO</span></span></h3>
+<dl class="kv"><dt>Asset</dt><dd>TS-1142 · condition 62 → 78</dd><dt>Work history</dt><dd>WO-88305 – Closed (heat-risk intervention)</dd><dt>Follow-up</dt><dd>WO-88311 sleeper replacement (open)</dd><dt>ServiceNow event</dt><dd>EVT-2041 → Resolved</dd><dt>Write status</dt><dd><span class="tag t-ok">Confirmed 06:06:03</span></dd></dl></div>
+
+<div class="c6 card" style="border:2px solid var(--risk)"><h3 style="color:var(--risk)">Alternate state: closure blocked <span class="tag t-risk">EXAMPLE</span></h3>
+<div class="chk on"><i>✓</i>Work verified</div><div class="chk on"><i>✓</i>Evidence present</div><div class="chk on"><i>✓</i>Engineering review</div>
+<div class="chk off"><i>✗</i><b>Operational approval missing</b> – AR-5517 still pending</div>
+<div class="chk off"><i>✗</i><b>Asset update failed</b> – Maximo timeout (retry 2/3)</div>
+<div style="margin-top:8px"><span class="tag t-risk">CLOSURE BLOCKED</span> <span class="tag t-warn">Owner notified: Morgan, Sam</span></div>
+<p class="small muted" style="margin-top:6px">Prevents false closure; failed updates are exposed, never silent.</p></div>
+</div>
+<div class="footnav"><a href="06-morgan-authorise.html">← 6 Morgan</a> · <a href="index.html">⌂ Journey</a> · <a href="08-riley-learn.html">8 Riley · Improve →</a></div>
+</div></body></html>

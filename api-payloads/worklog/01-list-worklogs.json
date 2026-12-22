@@ -1,0 +1,80 @@
+{
+  "call": "GET worklogs for an incident or a work order",
+  "purpose": "The audit trail and the stage engine: RR-* tagged logs say which stage an event is in.",
+  "used_by_app": "rr.worklogs",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiworklog",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "recordkey=\"19281\" and class=\"WORKORDER\"",
+      "oslc.select": "worklogid,logtype,description,description_longdescription,createby,createdate",
+      "oslc.pageSize": "200",
+      "oslc.orderBy": "-worklogid"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "createby": "JREYES",
+        "logtype": "WORK",
+        "recordkey": "19281",
+        "createdate": "2026-12-21T17:39:44+00:00",
+        "description": "Work started",
+        "worklogid": 94,
+        "href": "{{BASE}}/api/os/mxapiworklog/_OTQ-",
+        "class": "WORKORDER"
+      },
+      {
+        "createby": "JREYES",
+        "logtype": "WORK",
+        "recordkey": "19281",
+        "createdate": "2026-12-21T17:39:50+00:00",
+        "description": "Measurement: Ballast depth before 90 mm (limit >=150)",
+        "worklogid": 95,
+        "href": "{{BASE}}/api/os/mxapiworklog/_OTU-",
+        "class": "WORKORDER"
+      },
+      {
+        "createby": "JREYES",
+        "logtype": "WORK",
+        "recordkey": "19281",
+        "createdate": "2026-12-21T17:39:50+00:00",
+        "description": "Measurement: Ballast depth after 160 mm (limit >=150)",
+        "worklogid": 96,
+        "href": "{{BASE}}/api/os/mxapiworklog/_OTY-",
+        "class": "WORKORDER"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "recordkey": {
+        "is": "owner's business key",
+        "links_to": "wo.wonum when class=WORKORDER ; incident.ticketid when class=INCIDENT"
+      },
+      "class": {
+        "is": "owner type",
+        "values": "WORKORDER | INCIDENT"
+      },
+      "worklogid": {
+        "is": "log id; higher = newer",
+        "note": "the stage logic keeps the highest worklogid per RR- tag"
+      },
+      "description": {
+        "is": "tag + summary, e.g. 'RR-SIGNOFF: Jordan Reyes'",
+        "tags": "RR-DECISION RR-PLAN RR-REASSESS RR-APPROVAL RR-CLOSURE RR-SIGNOFF RR-DEFECT RR-EXCEPTION"
+      }
+    },
+    "notes": [
+      "Same call with recordkey=\"1032\" and class=\"INCIDENT\" returns the event's trail (Judge/Plan/Reassess/Authorise/Close tags)."
+    ]
+  }
+}

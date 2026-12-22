@@ -1,0 +1,64 @@
+{
+  "call": "GET attachments (doclinks) of a work order or incident",
+  "purpose": "Photos on a WO; evidence packs on an incident. Same call for both owners.",
+  "used_by_app": "rr.docs",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": {
+      "member": [
+        {
+          "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/73",
+          "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/0-73",
+          "describedBy": {
+            "createby": "CROW",
+            "description": "Evidence pack: forecast-pack-01-grid",
+            "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/73"
+          }
+        },
+        {
+          "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/74",
+          "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/1-74",
+          "describedBy": {
+            "createby": "CROW",
+            "description": "Evidence pack: forecast-pack-02-peak",
+            "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/74"
+          }
+        }
+      ]
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "owner path": {
+        "is": "<owner href>/doclinks",
+        "owner": "mxapiwodetail href for a WO, mxapiincident href for an event"
+      },
+      "member[].href": {
+        "is": "attachment URL (ends /doclinks/<docinfoid>)",
+        "links_to": "download (workorder/16)"
+      },
+      "describedBy.href": {
+        "is": "metadata URL .../doclinks/meta/<docinfoid>",
+        "contains": "fileName, format, ownerid, ownertable"
+      },
+      "meta.ownerid": {
+        "is": "owner's database id",
+        "links_to": "incident.ticketuid or wo.workorderid",
+        "ownertable": "INCIDENT | WORKORDER"
+      }
+    }
+  }
+}

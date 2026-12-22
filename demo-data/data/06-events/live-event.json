@@ -1,0 +1,14 @@
+[
+  {
+    "ticketid": "EVT-2041",
+    "class": "INCIDENT",
+    "description": "Heat buckling risk - TS-1142 (Up Main 41+200-41+950)",
+    "assetnum": "TS-1142",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "reportedby": "AMORENO",
+    "urgency": 1,
+    "impact": 1,
+    "reportdate": "2026-11-24T11:30:00+00:00"
+  }
+]

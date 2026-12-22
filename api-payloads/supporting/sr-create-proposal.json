@@ -1,0 +1,72 @@
+{
+  "call": "POST create regime-change proposal (SR)",
+  "purpose": "Riley's improvement proposal, linked to the event and section.",
+  "used_by_app": "rr.propose",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapisr",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "ticketid"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "class": "SR",
+      "description": "RR-PROPOSAL: heat resilience regime change (1 levers)",
+      "description_longdescription": "Levers:\n- Raise the alert threshold earlier on repeat sections\n\nNote: After 1032",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "reportedby": "RPATEL",
+      "assetnum": "9001040992",
+      "origrecordid": "1032",
+      "origrecordclass": "INCIDENT"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapisr/_U1IvMTAzMw--"
+    },
+    "body": {
+      "ticketid": "1033"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid": {
+        "is": "resolved incident ticketid",
+        "links_to": "incident/02"
+      },
+      "assetnum": {
+        "is": "section",
+        "links_to": "asset/01"
+      },
+      "description": {
+        "is": "must start 'RR-PROPOSAL:'; the app finds proposals by this prefix"
+      }
+    }
+  },
+  "readback_sample": {
+    "source": "LIVE (SR 1033)",
+    "body": {
+      "description_longdescription": "Levers:\n- Raise the alert threshold earlier on repeat sections\n\nNote: After 1032",
+      "reportdate": "2026-12-21T17:41:42+00:00",
+      "description": "RR-PROPOSAL: heat resilience regime change (1 levers)",
+      "reportedby": "RCHEN",
+      "origrecordid": "1032",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapisr/_U1IvMTAzMw--",
+      "class": "SR",
+      "ticketid": "1033",
+      "origrecordclass": "INCIDENT",
+      "status": "CLOSED"
+    }
+  }
+}

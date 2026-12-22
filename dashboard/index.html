@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rail heat alerts - Up Main</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#f4f4f4; --card:#fff; --line:#e0e0e0; --text:#161616; --mute:#6f6f6f; --red:#da1e28; --amber:#f1c21b; --green:#24a148; --blue:#0f62fe; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 -apple-system,"Segoe UI",system-ui,sans-serif; }
+  header { background:#161616; color:#fff; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  header .meta { font-size:12px; color:#c6c6c6; }
+  main { padding:16px 20px; display:grid; gap:16px; grid-template-columns: 2fr 1fr; align-items:start; }
+  .card { background:var(--card); border:1px solid var(--line); }
+  .card h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; margin:0; padding:10px 14px; border-bottom:1px solid var(--line); color:var(--mute); display:flex; justify-content:space-between; }
+  .body { padding:12px 14px; }
+  .kpis { display:grid; grid-template-columns: repeat(4,1fr); gap:10px; margin-bottom:10px; }
+  .kpi { border:1px solid var(--line); padding:8px 10px; }
+  .kpi .v { font-size:26px; font-weight:600; }
+  .kpi .l { font-size:11px; color:var(--mute); text-transform:uppercase; }
+  .over { color:var(--red); } .ok { color:var(--green); }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; color:#fff; background:var(--mute); }
+  .tag.high { background:var(--red); } .tag.med { background:#ff832b; } .tag.low { background:var(--green); } .tag.blue { background:var(--blue); }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; font-weight:600; color:var(--mute); font-size:11px; text-transform:uppercase; padding:4px 6px; border-bottom:1px solid var(--line); }
+  td { padding:6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  tr.sel td { background:#edf5ff; }
+  tr.click { cursor:pointer; } tr.click:hover td { background:#f4f4f4; }
+  .full { grid-column: 1 / -1; }
+  .col { display:grid; gap:16px; }
+  svg text { font-size:11px; fill:#6f6f6f; }
+  .err { color:var(--red); padding:8px; }
+  .haz { border-left:4px solid var(--red); background:#fff1f1; padding:8px 10px; margin:0 0 8px; }
+  .haz.loc { border-left-color:#ff832b; background:#fff2e8; }
+  .haz b { display:block; }
+  .haz ul { margin:4px 0 0 18px; padding:0; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  pre { white-space:pre-wrap; font:12px/1.5 ui-monospace,Menlo,monospace; background:#f4f4f4; padding:10px; margin:0; max-height:320px; overflow:auto; }
+  .small { font-size:12px; color:var(--mute); }
+  @media (max-width: 1000px) { main { grid-template-columns:1fr; } .grid2 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rail heat alerts - Up Main</h1>
+  <div class="meta">Live from Monitor and Maximo &middot; refreshed <span id="stamp">-</span></div>
+</header>
+<main>
+  <section class="card">
+    <h2><span>Rail temperature trend - TRACK-01 on TS-1142</span><span id="trendnote" class="small"></span></h2>
+    <div class="body">
+      <div class="kpis">
+        <div class="kpi"><div class="l">Rail temp now</div><div class="v" id="k-now">-</div></div>
+        <div class="kpi"><div class="l">Limit (RRMAXTEMP)</div><div class="v" id="k-lim">-</div></div>
+        <div class="kpi"><div class="l">Margin</div><div class="v" id="k-mar">-</div></div>
+        <div class="kpi"><div class="l">Vibration now</div><div class="v" id="k-vib">-</div></div>
+      </div>
+      <svg id="chart" width="100%" height="260" viewBox="0 0 760 260" preserveAspectRatio="none"></svg>
+      <div id="trenderr" class="err"></div>
+    </div>
+  </section>
+
+  <div class="col">
+    <section class="card">
+      <h2><span>Alerts</span><span id="alertcount" class="small"></span></h2>
+      <div class="body" id="alerts">-</div>
+    </section>
+  </div>
+
+  <section class="card full">
+    <h2><span>All tracks with an open heat event (select a row for its worker pack)</span><span class="small">Maximo incidents</span></h2>
+    <div class="body"><div id="tracks">-</div></div>
+  </section>
+
+  <section class="card full">
+    <h2><span id="packtitle">Worker pack</span><span class="small">Maximo: asset, location, hazards, permit, work order</span></h2>
+    <div class="body" id="pack">Select a track above.</div>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+let selected = "TS-1142";
+let lastTracks = [];
+
+async function j(url) {
+  const r = await fetch(url);
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || r.status);
+  return d;
+}
+
+function drawChart(points, limit) {
+  const svg = $("chart"); const W = 760, H = 260, L = 44, R = 14, T = 12, B = 28;
+  if (!points.length) { svg.innerHTML = ""; return; }
+  const ts = points.map(p => new Date(p.t).getTime());
+  const t0 = Math.min(...ts), t1 = Math.max(...ts);
+  const n = Math.max(points.length - 1, 1);
+  const temps = points.map(p => p.temp);
+  const lo = Math.floor(Math.min(...temps, limit) - 3), hi = Math.ceil(Math.max(...temps, limit) + 2);
+  const x = i => L + i / n * (W - L - R);
+  const y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+  let s = "";
+  for (let v = lo; v <= hi; v += 2) {
+    s += `<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#e0e0e0"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  }
+  s += `<rect x="${L}" y="${T}" width="${W-L-R}" height="${Math.max(0, y(limit)-T)}" fill="#da1e28" opacity=".07"/>`;
+  s += `<line x1="${L}" x2="${W-R}" y1="${y(limit)}" y2="${y(limit)}" stroke="#da1e28" stroke-dasharray="6 4"/>`;
+  s += `<text x="${W-R}" y="${y(limit)-5}" text-anchor="end" style="fill:#da1e28">limit ${limit} C</text>`;
+  const path = points.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.temp).toFixed(1)}`).join(" ");
+  s += `<path d="${path}" fill="none" stroke="#0f62fe" stroke-width="2"/>`;
+  points.forEach((p, i) => {
+    const over = p.temp > limit;
+    s += `<circle cx="${x(i).toFixed(1)}" cy="${y(p.temp).toFixed(1)}" r="${over ? 5 : 3}" fill="${over ? "#da1e28" : "#0f62fe"}"><title>${p.temp} C at ${p.t}</title></circle>`;
+  });
+  const fmt = t => new Date(t).toISOString().slice(5, 16).replace("T", " ");
+  s += `<text x="${L}" y="${H-8}">${fmt(t0)}</text><text x="${W-R}" y="${H-8}" text-anchor="end">${fmt(t1)} UTC</text>`;
+  svg.innerHTML = s;
+}
+
+async function loadTrend() {
+  try {
+    const d = await j("/api/trend");
+    $("trenderr").textContent = "";
+    const pts = d.points.slice(-40);
+    drawChart(pts, d.limit);
+    const last = pts[pts.length - 1];
+    if (last) {
+      const over = last.temp > d.limit;
+      $("k-now").textContent = last.temp.toFixed(1) + " C"; $("k-now").className = "v " + (over ? "over" : "ok");
+      $("k-mar").textContent = (d.limit - last.temp).toFixed(1) + " C"; $("k-mar").className = "v " + (over ? "over" : "ok");
+      $("k-vib").textContent = last.vib == null ? "-" : last.vib;
+    }
+    $("k-lim").textContent = d.limit + " C";
+    $("trendnote").textContent = pts.length + " readings, red = over limit";
+  } catch (e) { $("trenderr").textContent = "Trend: " + e.message; }
+}
+
+async function loadAlerts() {
+  try {
+    const a = await j("/api/alerts");
+    $("alertcount").textContent = a.length + " from Monitor";
+    $("alerts").innerHTML = a.length ? "<table><tr><th>When (UTC)</th><th>Alert</th><th>Sev</th><th>Status</th></tr>" +
+      a.slice(0, 8).map(x => `<tr><td>${esc(x.time.slice(5, 19).replace("T", " "))}</td><td>${esc(x.name)}<br><span class="small">${esc(x.device)}</span></td>` +
+        `<td><span class="tag ${x.severity === "High" ? "high" : "med"}">${esc(x.severity)}</span></td><td>${esc(x.status)}</td></tr>`).join("") + "</table>"
+      : "<span class='small'>No alerts. Rail temperature is within the limit.</span>";
+  } catch (e) { $("alerts").innerHTML = `<div class="err">Alerts: ${esc(e.message)}</div>`; }
+}
+
+async function loadTracks() {
+  try {
+    lastTracks = await j("/api/tracks");
+    $("tracks").innerHTML = "<table><tr><th>Event</th><th>Track</th><th>Location</th><th>Description</th><th>Urgency</th><th>Health</th><th>Open work orders</th><th>Live sensor</th></tr>" +
+      lastTracks.map(t => `<tr class="click ${t.assetnum === selected ? "sel" : ""}" data-a="${esc(t.assetnum)}">` +
+        `<td>${esc(t.ticketid)}<br><span class="small">${esc(t.status)}</span></td><td><b>${esc(t.assetnum)}</b></td><td>${esc(t.location || "")}</td>` +
+        `<td>${esc(t.description)}</td><td><span class="tag ${t.urgency == 1 ? "high" : t.urgency == 2 ? "med" : "low"}">${t.urgency == 1 ? "Critical" : t.urgency == 2 ? "Watch" : "Monitor"}</span></td>` +
+        `<td>${t.health == null ? "" : Number(t.health).toFixed(0)}</td>` +
+        `<td>${t.workorders.length ? t.workorders.map(w => `<b>${esc(w.wonum)}</b> ${esc(w.status)}`).join("<br>") : "<span class='small'>none</span>"}</td>` +
+        `<td>${t.has_sensor ? "<span class='tag blue'>TRACK-01</span>" : "<span class='small'>forecast only</span>"}</td></tr>`).join("") + "</table>";
+    document.querySelectorAll("#tracks tr.click").forEach(r => r.onclick = () => { selected = r.dataset.a; loadTracks(); loadPack(); });
+  } catch (e) { $("tracks").innerHTML = `<div class="err">Tracks: ${esc(e.message)}</div>`; }
+}
+
+async function loadPack() {
+  $("packtitle").textContent = "Worker pack - " + selected;
+  try {
+    const p = await j("/api/pack?asset=" + encodeURIComponent(selected));
+    const a = p.asset || {}, l = p.location || {};
+    const hz = (p.hazards || []).map(h => `<div class="haz ${h.source === "LOCATION" ? "loc" : ""}"><b>${esc(h.hazardid)}: ${esc(h.description)} <span class="small">(${h.source === "LOCATION" ? "location" : "asset"})</span></b><ul>` +
+      h.precautions.map(x => `<li>${esc(x.description)}</li>`).join("") + "</ul></div>").join("") || "<span class='small'>No hazards linked to this asset or location.</span>";
+    const permits = (p.permits || []).map(x => `<tr><td><b>${esc(x.permitworknum)}</b></td><td>${esc(x.description)}</td><td><span class="tag ${x.status === "ISSUED" ? "low" : "med"}">${esc(x.status)}</span></td></tr>`).join("")
+      || "<tr><td colspan=3 class='small'>No line block or permit on this asset.</td></tr>";
+    const wos = (p.workorders || []).map(w => `<tr><td><b>${esc(w.wonum)}</b></td><td>${esc(w.description)}<br><span class="small">${esc(w.jpnum)} ${w.origrecordid ? "from " + esc(w.origrecordid) : ""}</span></td><td>${esc(w.status)}</td></tr>` +
+      (w.tasks.length ? `<tr><td></td><td colspan=2><ol class="small" style="margin:0 0 0 16px;padding:0">${w.tasks.map(t => `<li>${esc(t.description)}</li>`).join("")}</ol></td></tr>` : "")).join("")
+      || "<tr><td colspan=3 class='small'>No open work order yet.</td></tr>";
+    $("pack").innerHTML = `<div class="grid2"><div>
+      <div class="small">ASSET</div><p><b>${esc(a.assetnum || selected)}</b> ${esc(a.status || "")} &middot; health ${a.health == null ? "-" : Number(a.health).toFixed(0)} &middot; location ${esc(a.location || "-")}</p>
+      <div class="small">HAZARDS AND PRECAUTIONS (read before going on track)</div>${hz}
+      <div class="small" style="margin-top:10px">LINE BLOCK / PERMIT TO WORK</div><table>${permits}</table>
+      <div class="small" style="margin-top:10px">OPEN WORK ORDERS AND JOB PLAN</div><table>${wos}</table>
+    </div><div>
+      <div class="small">LOCATION - ${esc(l.location || "")} ${esc(l.description || "")}</div><pre>${esc(l.details || "No location details recorded.")}</pre>
+      <div class="small" style="margin-top:10px">TRACK DETAILS AND WHAT TO CHECK</div><pre>${esc(a.details || "No asset details recorded.")}</pre>
+    </div></div>`;
+  } catch (e) { $("pack").innerHTML = `<div class="err">Worker pack: ${esc(e.message)}</div>`; }
+}
+
+async function refresh() {
+  await Promise.all([loadTrend(), loadAlerts(), loadTracks()]);
+  $("stamp").textContent = new Date().toLocaleTimeString();
+}
+refresh(); loadPack();
+setInterval(refresh, 10000);
+setInterval(loadPack, 20000);
+</script>
+</body>
+</html>

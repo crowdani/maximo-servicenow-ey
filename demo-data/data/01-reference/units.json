@@ -1,0 +1,22 @@
+[
+  {
+    "measureunitid": "TONNE",
+    "description": "Tonne",
+    "abbreviation": "t"
+  },
+  {
+    "measureunitid": "EACH",
+    "description": "Each",
+    "abbreviation": "ea"
+  },
+  {
+    "measureunitid": "MM",
+    "description": "Millimetre",
+    "abbreviation": "mm"
+  },
+  {
+    "measureunitid": "DEGC",
+    "description": "Degrees Celsius",
+    "abbreviation": "degC"
+  }
+]

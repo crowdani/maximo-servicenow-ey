@@ -1,0 +1,27 @@
+[
+  {
+    "wonum": "WO-88305",
+    "siteid": "WALES",
+    "jpnum": "JP-CWR-04",
+    "owner": "SPATEL",
+    "supervisor": "JREYES",
+    "reportedby": "AMORENO",
+    "estdur": 4.0,
+    "schedstart": "2026-12-02T01:00:00+00:00",
+    "schedfinish": "2026-12-02T05:00:00+00:00"
+  },
+  {
+    "wonum": "WO-88231",
+    "siteid": "WALES",
+    "owner": "SPATEL",
+    "estdur": 4.0,
+    "schedstart": "2026-12-04T01:00:00+00:00",
+    "schedfinish": "2026-12-04T05:00:00+00:00"
+  },
+  {
+    "wonum": "WO-88311",
+    "siteid": "WALES",
+    "owner": "AMORENO",
+    "description": "Sleeper replacement follow-up, TS-1142 at 41+655 (cracked sleeper)"
+  }
+]

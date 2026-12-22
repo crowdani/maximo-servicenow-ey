@@ -1,0 +1,67 @@
+{
+  "call": "POST create sensor asset with meters",
+  "purpose": "Create the sensor asset <assetnum>-S3 with its two meters (only needed when a section has no sensor yet).",
+  "used_by_app": "rr.ensure_sensor",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiasset",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "assetnum"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "assetnum": "9001040992-S3",
+      "description": "Track sensor S3 - lateral movement and rail temperature, 9001040992",
+      "status": "OPERATING",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "assetmeter": [
+        {
+          "metername": "LATMOVE",
+          "active": true,
+          "avgcalcmethod": "ALL",
+          "linearassetmeterid": 0
+        },
+        {
+          "metername": "RAILTEMP",
+          "active": true,
+          "avgcalcmethod": "ALL",
+          "linearassetmeterid": 0
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--"
+    },
+    "body": {
+      "assetnum": "9001040992-S3"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "new sensor id",
+        "rule": "<parent assetnum>-S3",
+        "links_to": "parent section (call 01)"
+      },
+      "assetmeter[].metername": {
+        "is": "meter that must already exist in the meter master",
+        "values": "LATMOVE, RAILTEMP"
+      },
+      "Location header": {
+        "is": "href of the new asset",
+        "source": "response header"
+      }
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "title": "Rail heat risk - TS-1142",
+  "cards": [
+    {
+      "id": "temp_latest",
+      "title": "Rail temp now (C)",
+      "type": "VALUE",
+      "size": "SMALL",
+      "content": {
+        "attributes": [
+          {
+            "dataSourceId": "temperature_Minute_Last",
+            "label": "Rail temp now (C)",
+            "precision": 1,
+            "thresholds": [
+              {
+                "color": "#da1e28",
+                "comparison": ">",
+                "icon": "icon--warning",
+                "value": 48
+              },
+              {
+                "color": "#24a148",
+                "comparison": "<=",
+                "icon": "icon--checkmark--outline",
+                "value": 48
+              }
+            ]
+          }
+        ]
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "last",
+            "attribute": "temperature_Minute_Last",
+            "id": "temperature_Minute_Last"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "minute"
+      }
+    },
+    {
+      "id": "temp_max",
+      "title": "Rail temp max (C)",
+      "type": "VALUE",
+      "size": "SMALL",
+      "content": {
+        "attributes": [
+          {
+            "dataSourceId": "temperature_Minute_Maximum",
+            "label": "Rail temp max (C)",
+            "precision": 1,
+            "thresholds": [
+              {
+                "color": "#da1e28",
+                "comparison": ">",
+                "icon": "icon--warning",
+                "value": 48
+              },
+              {
+                "color": "#24a148",
+                "comparison": "<=",
+                "icon": "icon--checkmark--outline",
+                "value": 48
+              }
+            ]
+          }
+        ]
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "last",
+            "attribute": "temperature_Minute_Maximum",
+            "id": "temperature_Minute_Maximum"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "minute"
+      }
+    },
+    {
+      "id": "temp_mean",
+      "title": "Rail temp mean (C)",
+      "type": "VALUE",
+      "size": "SMALL",
+      "content": {
+        "attributes": [
+          {
+            "dataSourceId": "temperature_Minute_Mean",
+            "label": "Rail temp mean (C)",
+            "precision": 1
+          }
+        ]
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "last",
+            "attribute": "temperature_Minute_Mean",
+            "id": "temperature_Minute_Mean"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "minute"
+      }
+    },
+    {
+      "id": "vib_max",
+      "title": "Vibration max",
+      "type": "VALUE",
+      "size": "SMALL",
+      "content": {
+        "attributes": [
+          {
+            "dataSourceId": "vibration_Minute_Maximum",
+            "label": "Vibration max",
+            "precision": 1
+          }
+        ]
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "last",
+            "attribute": "vibration_Minute_Maximum",
+            "id": "vibration_Minute_Maximum"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "minute"
+      }
+    },
+    {
+      "id": "temp_trend",
+      "title": "Rail temperature - mean vs max (limit 48 C)",
+      "type": "TIMESERIES",
+      "size": "LARGE",
+      "content": {
+        "series": [
+          {
+            "dataSourceId": "temperature_Minute_Mean",
+            "label": "Mean"
+          },
+          {
+            "dataSourceId": "temperature_Minute_Maximum",
+            "label": "Max"
+          }
+        ],
+        "xLabel": "Time",
+        "yLabel": "C"
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "mean",
+            "attribute": "temperature_Minute_Mean",
+            "id": "temperature_Minute_Mean"
+          },
+          {
+            "aggregator": "mean",
+            "attribute": "temperature_Minute_Maximum",
+            "id": "temperature_Minute_Maximum"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "5min"
+      }
+    },
+    {
+      "id": "vib_trend",
+      "title": "Vibration - mean vs max",
+      "type": "TIMESERIES",
+      "size": "LARGE",
+      "content": {
+        "series": [
+          {
+            "dataSourceId": "vibration_Minute_Mean",
+            "label": "Mean"
+          },
+          {
+            "dataSourceId": "vibration_Minute_Maximum",
+            "label": "Max"
+          }
+        ],
+        "xLabel": "Time",
+        "yLabel": "um"
+      },
+      "dataSource": {
+        "attributes": [
+          {
+            "aggregator": "mean",
+            "attribute": "vibration_Minute_Mean",
+            "id": "vibration_Minute_Mean"
+          },
+          {
+            "aggregator": "mean",
+            "attribute": "vibration_Minute_Maximum",
+            "id": "vibration_Minute_Maximum"
+          }
+        ],
+        "range": {
+          "count": -1,
+          "interval": "day",
+          "type": "rolling"
+        },
+        "timeGrain": "5min"
+      }
+    }
+  ]
+}

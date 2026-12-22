@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>5 · Alex – Residual risk reassessment</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top"><div class="logo">ServiceNow <b>●</b> Rail Resilience Workspace</div><div class="search">Search events, assets, requests…</div><div class="sp"></div><div class="user">Alex Moreno <span class="avatar">AM</span></div></div>
+<div class="persona"><span class="pill">PERSONA 5 · Reassess</span><span class="name">Alex</span><span class="role">Track Maintenance Engineer – residual risk reassessment</span><span class="quote">“Completion is not assurance”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>EVT-2041 · Reassess residual risk – TS-1142</h1><div class="sub">WO-88305 reported <b>Work complete</b> 04:42 · Current control: <span class="tag t-warn">TSR 20 mph in force</span></div></div>
+<div class="actions"><span class="btn">Open work order</span><span class="btn">Request re-inspection</span></div></div>
+
+<div class="c6 card"><h3>Before vs after – field evidence <span class="sys"><span class="mx">MAXIMO</span></span></h3>
+<table><tr><th>Measure</th><th>Before</th><th>After</th><th>Limit</th></tr>
+<tr><td>Lateral alignment</td><td>+2.4 mm</td><td><b style="color:#198038">+0.4 mm</b></td><td>±1.0</td></tr>
+<tr><td>Ballast depth @41+620</td><td>85 mm</td><td><b style="color:#198038">158 mm</b></td><td>≥150</td></tr>
+<tr><td>Rail temp margin</td><td>–</td><td><b>–5 °C</b> (53 forecast)</td><td>stress-free 48</td></tr>
+<tr><td>Open defects</td><td>1</td><td><span class="tag t-warn">1 cracked sleeper</span></td><td>0 critical</td></tr></table>
+<div style="display:flex;gap:8px;margin-top:10px"><div class="photo" style="flex:1"><span>BEFORE</span></div><div class="photo" style="flex:1"><span>AFTER</span></div></div></div>
+
+<div class="c6 card"><h3>Live telemetry & latest forecast <span class="sys"><span class="mx">MAXIMO MONITOR</span></span></h3>
+<svg viewBox="0 0 520 170" width="100%"><rect x="30" y="8" width="480" height="120" fill="#fafbfc" stroke="#dfe3e8"/>
+<line x1="30" y1="40" x2="510" y2="40" stroke="#da1e28" stroke-dasharray="5 4"/>
+<text x="36" y="36" font-size="10" fill="#da1e28">Limit</text>
+<polyline fill="none" stroke="#6929c4" stroke-width="2.5" points="30,90 110,86 190,84 230,60 250,100 310,98 350,96"/>
+<text x="232" y="56" font-size="10" fill="#6929c4">sensor S3 – step change after work</text>
+<polyline fill="none" stroke="#0f62fe" stroke-width="2.5" stroke-dasharray="4 3" points="350,96 410,70 470,48 510,58"/>
+<line x1="350" y1="8" x2="350" y2="128" stroke="#8d96a0"/><text x="354" y="22" font-size="10" fill="#5b6672">now</text>
+<text x="36" y="146" font-size="10" fill="#5b6672">Mon</text><text x="240" y="146" font-size="10" fill="#5b6672">Wed</text><text x="440" y="146" font-size="10" fill="#5b6672">Thu</text></svg>
+<dl class="kv" style="margin-top:6px"><dt>Sensor drift</dt><dd>Stable 6 h post-work</dd><dt>Forecast</dt><dd>Peak 53 °C Thu – unchanged</dd><dt>Confidence</dt><dd>91% (up from 82%)</dd></dl></div>
+
+<div class="c8 card"><h3>Reassessment checklist</h3>
+<div class="chk on"><i>✓</i>Work order status & labour/material match plan</div>
+<div class="chk on"><i>✓</i>After evidence within tolerance</div>
+<div class="chk on"><i>✓</i>Live telemetry stable ≥ 6 h</div>
+<div class="chk off"><i>!</i>Peak heat not yet passed – Thursday 14:00 is the highest-risk period</div>
+<div class="chk on"><i>✓</i>Defect follow-up WO-88311 raised (low risk)</div>
+<div class="auto" style="margin-top:10px"><b>Assistance:</b> automation pre-populates this comparison; the recommendation below remains Alex’s decision.</div></div>
+
+<div class="c4"><div class="decision"><h3>Operating-control decision</h3>
+<div class="choices"><span class="choice">Confirm risk controlled</span><span class="choice on">Extend TSR</span><span class="choice">Change control</span></div>
+<div class="field"><label>Recommendation to Morgan</label><textarea class="input">Work effective, but retain 20 mph TSR through Thu 20:00 peak; then lift if sensor S3 &lt; 0.8 mm.</textarea></div>
+<span class="btn primary block">Send recommendation to Morgan</span></div></div>
+</div>
+<div class="footnav"><a href="04-jordan-deliver-mobile.html">← 4 Jordan</a> · <a href="index.html">⌂ Journey</a> · <a href="06-morgan-authorise.html">6 Morgan · Authorise →</a></div>
+</div></body></html>

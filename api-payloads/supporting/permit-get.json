@@ -1,0 +1,49 @@
+{
+  "call": "GET line-block permit for an asset",
+  "purpose": "Find the ISSUED permit to attach to the WO.",
+  "used_by_app": "rr.event_bundle, ensure_permit",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiplusgpermitwork",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "assetnum=\"9001040992\" and siteid=\"WALES\" and status=\"ISSUED\"",
+      "oslc.select": "permitworknum,status,description,workorderid",
+      "oslc.pageSize": "20"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "description": "Line block for 9001040992 (scenario)",
+        "assetnum": "9001040992",
+        "siteid": "WALES",
+        "href": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-",
+        "permitworknum": "1006",
+        "status": "ISSUED"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "permitworknum": {
+        "is": "permit number",
+        "links_to": "wo.plusgpermitworknum (workorder/07)"
+      },
+      "assetnum": {
+        "is": "asset",
+        "links_to": "asset/01"
+      },
+      "workorderid": {
+        "is": "WO database id once attached (null before)"
+      }
+    }
+  }
+}

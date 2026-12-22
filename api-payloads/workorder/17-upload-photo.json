@@ -1,0 +1,44 @@
+{
+  "call": "POST upload an attachment to a work order",
+  "purpose": "Before/after/defect photo. Raw bytes in the body, metadata in headers.",
+  "used_by_app": "rr.wo_photo",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "x-document-meta": "FILE/Attachments",
+      "slug": "19281-before-ballast.jpg",
+      "x-document-description": "BEFORE photo ballast.jpg",
+      "Content-Type": "image/jpeg"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": "<raw image bytes, NOT JSON>"
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: 201 with the new doclink in Location"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "WO href id",
+        "source": "workorder/07 or oslc.select=href"
+      },
+      "slug": {
+        "is": "file name; convention <wonum>-<before|after|defect>-<name>",
+        "links_to": "wonum"
+      },
+      "x-document-meta": {
+        "is": "constant FILE/Attachments"
+      },
+      "x-document-description": {
+        "limit": "100 characters"
+      }
+    }
+  }
+}

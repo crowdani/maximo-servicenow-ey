@@ -1,0 +1,22 @@
+[
+  {
+    "itemnum": "BALLAST-T",
+    "description": "Track ballast, 50 mm graded (tonne)",
+    "itemsetid": "NRITEMS",
+    "orderunit": "TONNE",
+    "issueunit": "TONNE",
+    "status": "ACTIVE",
+    "rotating": false,
+    "lottype": "NOLOT"
+  },
+  {
+    "itemnum": "CLAMP-RAIL",
+    "description": "Rail clamp, CWR de-stress (each)",
+    "itemsetid": "NRITEMS",
+    "orderunit": "EACH",
+    "issueunit": "EACH",
+    "status": "ACTIVE",
+    "rotating": false,
+    "lottype": "NOLOT"
+  }
+]

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resilient Railway · live apps on Maximo</title>
+<link rel="stylesheet" href="static/carbon.css"><link rel="stylesheet" href="static/rr.css"></head>
+<body><div class="rr-loading">Loading…</div>
+<script src="static/rr.js"></script>
+<script>
+const APPS = {
+ alerts:["Live alerts","Every track section with a heat limit or an open event, ranked: sensor vs limit, model prediction, open events."],
+ geo:["Geo map","Where each track section is and its geometry: map of the Welsh network, length, bearing, curvature, waymarks, sensor, limit and events."],
+ inbasket:["In-basket","What is waiting for you: events, work orders and sections, computed from Maximo."],
+ detect:["1 Detect","Forecast, telemetry and evidence for the event; raise a heat event."],
+ judge:["2 Judge","Validate the evidence, add local knowledge, decide Escalate / Hold / Downgrade / Monitor."],
+ plan:["3 Plan","Compare options and create the work order from job plan JP-CWR-04 with labour, materials, permit and hazards."],
+ deliver:["4 Deliver","Start, complete steps, photos, measurements, materials, labour, defects, exceptions, sign-off."],
+ reassess:["5 Reassess","Before/after evidence and telemetry; send a recommendation; request re-inspection."],
+ authorise:["6 Authorise","Approve, reject or return the recommendation with an audited note."],
+ closure:["7 Close","Closure gates computed live; close the work order and resolve the event."],
+ improve:["8 Improve","Pattern analysis across sections and a regime change proposal."],
+ invest:["9 Invest","Evidence-ranked portfolio and investment decisions."]};
+async function page(main, cfg) {
+  const me = RR.state.me, [events, bk, me0] = await Promise.all([RR.api("/api/events"), RR.api("/api/inbasket"), RR.api("/api/me")]);
+  const mine = ["alerts", "geo", "inbasket", ...me.apps.filter(a => !["alerts", "geo", "inbasket"].includes(a))];
+  main.innerHTML = `<div class="rr-title"><div><h1>Hello ${RR.esc(me.name.split(" ")[0])}</h1>
+    <div class="sub">${RR.esc(me.does)} · Live against <b>${RR.esc(me0.maximo.replace(/^https?:\/\//, ""))}</b> (${RR.esc(me0.org)}/${RR.esc(me0.site)}) · ${events.length} open event(s)</div></div></div>
+   <div class="rr-grid">
+    ${RR.card(`Your in-basket <span class="bx--tag bx--tag--${bk.items.length ? "blue" : "gray"}">${bk.items.length}</span>`, RR.basketTable(bk.items.slice(0, 8), RR.state.user === "CROW") + (bk.items.length > 8 ? `<div class="small muted">+ ${bk.items.length - 8} more</div>` : ""), "c12")}
+   </div>
+   <h3 style="margin:1.5rem 0 .5rem;font-weight:400">Your apps</h3>
+   <div class="rr-index">${mine.map(p => `<a class="bx--tile" href="${p}.html"><h3>${APPS[p][0]}</h3><p>${APPS[p][1]}</p></a>`).join("")}</div>`;
+}
+RR.boot({ page: "home", pill: "HOME" }, page);
+</script></body></html>

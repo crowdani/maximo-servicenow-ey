@@ -1,0 +1,126 @@
+{
+  "call": "GET one work order with plan, materials, labour, actuals",
+  "purpose": "Full WO view for the technician screen.",
+  "used_by_app": "rr.wo_view",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "wonum=\"19281\" and siteid=\"WALES\"",
+      "oslc.select": "wonum,description,status,assetnum,location,jpnum,wopriority,worktype,schedstart,schedfinish,actstart,actfinish,owner,supervisor,origrecordid,origrecordclass,plusgpermitworknum,wpmaterial{itemnum,itemqty,location},wplabor{craft,laborhrs,quantity},matusetrans{itemnum,quantity,linecost,description},labtrans{laborcode,craft,regularhrs,transdate}",
+      "oslc.pageSize": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "actstart": "2026-12-21T17:39:43+00:00",
+        "description": "Heat-risk response - 9001040992 (1032)",
+        "jpnum": "JP-CWR-04",
+        "origrecordid": "1032",
+        "plusgpermitworknum": "1005",
+        "assetnum": "9001040992",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-",
+        "matusetrans": [
+          {
+            "itemnum": "BALLAST-T",
+            "linecost": 539.0,
+            "quantity": -14.0,
+            "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/uxshowactualmaterial/0-10",
+            "description": "Track ballast, 50 mm graded (tonne)"
+          }
+        ],
+        "owner": "SPATEL",
+        "wopriority": 1,
+        "wpmaterial": [
+          {
+            "itemnum": "BALLAST-T",
+            "itemqty": 14.0,
+            "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/showplanmaterial/0-2927",
+            "location": "STR-CWMBACH"
+          }
+        ],
+        "worktype": "EM",
+        "wonum": "19281",
+        "wplabor": [
+          {
+            "quantity": 6,
+            "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/showplanlabor/0-3754",
+            "craft": "TRK",
+            "laborhrs": 4.0
+          }
+        ],
+        "schedfinish": "2026-12-22T03:39:13+00:00",
+        "labtrans": [
+          {
+            "regularhrs": 4.0,
+            "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/uxshowactuallabor/0-8",
+            "craft": "TRK",
+            "transdate": "2026-12-21T17:38:51+00:00",
+            "laborcode": "NR0001"
+          }
+        ],
+        "schedstart": "2026-12-21T23:39:13+00:00",
+        "actfinish": "2026-12-21T17:41:13+00:00",
+        "supervisor": "JREYES",
+        "origrecordclass": "INCIDENT",
+        "status": "CLOSE"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "wonum": {
+        "is": "work order number",
+        "links_to": "tasks (parent), worklogs (recordkey), labtrans.refwo, follow-up WOs (origrecordid)"
+      },
+      "origrecordid + origrecordclass": {
+        "is": "the record that caused this WO",
+        "links_to": "incident.ticketid when class=INCIDENT; parent wo.wonum when class=WORKORDER"
+      },
+      "assetnum": {
+        "is": "asset worked on",
+        "links_to": "asset/01"
+      },
+      "jpnum": {
+        "is": "job plan",
+        "links_to": "supporting/jobplan"
+      },
+      "plusgpermitworknum": {
+        "is": "line-block permit",
+        "links_to": "supporting/permit"
+      },
+      "wpmaterial[].itemnum/location": {
+        "is": "PLANNED material",
+        "links_to": "inventory itemnum + location"
+      },
+      "wplabor[].craft": {
+        "is": "PLANNED labour",
+        "links_to": "craft master (TRK etc)"
+      },
+      "matusetrans": {
+        "is": "ISSUED material (negative quantity = issue)"
+      },
+      "labtrans[].laborcode": {
+        "is": "ACTUAL labour",
+        "links_to": "labor.laborcode"
+      },
+      "owner / supervisor": {
+        "is": "person ids",
+        "links_to": "person.personid"
+      }
+    },
+    "notes": [
+      "The last path segment of any Maximo href is '_' + base64(<key parts joined by '/'>) with '=' replaced by '-'. It is NOT a database id. Easier: query by the business key (wonum, assetnum, ticketid) with oslc.select=href and use the href returned.",
+      "Safety hazards on the WO: add wosafetylink{hazardid} to oslc.select (hazards RRELEC, RRACCESS... link to asset/09)."
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "lrm": "YARDAGE",
+  "description": "Yards from the ELR zero (miles x 1760 + yards), NWR Track Model",
+  "measureunitid": "YARDS",
+  "basemeasureunitid": "YARDS",
+  "offsetmeasureunitid": "YARDS"
+ }
+]

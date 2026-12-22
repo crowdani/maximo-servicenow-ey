@@ -1,0 +1,62 @@
+[
+  {
+    "personid": "AMORENO",
+    "firstname": "Alex",
+    "lastname": "Moreno",
+    "displayname": "Alex Moreno",
+    "title": "Track Maintenance Engineer",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  },
+  {
+    "personid": "SPATEL",
+    "firstname": "Sam",
+    "lastname": "Patel",
+    "displayname": "Sam Patel",
+    "title": "Section Planner",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  },
+  {
+    "personid": "JREYES",
+    "firstname": "Jordan",
+    "lastname": "Reyes",
+    "displayname": "Jordan Reyes",
+    "title": "Team Leader Crew 4 (PTS/COSS)",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  },
+  {
+    "personid": "MELLIS",
+    "firstname": "Morgan",
+    "lastname": "Ellis",
+    "displayname": "Morgan Ellis",
+    "title": "Route Operations Controller",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  },
+  {
+    "personid": "RCHEN",
+    "firstname": "Riley",
+    "lastname": "Chen",
+    "displayname": "Riley Chen",
+    "title": "Asset Strategy Manager",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  },
+  {
+    "personid": "TBROOKS",
+    "firstname": "Taylor",
+    "lastname": "Brooks",
+    "displayname": "Taylor Brooks",
+    "title": "Route Asset Director",
+    "status": "ACTIVE",
+    "locationorg": "NWRAIL",
+    "locationsite": "WALES"
+  }
+]

@@ -1,0 +1,268 @@
+[
+ {
+  "jpnum": "JP-TRK-VIS",
+  "description": "Track visual inspection: main and slow lines (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 4.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "PTS card, COSS briefing and line block checked; lookout system tested"
+   },
+   {
+    "jptask": 20,
+    "description": "Walk the line: rail, fastenings, sleepers, ballast shoulder and drainage"
+   },
+   {
+    "jptask": 30,
+    "description": "Measure ballast depth every 20 m; record anything under 150 mm"
+   },
+   {
+    "jptask": 40,
+    "description": "Check rail temperature against the asset limit; record neutral temperature on CWR"
+   },
+   {
+    "jptask": 50,
+    "description": "Record defects with mileage; report any kink or alignment shift at once"
+   },
+   {
+    "jptask": 60,
+    "description": "Hand back to the Route Controller and file the inspection record"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 2,
+    "laborhrs": 4.0
+   }
+  ],
+  "jobmaterial": [
+   {
+    "jptask": 20,
+    "itemnum": "CLAMP-RAIL",
+    "itemqty": 1,
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "storelocsite": "WALES"
+   }
+  ]
+ },
+ {
+  "jpnum": "JP-TRK-FRT",
+  "description": "Track inspection: goods and loop lines (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 3.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "Site briefing, protection arranged with the controller"
+   },
+   {
+    "jptask": 20,
+    "description": "Walk the line: rail, joints, fastenings, ballast and spillage"
+   },
+   {
+    "jptask": 30,
+    "description": "Check wagon-end clearance and drainage"
+   },
+   {
+    "jptask": 40,
+    "description": "Record defects with mileage and report"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 2,
+    "laborhrs": 3.0
+   }
+  ],
+  "jobmaterial": [
+   {
+    "jptask": 20,
+    "itemnum": "FISHPLATE",
+    "itemqty": 1,
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "storelocsite": "WALES"
+   }
+  ]
+ },
+ {
+  "jpnum": "JP-TRK-SWX",
+  "description": "Switch and crossing inspection: crossovers (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 5.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "Site briefing; points scotched and clipped before work"
+   },
+   {
+    "jptask": 20,
+    "description": "Inspect switch blades, stretcher bars, crossing nose and check rails"
+   },
+   {
+    "jptask": 30,
+    "description": "Check detection and lock operation with the signaller"
+   },
+   {
+    "jptask": 40,
+    "description": "Lubricate and adjust; record gauge and wear"
+   },
+   {
+    "jptask": 50,
+    "description": "Remove scotches, confirm the points move freely, hand back to the signaller"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 3,
+    "laborhrs": 5.0
+   }
+  ],
+  "jobmaterial": [
+   {
+    "jptask": 20,
+    "itemnum": "STRETCHER",
+    "itemqty": 1,
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "storelocsite": "WALES"
+   }
+  ]
+ },
+ {
+  "jpnum": "JP-TRK-SID",
+  "description": "Siding and yard track inspection (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 3.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "Agree yard protection with the yard controller"
+   },
+   {
+    "jptask": 20,
+    "description": "Walk the siding: rail, sleepers, joints and ballast"
+   },
+   {
+    "jptask": 30,
+    "description": "Check buffer stops, access and vegetation"
+   },
+   {
+    "jptask": 40,
+    "description": "Record defects with mileage and report"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 2,
+    "laborhrs": 3.0
+   }
+  ],
+  "jobmaterial": [
+   {
+    "jptask": 20,
+    "itemnum": "SLP-TMBR",
+    "itemqty": 1,
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "storelocsite": "WALES"
+   }
+  ]
+ },
+ {
+  "jpnum": "JP-TRK-3P",
+  "description": "Third-party track interface check (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 2.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "Contact the owner, agree access and obtain induction"
+   },
+   {
+    "jptask": 20,
+    "description": "Visual check of the boundary and interface with the Network Rail line"
+   },
+   {
+    "jptask": 30,
+    "description": "Record condition, report any defect to the owner in writing"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 2,
+    "laborhrs": 2.0
+   }
+  ]
+ },
+ {
+  "jpnum": "JP-TRK-HEAT",
+  "description": "CWR heat patrol: hot-weather rail inspection (illustrative)",
+  "orgid": "NWRAIL",
+  "siteid": "WALES",
+  "status": "ACTIVE",
+  "jpduration": 3.0,
+  "jobtask": [
+   {
+    "jptask": 10,
+    "description": "Brief the crew on the heat-risk safety plan; confirm the rail temperature limit"
+   },
+   {
+    "jptask": 20,
+    "description": "Walk the line looking for sun kinks, track shift and loose clamps"
+   },
+   {
+    "jptask": 30,
+    "description": "Read rail temperature with the hand-held probe and compare with the sensor"
+   },
+   {
+    "jptask": 40,
+    "description": "If lateral movement is over 10 mm or a kink is visible: stop, clear the line, call Control"
+   },
+   {
+    "jptask": 50,
+    "description": "Record findings and hand back"
+   }
+  ],
+  "joblabor": [
+   {
+    "jptask": 10,
+    "craft": "TRK",
+    "quantity": 2,
+    "laborhrs": 3.0
+   }
+  ],
+  "jobmaterial": [
+   {
+    "jptask": 20,
+    "itemnum": "CLAMP-RAIL",
+    "itemqty": 2,
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "storelocsite": "WALES"
+   }
+  ]
+ }
+]

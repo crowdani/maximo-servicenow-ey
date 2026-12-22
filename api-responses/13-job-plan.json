@@ -1,0 +1,49 @@
+{
+  "member": [
+    {
+      "status_description": "Active",
+      "jpduration": 4.0,
+      "description": "CWR heat-risk intervention: ballast top-up and de-stress",
+      "jpnum": "JP-CWR-04",
+      "orgid": "NWRAIL",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT",
+      "jobtask": [
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/0-7",
+          "description": "Sensor check TS-1142-S3 and capture before/after photos",
+          "jptask": 60
+        },
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/1-6",
+          "description": "De-stress check and record rail neutral temperature",
+          "jptask": 50
+        },
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/2-5",
+          "description": "Fit rail clamps at distressed fastenings",
+          "jptask": 40
+        },
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/3-4",
+          "description": "Top up ballast (14.2 t) and tamp",
+          "jptask": 30
+        },
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/4-3",
+          "description": "Inspect ballast profile and measure ballast depth at 41+300 to 41+700",
+          "jptask": 20
+        },
+        {
+          "localref": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT/jobtask/5-2",
+          "description": "Brief crew, confirm line block LB-0412 and PTS/COSS protection",
+          "jptask": 10
+        }
+      ],
+      "status": "ACTIVE"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

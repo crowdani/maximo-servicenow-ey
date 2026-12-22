@@ -1,0 +1,28 @@
+{
+  "member": [
+    {
+      "status_description": "Closed",
+      "ticketuid": 355,
+      "reportdate": "2026-12-21T14:24:09+00:00",
+      "class_description": "Incident",
+      "description": "Heat buckling risk - 9001040992 (scenario)",
+      "actualfinish": "2026-12-21T17:41:27+00:00",
+      "reportedby": "CROW",
+      "orgid": "NWRAIL",
+      "statusdate": "2026-12-21T18:08:04+00:00",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "actualstart": "2026-12-21T17:41:27+00:00",
+      "siteid": "WALES",
+      "location": "ELR-SWM2",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzMg--",
+      "affectedperson": "CROW",
+      "class": "INCIDENT",
+      "ticketid": "1032",
+      "status": "CLOSED"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

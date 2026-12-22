@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Resilient Railway – Persona UX prototypes</title>
+<link rel="stylesheet" href="styles.css">
+<style>.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 24px 24px}
+.pc{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--ink)}
+.pc:hover{border-color:var(--mx)}.pc .n{font-size:12px;color:var(--muted)}.pc h2{font-size:17px;margin:2px 0}.pc p{font-size:13px;color:var(--muted);margin-top:6px}
+.hero{padding:24px}.hero h1{font-size:26px}.hero p{color:var(--muted);margin-top:6px;max-width:820px}</style></head><body><div class="app">
+<div class="hero"><h1>The people behind a resilient railway – UX prototypes</h1>
+<p>One screen per persona, designed around each role’s decision. ServiceNow orchestrates and governs; Maximo is the asset and work system of record. Automation removes searching, duplication and delay; people retain engineering, safety and investment authority.</p>
+<p style="margin-top:10px"><a class="btn primary" href="../bpmn/resilient-railway.html">Open BPMN process diagram →</a> <a class="btn" href="../bpmn/resilient-railway.bpmn">Download .bpmn</a></p></div>
+<div class="grid">
+<a class="pc" href="01-maximo-detect.html"><span class="n">1 · DETECT · System</span><h2>Maximo</h2><p>Risk correlation view – five evidence sources fused into one alert and routed to Alex.</p><span class="tag t-purple">Maximo Monitor</span></a>
+<a class="pc" href="02-alex-judge.html"><span class="n">2 · JUDGE · Track Maintenance Engineer</span><h2>Alex</h2><p>Evidence review, data validation, local knowledge and an Escalate / Hold / Downgrade / Monitor decision with rationale.</p><span class="tag t-info">ServiceNow workspace</span></a>
+<a class="pc" href="03-sam-plan.html"><span class="n">3 · PLAN · Section Planner</span><h2>Sam</h2><p>Side-by-side delivery options across access, crew, materials, service impact; one click to create the work order.</p><span class="tag t-info">ServiceNow workspace</span></a>
+<a class="pc" href="04-jordan-deliver-mobile.html"><span class="n">4 · DELIVER · Maintenance Team Leader</span><h2>Jordan</h2><p>Four-screen mobile flow: task pack, before evidence, work & defects, after evidence – with a stop/exception route.</p><span class="tag t-ok">ServiceNow Mobile</span></a>
+<a class="pc" href="05-alex-reassess.html"><span class="n">5 · REASSESS · Track Maintenance Engineer</span><h2>Alex</h2><p>Field evidence vs live telemetry and latest forecast; confirm, extend or change the operating control.</p><span class="tag t-info">ServiceNow workspace</span></a>
+<a class="pc" href="06-morgan-authorise.html"><span class="n">6 · AUTHORISE · Route Operations Controller</span><h2>Morgan</h2><p>Complete evidence pack and recommendation in one approval screen: Approve, Reject or Return.</p><span class="tag t-info">Route control console</span></a>
+<a class="pc" href="07-maximo-closure.html"><span class="n">7 · CLOSE · System</span><h2>Maximo</h2><p>Closure gate, navigable lineage timeline, single history update, and blocked-closure state.</p><span class="tag t-purple">Maximo Manage</span></a>
+<a class="pc" href="08-riley-learn.html"><span class="n">8 · IMPROVE · Asset Strategy Manager</span><h2>Riley</h2><p>Pattern analysis across exposure, defects, restrictions and response time; governed regime-change proposals.</p><span class="tag t-info">Asset strategy studio</span></a>
+<a class="pc" href="09-taylor-invest.html"><span class="n">9 · INVEST · Route Asset Director</span><h2>Taylor</h2><p>Transparent ranked portfolio with drill-through evidence; monitor / renew / adapt decisions under a capital limit.</p><span class="tag t-info">Strategic portfolio</span></a>
+</div></div></body></html>

@@ -1,0 +1,73 @@
+{
+  "member": [
+    {
+      "createby": "JREYES",
+      "logtype": "WORK",
+      "recordkey": "19281",
+      "createdate": "2026-12-21T17:39:44+00:00",
+      "description": "Work started",
+      "siteid": "WALES",
+      "worklogid": 94,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTQ-",
+      "class": "WORKORDER",
+      "orgid": "NWRAIL",
+      "logtype_description": "Work"
+    },
+    {
+      "createby": "JREYES",
+      "logtype": "WORK",
+      "recordkey": "19281",
+      "createdate": "2026-12-21T17:39:50+00:00",
+      "description": "Measurement: Ballast depth before 90 mm (limit >=150)",
+      "siteid": "WALES",
+      "worklogid": 95,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTU-",
+      "class": "WORKORDER",
+      "orgid": "NWRAIL",
+      "logtype_description": "Work"
+    },
+    {
+      "createby": "JREYES",
+      "logtype": "WORK",
+      "recordkey": "19281",
+      "createdate": "2026-12-21T17:39:50+00:00",
+      "description": "Measurement: Ballast depth after 160 mm (limit >=150)",
+      "siteid": "WALES",
+      "worklogid": 96,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTY-",
+      "class": "WORKORDER",
+      "orgid": "NWRAIL",
+      "logtype_description": "Work"
+    },
+    {
+      "createby": "JREYES",
+      "logtype": "UPDATE",
+      "recordkey": "19281",
+      "createdate": "2026-12-21T17:41:13+00:00",
+      "description": "RR-SIGNOFF: Jordan Reyes",
+      "siteid": "WALES",
+      "worklogid": 97,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTc-",
+      "class": "WORKORDER",
+      "orgid": "NWRAIL",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Closed by closure gate",
+      "createdate": "2026-12-21T17:41:25+00:00",
+      "description": "RR-CLOSURE: Closed by closure gate",
+      "orgid": "NWRAIL",
+      "createby": "MELLIS",
+      "logtype": "UPDATE",
+      "recordkey": "19281",
+      "siteid": "WALES",
+      "worklogid": 102,
+      "href": "{{BASE}}/api/os/mxapiworklog/_MTAy",
+      "class": "WORKORDER",
+      "logtype_description": "Update"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 5
+  }
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "metername": "TONNAGE",
+  "description": "Cumulative tonnage (million gross tonnes)",
+  "metertype": "CONTINUOUS",
+  "measureunitid": "MGT",
+  "readingtype": "ACTUAL"
+ },
+ {
+  "metername": "TQI",
+  "description": "Track quality index (std deviation)",
+  "metertype": "GAUGE",
+  "measureunitid": "MM",
+  "readingtype": "ACTUAL"
+ },
+ {
+  "metername": "BALLASTDEP",
+  "description": "Measured ballast depth",
+  "metertype": "GAUGE",
+  "measureunitid": "MM",
+  "readingtype": "ACTUAL"
+ },
+ {
+  "metername": "SWMOVES",
+  "description": "Switch operations (count)",
+  "metertype": "CONTINUOUS",
+  "measureunitid": "EACH",
+  "readingtype": "ACTUAL"
+ }
+]

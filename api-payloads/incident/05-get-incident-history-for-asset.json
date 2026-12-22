@@ -1,0 +1,58 @@
+{
+  "call": "GET earlier incidents on the same asset",
+  "purpose": "History panel: every other event on this track section.",
+  "used_by_app": "rr.event_bundle",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiincident",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "assetnum=\"9001040992\" and class=\"INCIDENT\" and ticketid!=\"1035\"",
+      "oslc.select": "ticketid,description,status,urgency,reportdate,actualstart,actualfinish",
+      "oslc.pageSize": "15",
+      "oslc.orderBy": "-reportdate"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "urgency": 1,
+        "reportdate": "2026-12-21T14:24:09+00:00",
+        "actualstart": "2026-12-21T17:41:27+00:00",
+        "description": "Heat buckling risk - 9001040992 (scenario)",
+        "actualfinish": "2026-12-21T17:41:27+00:00",
+        "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzMg--",
+        "ticketid": "1032",
+        "status": "CLOSED"
+      },
+      {
+        "urgency": 1,
+        "reportdate": "2026-12-21T13:22:35+00:00",
+        "actualstart": "2026-12-21T14:24:06+00:00",
+        "description": "Heat buckling risk - 9001040992 (Monitor TRACK-01, illustrative)",
+        "actualfinish": "2026-12-21T14:24:06+00:00",
+        "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzMQ--",
+        "ticketid": "1031",
+        "status": "CLOSED"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "filter",
+        "links_to": "asset/01"
+      },
+      "ticketid!=": {
+        "is": "exclude the current event"
+      }
+    }
+  }
+}

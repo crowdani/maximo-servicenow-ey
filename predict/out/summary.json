@@ -1,0 +1,39 @@
+{
+  "asset": "TS-1142",
+  "sensor": "TS-1142-S3",
+  "site": "WALES",
+  "org": "NWRAIL",
+  "as_of": "2026-12-08T12:00:00+00:00",
+  "limit_c": 48.0,
+  "peak_pred_c": 49.4,
+  "peak_date": "2026-12-10",
+  "peak_p_exceed": 0.851,
+  "hours_to_peak": 50,
+  "first_breach_date": "2026-12-10",
+  "days_over_limit_next_30": 1,
+  "days_p_over_50pct": 2,
+  "days_outside_training_range": 0,
+  "training_air_tmax_range_c": [
+    -2.1,
+    35.5
+  ],
+  "data_is_synthetic": true,
+  "model": {
+    "train_days": 546,
+    "holdout_days": 191,
+    "split": "2026-06-01",
+    "mae_c": 1.09,
+    "rmse_c": 1.34,
+    "residual_sigma_c": 1.35,
+    "holdout_breach_days_actual": 3,
+    "holdout_breach_days_predicted": 3,
+    "holdout_breach_true_positive": 3,
+    "coefficients": {
+      "air_tmax": 1.014,
+      "solar": 11.445,
+      "wind": -0.254,
+      "prev_peak": 0.036
+    },
+    "intercept": 2.66
+  }
+}

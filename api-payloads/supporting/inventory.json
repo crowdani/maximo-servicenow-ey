@@ -1,0 +1,52 @@
+{
+  "call": "GET inventory balance for an item",
+  "purpose": "Check there is stock before planning or issuing material.",
+  "used_by_app": "rr.inventory_check, wo_material",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiinventory",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "itemnum=\"BALLAST-T\" and siteid=\"WALES\"",
+      "oslc.select": "itemnum,location,avblbalance,issueunit,item{description},invbalances{binnum,curbal}",
+      "oslc.pageSize": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "itemnum": "BALLAST-T",
+        "avblbalance": 31.8,
+        "location": "STR-CWMBACH",
+        "href": "{{BASE}}/api/os/mxapiinventory/_QkFMTEFTVC1UL05SSVRFTVMvU1RSLUNXTUJBQ0gvV0FMRVM-",
+        "issueunit": "TONNE"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "itemnum": {
+        "is": "item",
+        "links_to": "wo.wpmaterial.itemnum / matusetrans.itemnum"
+      },
+      "location": {
+        "is": "storeroom",
+        "links_to": "wpmaterial.location / matusetrans.storeloc"
+      },
+      "invbalances[].binnum": {
+        "is": "bin",
+        "links_to": "matusetrans.binnum"
+      },
+      "avblbalance": {
+        "is": "available quantity"
+      }
+    }
+  }
+}

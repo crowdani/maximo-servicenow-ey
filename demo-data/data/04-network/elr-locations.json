@@ -1,0 +1,1458 @@
+[
+  {
+    "location": "ELR-ABD",
+    "description": "Engineering Line Reference ABD - 9 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.671682",
+    "plusglongitude": "-3.371139",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-APS",
+    "description": "Engineering Line Reference APS - 10 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.390298",
+    "plusglongitude": "-3.388013",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BAL",
+    "description": "Engineering Line Reference BAL - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.551552",
+    "plusglongitude": "-3.597533",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BAN1",
+    "description": "Engineering Line Reference BAN1 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.631017",
+    "plusglongitude": "-3.822358",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BAN2",
+    "description": "Engineering Line Reference BAN2 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.627106",
+    "plusglongitude": "-3.822042",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BDL",
+    "description": "Engineering Line Reference BDL - 37 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.398993",
+    "plusglongitude": "-3.279659",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BDO",
+    "description": "Engineering Line Reference BDO - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.403367",
+    "plusglongitude": "-3.259070",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BJR",
+    "description": "Engineering Line Reference BJR - 8 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.591049",
+    "plusglongitude": "-3.120883",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BRY",
+    "description": "Engineering Line Reference BRY - 32 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.429613",
+    "plusglongitude": "-3.233406",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-BSW",
+    "description": "Engineering Line Reference BSW - 12 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.584534",
+    "plusglongitude": "-2.765568",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CAM",
+    "description": "Engineering Line Reference CAM - 69 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.548931",
+    "plusglongitude": "-3.259053",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CAN",
+    "description": "Engineering Line Reference CAN - 18 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.850743",
+    "plusglongitude": "-4.309219",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CAR",
+    "description": "Engineering Line Reference CAR - 42 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.662367",
+    "plusglongitude": "-3.240608",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CCC",
+    "description": "Engineering Line Reference CCC - 55 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.475682",
+    "plusglongitude": "-3.195966",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CCD",
+    "description": "Engineering Line Reference CCD - 49 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.476231",
+    "plusglongitude": "-3.194150",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CCS",
+    "description": "Engineering Line Reference CCS - 41 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.474961",
+    "plusglongitude": "-3.194744",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CDK1",
+    "description": "Engineering Line Reference CDK1 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.471354",
+    "plusglongitude": "-3.143449",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CDK2",
+    "description": "Engineering Line Reference CDK2 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.471499",
+    "plusglongitude": "-3.142772",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CEJ",
+    "description": "Engineering Line Reference CEJ - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.476406",
+    "plusglongitude": "-3.173969",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CLL",
+    "description": "Engineering Line Reference CLL - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.478049",
+    "plusglongitude": "-3.206256",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CNH3",
+    "description": "Engineering Line Reference CNH3 - 260 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.283438",
+    "plusglongitude": "-3.976422",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CNW",
+    "description": "Engineering Line Reference CNW - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.848766",
+    "plusglongitude": "-4.313466",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CPL",
+    "description": "Engineering Line Reference CPL - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.474801",
+    "plusglongitude": "-3.196947",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CRL",
+    "description": "Engineering Line Reference CRL - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.928919",
+    "plusglongitude": "-4.992611",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CRY",
+    "description": "Engineering Line Reference CRY - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.521632",
+    "plusglongitude": "-3.199082",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-CWL2",
+    "description": "Engineering Line Reference CWL2 - 12 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.233386",
+    "plusglongitude": "-3.346049",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-DAN",
+    "description": "Engineering Line Reference DAN - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.621824",
+    "plusglongitude": "-3.897559",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-DJP",
+    "description": "Engineering Line Reference DJP - 30 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.800274",
+    "plusglongitude": "-4.190648",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-ERB",
+    "description": "Engineering Line Reference ERB - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.736148",
+    "plusglongitude": "-5.039526",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-EUB",
+    "description": "Engineering Line Reference EUB - 4 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.578473",
+    "plusglongitude": "-2.969536",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-EUJ",
+    "description": "Engineering Line Reference EUJ - 22 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.586454",
+    "plusglongitude": "-2.972046",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-FOR",
+    "description": "Engineering Line Reference FOR - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.494590",
+    "plusglongitude": "-3.563619",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-FSH",
+    "description": "Engineering Line Reference FSH - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.007557",
+    "plusglongitude": "-4.990379",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GAE",
+    "description": "Engineering Line Reference GAE - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.573328",
+    "plusglongitude": "-3.015106",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GAW1",
+    "description": "Engineering Line Reference GAW1 - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.549109",
+    "plusglongitude": "-3.585645",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GAW2",
+    "description": "Engineering Line Reference GAW2 - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.604375",
+    "plusglongitude": "-3.582335",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GLA",
+    "description": "Engineering Line Reference GLA - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.362093",
+    "plusglongitude": "-4.366911",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GNT",
+    "description": "Engineering Line Reference GNT - 7 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.780724",
+    "plusglongitude": "-3.993170",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GOB",
+    "description": "Engineering Line Reference GOB - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.728838",
+    "plusglongitude": "-5.008514",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-GWA",
+    "description": "Engineering Line Reference GWA - 8 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.792219",
+    "plusglongitude": "-3.875209",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-HDY",
+    "description": "Engineering Line Reference HDY - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.705260",
+    "plusglongitude": "-4.057164",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-HNL1",
+    "description": "Engineering Line Reference HNL1 - 58 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.722601",
+    "plusglongitude": "-3.004135",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-JER",
+    "description": "Engineering Line Reference JER - 4 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.645359",
+    "plusglongitude": "-3.847418",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-LJT1",
+    "description": "Engineering Line Reference LJT1 - 25 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.054279",
+    "plusglongitude": "-3.906157",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-LJT2",
+    "description": "Engineering Line Reference LJT2 - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.940485",
+    "plusglongitude": "-3.936714",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-LLA",
+    "description": "Engineering Line Reference LLA - 26 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.743731",
+    "plusglongitude": "-4.056439",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-LLJ",
+    "description": "Engineering Line Reference LLJ - 23 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.307038",
+    "plusglongitude": "-3.828350",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-LLY",
+    "description": "Engineering Line Reference LLY - 40 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.640705",
+    "plusglongitude": "-3.939831",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-MAI",
+    "description": "Engineering Line Reference MAI - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.593378",
+    "plusglongitude": "-2.987044",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-MCS",
+    "description": "Engineering Line Reference MCS - 36 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.540506",
+    "plusglongitude": "-3.745966",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-MIL",
+    "description": "Engineering Line Reference MIL - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.737900",
+    "plusglongitude": "-5.012707",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-MLS",
+    "description": "Engineering Line Reference MLS - 26 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.539031",
+    "plusglongitude": "-3.742232",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-MRJ",
+    "description": "Engineering Line Reference MRJ - 4 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.544450",
+    "plusglongitude": "-3.744232",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NAB",
+    "description": "Engineering Line Reference NAB - 11 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.755817",
+    "plusglongitude": "-3.708394",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NLL",
+    "description": "Engineering Line Reference NLL - 20 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.572501",
+    "plusglongitude": "-3.004484",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NML",
+    "description": "Engineering Line Reference NML - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.570999",
+    "plusglongitude": "-2.996968",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NNM",
+    "description": "Engineering Line Reference NNM - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.577887",
+    "plusglongitude": "-3.000677",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NPF",
+    "description": "Engineering Line Reference NPF - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.961757",
+    "plusglongitude": "-5.007786",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NWL",
+    "description": "Engineering Line Reference NWL - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.576166",
+    "plusglongitude": "-3.005814",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-NWN",
+    "description": "Engineering Line Reference NWN - 7 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.570978",
+    "plusglongitude": "-3.014749",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-OGM",
+    "description": "Engineering Line Reference OGM - 4 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.548602",
+    "plusglongitude": "-3.593694",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-OVE",
+    "description": "Engineering Line Reference OVE - 122 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.556498",
+    "plusglongitude": "-3.748170",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-PEM",
+    "description": "Engineering Line Reference PEM - 8 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.756296",
+    "plusglongitude": "-4.680436",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-POR",
+    "description": "Engineering Line Reference POR - 4 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.544503",
+    "plusglongitude": "-3.603486",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-PTA",
+    "description": "Engineering Line Reference PTA - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.643361",
+    "plusglongitude": "-3.243337",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-PTH",
+    "description": "Engineering Line Reference PTH - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.440805",
+    "plusglongitude": "-3.182422",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-RAD",
+    "description": "Engineering Line Reference RAD - 18 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.484794",
+    "plusglongitude": "-3.209512",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-RMY",
+    "description": "Engineering Line Reference RMY - 14 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.476466",
+    "plusglongitude": "-3.142612",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-ROA",
+    "description": "Engineering Line Reference ROA - 72 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.477271",
+    "plusglongitude": "-3.142380",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-ROC",
+    "description": "Engineering Line Reference ROC - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.491005",
+    "plusglongitude": "-3.145067",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-ROS",
+    "description": "Engineering Line Reference ROS - 3 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.715876",
+    "plusglongitude": "-2.992485",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-RSB",
+    "description": "Engineering Line Reference RSB - 10 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.646789",
+    "plusglongitude": "-3.841759",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SBA1",
+    "description": "Engineering Line Reference SBA1 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.692925",
+    "plusglongitude": "-2.907285",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SBA2",
+    "description": "Engineering Line Reference SBA2 - 81 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "52.510921",
+    "plusglongitude": "-3.896183",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SDI1",
+    "description": "Engineering Line Reference SDI1 - 9 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.650136",
+    "plusglongitude": "-3.840233",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SDI2",
+    "description": "Engineering Line Reference SDI2 - 8 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.696387",
+    "plusglongitude": "-4.023501",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SKD",
+    "description": "Engineering Line Reference SKD - 5 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.621629",
+    "plusglongitude": "-3.898191",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SNK1",
+    "description": "Engineering Line Reference SNK1 - 1 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.620510",
+    "plusglongitude": "-3.900666",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SWA",
+    "description": "Engineering Line Reference SWA - 30 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.630448",
+    "plusglongitude": "-3.937631",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SWL",
+    "description": "Engineering Line Reference SWL - 2 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.638885",
+    "plusglongitude": "-3.938672",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-SWM2",
+    "description": "Engineering Line Reference SWM2 - 666 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.572213",
+    "plusglongitude": "-3.375479",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-TBD",
+    "description": "Engineering Line Reference TBD - 6 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.739578",
+    "plusglongitude": "-3.324682",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-THT",
+    "description": "Engineering Line Reference THT - 13 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.650077",
+    "plusglongitude": "-3.476808",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-VOG",
+    "description": "Engineering Line Reference VOG - 26 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.424821",
+    "plusglongitude": "-3.427705",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-VON",
+    "description": "Engineering Line Reference VON - 30 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.649053",
+    "plusglongitude": "-3.808238",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-VOT",
+    "description": "Engineering Line Reference VOT - 6 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.986128",
+    "plusglongitude": "-3.817994",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-WDB1",
+    "description": "Engineering Line Reference WDB1 - 20 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.134576",
+    "plusglongitude": "-3.044725",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-WDB2",
+    "description": "Engineering Line Reference WDB2 - 2 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.218868",
+    "plusglongitude": "-3.031406",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-WDB3",
+    "description": "Engineering Line Reference WDB3 - 48 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.231059",
+    "plusglongitude": "-3.030165",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-WSJ2",
+    "description": "Engineering Line Reference WSJ2 - 27 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "53.022113",
+    "plusglongitude": "-3.018305",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "ELR-WVL",
+    "description": "Engineering Line Reference WVL - 9 track lines",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "plusglatitude": "51.572163",
+    "plusglongitude": "-3.027559",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  }
+]

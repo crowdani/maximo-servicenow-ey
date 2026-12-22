@@ -1,0 +1,18 @@
+[
+  {
+    "os": "mxapisr",
+    "where": "ticketid=\"SR-UX-01\" and class=\"SR\"",
+    "body": {
+      "origrecordid": "EVT-2041",
+      "origrecordclass": "INCIDENT"
+    }
+  },
+  {
+    "os": "mxapisr",
+    "where": "ticketid=\"SR-UX-02\" and class=\"SR\"",
+    "body": {
+      "origrecordid": "EVT-2041",
+      "origrecordclass": "INCIDENT"
+    }
+  }
+]

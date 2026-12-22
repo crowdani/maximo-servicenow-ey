@@ -1,0 +1,16 @@
+[
+  {
+    "where": "wonum=\"WO-88305\" and siteid=\"WALES\"",
+    "body": {
+      "origrecordid": "EVT-2041",
+      "origrecordclass": "INCIDENT"
+    }
+  },
+  {
+    "where": "wonum=\"WO-88311\" and siteid=\"WALES\"",
+    "body": {
+      "origrecordid": "WO-88305",
+      "origrecordclass": "WORKORDER"
+    }
+  }
+]

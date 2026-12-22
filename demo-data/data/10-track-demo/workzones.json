@@ -1,0 +1,74 @@
+[
+ {
+  "workzone": "WZ-CDF",
+  "description": "Cardiff and South Wales Main Line (demo)",
+  "type": "ZONE1",
+  "orgid": "NWRAIL",
+  "laborworkzone": [
+   {
+    "laborcode": "JREYES",
+    "defaultzone": true
+   },
+   {
+    "laborcode": "AMORENO",
+    "defaultzone": false
+   }
+  ]
+ },
+ {
+  "workzone": "WZ-VAL",
+  "description": "South Wales Valleys (demo)",
+  "type": "ZONE1",
+  "orgid": "NWRAIL",
+  "laborworkzone": [
+   {
+    "laborcode": "SPATEL",
+    "defaultzone": true
+   },
+   {
+    "laborcode": "RCHEN",
+    "defaultzone": false
+   }
+  ]
+ },
+ {
+  "workzone": "WZ-WEST",
+  "description": "Swansea and West Wales (demo)",
+  "type": "ZONE1",
+  "orgid": "NWRAIL",
+  "laborworkzone": [
+   {
+    "laborcode": "TBROOKS",
+    "defaultzone": true
+   }
+  ]
+ },
+ {
+  "workzone": "WZ-MARCH",
+  "description": "Marches and Mid Wales (demo)",
+  "type": "ZONE1",
+  "orgid": "NWRAIL",
+  "laborworkzone": [
+   {
+    "laborcode": "MELLIS",
+    "defaultzone": true
+   }
+  ]
+ },
+ {
+  "workzone": "WZ-NORTH",
+  "description": "North Wales Coast (demo)",
+  "type": "ZONE1",
+  "orgid": "NWRAIL",
+  "laborworkzone": [
+   {
+    "laborcode": "MELLIS",
+    "defaultzone": true
+   },
+   {
+    "laborcode": "TBROOKS",
+    "defaultzone": false
+   }
+  ]
+ }
+]

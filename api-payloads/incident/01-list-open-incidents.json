@@ -1,0 +1,52 @@
+{
+  "call": "GET open incidents (events)",
+  "purpose": "The event list: every open incident with the asset it is on.",
+  "used_by_app": "rr.events",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiincident",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "class=\"INCIDENT\" and status!=\"CLOSED\" and status!=\"CAN\"",
+      "oslc.select": "ticketid,description,status,assetnum,urgency,reportdate,location",
+      "oslc.pageSize": "50",
+      "oslc.orderBy": "-reportdate"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "urgency": 1,
+        "assetnum": "9001040992",
+        "reportdate": "2026-12-21T18:08:11+00:00",
+        "description": "Heat buckling risk - 9001040992 (scenario)",
+        "location": "ELR-SWM2",
+        "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzNQ--",
+        "ticketid": "1035",
+        "status": "QUEUED"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "ticketid": {
+        "is": "EVENT NUMBER (1035)",
+        "links_to": "wo.origrecordid, sr.origrecordid, worklog.recordkey (class INCIDENT)"
+      },
+      "assetnum": {
+        "is": "affected track section",
+        "links_to": "asset.assetnum (asset/01)"
+      },
+      "urgency": {
+        "is": "1 high, 2 medium, 3 low"
+      }
+    }
+  }
+}

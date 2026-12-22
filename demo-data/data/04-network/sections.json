@@ -1,0 +1,362 @@
+[
+  {
+    "assetnum": "TS-2000",
+    "description": "Track Section TS-2000 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 57.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2001",
+    "description": "Track Section TS-2001 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 83.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2002",
+    "description": "Track Section TS-2002 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 92.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2003",
+    "description": "Track Section TS-2003 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 74.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2004",
+    "description": "Track Section TS-2004 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 63.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2005",
+    "description": "Track Section TS-2005 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 84.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2006",
+    "description": "Track Section TS-2006 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 70.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2007",
+    "description": "Track Section TS-2007 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 60.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2008",
+    "description": "Track Section TS-2008 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 90.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2009",
+    "description": "Track Section TS-2009 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 63.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2010",
+    "description": "Track Section TS-2010 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 71.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2011",
+    "description": "Track Section TS-2011 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 80.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2012",
+    "description": "Track Section TS-2012 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 75.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2013",
+    "description": "Track Section TS-2013 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 74.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2014",
+    "description": "Track Section TS-2014 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 62.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2015",
+    "description": "Track Section TS-2015 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 91.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2016",
+    "description": "Track Section TS-2016 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 71.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2017",
+    "description": "Track Section TS-2017 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 79.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2018",
+    "description": "Track Section TS-2018 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 87.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2019",
+    "description": "Track Section TS-2019 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 83.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2020",
+    "description": "Track Section TS-2020 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 72.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2021",
+    "description": "Track Section TS-2021 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 89.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2022",
+    "description": "Track Section TS-2022 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 93.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2023",
+    "description": "Track Section TS-2023 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 91.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2024",
+    "description": "Track Section TS-2024 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 74.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2025",
+    "description": "Track Section TS-2025 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 68.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2026",
+    "description": "Track Section TS-2026 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 88.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2027",
+    "description": "Track Section TS-2027 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 67.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2028",
+    "description": "Track Section TS-2028 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 70.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2029",
+    "description": "Track Section TS-2029 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 71.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2030",
+    "description": "Track Section TS-2030 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 76.0,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-2031",
+    "description": "Track Section TS-2031 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 89.0,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-2032",
+    "description": "Track Section TS-2032 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 87.0,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-2033",
+    "description": "Track Section TS-2033 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 81.0,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-2034",
+    "description": "Track Section TS-2034 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 64.0,
+    "location": "UP-MAIN-S5"
+  },
+  {
+    "assetnum": "TS-2035",
+    "description": "Track Section TS-2035 - Continuous welded rail",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "classstructureid": "2338",
+    "status": "OPERATING",
+    "assethealth": 94.0,
+    "location": "UP-MAIN-S1"
+  }
+]

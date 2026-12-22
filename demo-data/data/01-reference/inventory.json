@@ -1,0 +1,54 @@
+[
+  {
+    "itemnum": "BALLAST-T",
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "ACTIVE",
+    "issueunit": "TONNE",
+    "orderunit": "TONNE",
+    "invcost": [
+      {
+        "avgcost": 38.5,
+        "stdcost": 38.5,
+        "lastcost": 38.5,
+        "orgid": "NWRAIL"
+      }
+    ],
+    "invbalances": [
+      {
+        "curbal": 60,
+        "physcnt": 60,
+        "binnum": "A1",
+        "orgid": "NWRAIL"
+      }
+    ]
+  },
+  {
+    "itemnum": "CLAMP-RAIL",
+    "itemsetid": "NRITEMS",
+    "location": "STR-CWMBACH",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "ACTIVE",
+    "issueunit": "EACH",
+    "orderunit": "EACH",
+    "invcost": [
+      {
+        "avgcost": 42.0,
+        "stdcost": 42.0,
+        "lastcost": 42.0,
+        "orgid": "NWRAIL"
+      }
+    ],
+    "invbalances": [
+      {
+        "curbal": 20,
+        "physcnt": 20,
+        "binnum": "A1",
+        "orgid": "NWRAIL"
+      }
+    ]
+  }
+]

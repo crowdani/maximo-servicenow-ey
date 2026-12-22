@@ -1,0 +1,36 @@
+[
+  {
+    "jpnum": "JP-CWR-04",
+    "description": "CWR heat-risk intervention: ballast top-up and de-stress",
+    "orgid": "NWRAIL",
+    "siteid": "WALES",
+    "status": "ACTIVE",
+    "jpduration": 4.0,
+    "jobtask": [
+      {
+        "jptask": 10,
+        "description": "Brief crew, confirm line block LB-0412 and PTS/COSS protection"
+      },
+      {
+        "jptask": 20,
+        "description": "Inspect ballast profile and measure ballast depth along the section (start to end)"
+      },
+      {
+        "jptask": 30,
+        "description": "Top up ballast (14.2 t) and tamp"
+      },
+      {
+        "jptask": 40,
+        "description": "Fit rail clamps at distressed fastenings"
+      },
+      {
+        "jptask": 50,
+        "description": "De-stress check and record rail neutral temperature"
+      },
+      {
+        "jptask": 60,
+        "description": "Sensor check (track sensor on the section) and capture before/after photos"
+      }
+    ]
+  }
+]

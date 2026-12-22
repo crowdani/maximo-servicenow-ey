@@ -1,0 +1,66 @@
+{
+  "call": "PATCH asset specifications (set heat limit and prediction)",
+  "purpose": "Write the heat limit (RRMAXTEMP) and the forecast prediction (RRPREDICTION) onto the track section.",
+  "used_by_app": "rr.ensure_specs",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "href",
+      "x-method-override": "PATCH",
+      "patchtype": "MERGE"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "assetspec": [
+        {
+          "assetattrid": "RRMAXTEMP",
+          "assetspecid": 3084,
+          "linearassetspecid": 0,
+          "classstructureid": "2338",
+          "numvalue": 48.0
+        },
+        {
+          "assetattrid": "RRPREDICTION",
+          "assetspecid": 3085,
+          "linearassetspecid": 0,
+          "classstructureid": "2338",
+          "alnvalue": "53.0|0.966|2026-12-22|12|scenario"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 204,
+    "source": "SHAPE: PATCH returns 204 No Content (200 with body if `properties` is honoured)"
+  },
+  "_annotations": {
+    "ids": {
+      "assetspecid": {
+        "is": "existing spec row id",
+        "source": "call 02 response"
+      },
+      "classstructureid": {
+        "is": "class of the attribute",
+        "source": "call 02 response (also asset.classstructureid in call 01)"
+      },
+      "assetspec[].linearassetspecid": {
+        "is": "always 0 for non-linear specs",
+        "source": "constant"
+      },
+      "URL": {
+        "is": "asset href",
+        "source": "call 01 with oslc.select=href"
+      }
+    },
+    "notes": [
+      "The spec row must already exist (assetspecid from call 02); this call updates it, it does not create it."
+    ]
+  }
+}

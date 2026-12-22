@@ -1,0 +1,56 @@
+{
+  "call": "GET work orders raised from an incident",
+  "purpose": "Which work order belongs to this event (newest, excluding cancelled and tasks).",
+  "used_by_app": "rr.event_wo, rr.events",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "origrecordclass=\"INCIDENT\" and origrecordid=\"1035\" and istask=0 and status!=\"CAN\"",
+      "oslc.select": "wonum,workorderid,status",
+      "oslc.pageSize": "20"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "description": "Heat-risk response - 9001040992 (1032)",
+        "origrecordid": "1032",
+        "assetnum": "9001040992",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-",
+        "wonum": "19281",
+        "origrecordclass": "INCIDENT",
+        "status": "CLOSE"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid": {
+        "is": "incident ticketid",
+        "source": "incident/02"
+      },
+      "origrecordclass": {
+        "is": "'INCIDENT'"
+      },
+      "istask=0": {
+        "is": "excludes the 6 child task records"
+      },
+      "workorderid": {
+        "is": "database id; take the max when several"
+      },
+      "wonum (response)": {
+        "is": "the work order",
+        "links_to": "workorder/02"
+      }
+    }
+  }
+}

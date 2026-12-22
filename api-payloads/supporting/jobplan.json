@@ -1,0 +1,48 @@
+{
+  "call": "GET job plan (JP-CWR-04)",
+  "purpose": "The plan and steps a WO is created from.",
+  "used_by_app": "rr.jobplan",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapijobplan",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "jpnum=\"JP-CWR-04\"",
+      "oslc.select": "jpnum,description,status,jpduration,jobtask{jptask,description}",
+      "oslc.pageSize": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "jpduration": 4.0,
+        "description": "CWR heat-risk intervention: ballast top-up and de-stress",
+        "jpnum": "JP-CWR-04",
+        "href": "{{BASE}}/api/os/mxapijobplan/_SlAtQ1dSLTA0L05XUkFJTC8wL1dBTEVT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "jpnum": {
+        "is": "job plan number",
+        "links_to": "wo.jpnum (workorder/07)"
+      },
+      "jobtask[].jptask": {
+        "is": "step number",
+        "links_to": "task.taskid on the WO (workorder/03)"
+      }
+    },
+    "notes": [
+      "Job plan task rows cannot be PATCHed (BMXAA0019I / BMXAA1339E); edit the job plan in the UI or reload it."
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "itemnum": "PAD-RAIL",
+  "description": "Rail pad, studded (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "CLIP-ECLIP",
+  "description": "Fastening clip, e-type (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "SLP-CONC",
+  "description": "Sleeper, concrete mono-block (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "SLP-TMBR",
+  "description": "Sleeper, hardwood timber (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "FISHPLATE",
+  "description": "Fishplate, rail joint (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "SW-BLADE",
+  "description": "Switch blade set, S&C (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "XING-NOSE",
+  "description": "Common crossing nose, S&C (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ },
+ {
+  "itemnum": "STRETCHER",
+  "description": "Stretcher bar, S&C (each)",
+  "itemsetid": "NRITEMS",
+  "orderunit": "EACH",
+  "issueunit": "EACH",
+  "status": "ACTIVE",
+  "rotating": false,
+  "lottype": "NOLOT"
+ }
+]

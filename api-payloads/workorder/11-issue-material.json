@@ -1,0 +1,62 @@
+{
+  "call": "PATCH work order: issue material (matusetrans)",
+  "purpose": "Record material actually used; decrements the storeroom bin.",
+  "used_by_app": "rr.wo_material",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "wonum",
+      "x-method-override": "PATCH",
+      "patchtype": "MERGE"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "matusetrans": [
+        {
+          "itemnum": "BALLAST-T",
+          "quantity": -14.0,
+          "positivequantity": 14.0,
+          "storeloc": "STR-CWMBACH",
+          "binnum": "A1",
+          "issuetype": "ISSUE",
+          "siteid": "WALES",
+          "orgid": "NWRAIL"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "SHAPE: {\"wonum\":\"19281\"}"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "WO href id",
+        "precondition": "WO status INPRG"
+      },
+      "itemnum + storeloc": {
+        "is": "item + storeroom",
+        "links_to": "inventory/01 itemnum + location",
+        "source": "supporting/inventory"
+      },
+      "binnum": {
+        "is": "bin holding stock",
+        "source": "inventory invbalances[].binnum with curbal >= qty"
+      },
+      "quantity": {
+        "is": "NEGATIVE for an issue; positivequantity is the same number positive"
+      }
+    },
+    "notes": [
+      "Read back with workorder/02: matusetrans[] (quantity -14, linecost 539.0)."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "target": "COMP",
+  "planned": {
+    "wonum": "WO-88305",
+    "siteid": "WALES",
+    "wpmaterial": [
+      {
+        "itemnum": "BALLAST-T",
+        "itemqty": 14.0,
+        "location": "STR-CWMBACH",
+        "storelocsite": "WALES"
+      },
+      {
+        "itemnum": "CLAMP-RAIL",
+        "itemqty": 2.0,
+        "location": "STR-CWMBACH",
+        "storelocsite": "WALES"
+      }
+    ],
+    "wplabor": [
+      {
+        "craft": "TRK",
+        "laborhrs": 4.0,
+        "quantity": 6
+      }
+    ]
+  },
+  "actuals_materials": {
+    "wonum": "WO-88305",
+    "siteid": "WALES",
+    "matusetrans": [
+      {
+        "itemnum": "BALLAST-T",
+        "quantity": -14.2,
+        "positivequantity": 14.2,
+        "storeloc": "STR-CWMBACH",
+        "binnum": "A1",
+        "issuetype": "ISSUE",
+        "transdate": "2026-12-01T03:00:00+00:00"
+      },
+      {
+        "itemnum": "CLAMP-RAIL",
+        "quantity": -2,
+        "positivequantity": 2,
+        "storeloc": "STR-CWMBACH",
+        "binnum": "A1",
+        "issuetype": "ISSUE",
+        "transdate": "2026-12-01T03:00:00+00:00"
+      }
+    ]
+  },
+  "labtrans": {
+    "refwo": "WO-88305",
+    "laborcode": "JREYES",
+    "craft": "TRK",
+    "regularhrs": 4.0,
+    "startdate": "2026-12-01T01:00:00+00:00",
+    "finishdate": "2026-12-01T05:00:00+00:00",
+    "transdate": "2026-12-01T05:00:00+00:00",
+    "siteid": "WALES",
+    "orgid": "NWRAIL"
+  },
+  "worklog": {
+    "recordkey": "WO-88305",
+    "class": "WORKORDER",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "logtype": "WORK",
+    "createby": "JREYES",
+    "description": "Ballast top-up and de-stress complete. S3 stable 6 h."
+  },
+  "actuals_dates": {
+    "wonum": "WO-88305",
+    "siteid": "WALES",
+    "actfinish": "2026-12-01T09:40:00+00:00"
+  }
+}

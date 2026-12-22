@@ -1,0 +1,35 @@
+{
+  "call": "GET follow-up work orders of a work order",
+  "purpose": "Anything raised from this WO (closure blocks while follow-ups are open).",
+  "used_by_app": "rr.wo_view, close_event",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "origrecordid=\"19281\" and origrecordclass=\"WORKORDER\" and istask=0",
+      "oslc.select": "wonum,status,description,worktype,origrecordid,origrecordclass",
+      "oslc.pageSize": "20"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: no follow-ups exist on 19281, so member is empty",
+    "body": {
+      "member": []
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid": {
+        "is": "parent wonum",
+        "links_to": "workorder/13"
+      }
+    }
+  }
+}

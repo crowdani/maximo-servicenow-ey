@@ -1,0 +1,66 @@
+{
+  "member": [
+    {
+      "status_description": "Operating",
+      "description": "Track sensor S3 - lateral movement and rail temperature, 9001040992 (Monitor TRACK-01, illustrative)",
+      "assetmeter": [
+        {
+          "lastreadingdate": "2026-12-21T18:07:10+00:00",
+          "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749",
+          "metername": "LATMOVE",
+          "active": true,
+          "lastreading": "2.7",
+          "measurement": [
+            {
+              "measuredate": "2026-12-21T13:56:16+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749/measurement/0-2327",
+              "measurementvalue": 0.4
+            },
+            {
+              "measuredate": "2026-12-21T14:23:07+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749/measurement/1-2329",
+              "measurementvalue": 2.7
+            },
+            {
+              "measuredate": "2026-12-21T18:07:10+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749/measurement/2-2331",
+              "measurementvalue": 2.7
+            }
+          ]
+        },
+        {
+          "lastreadingdate": "2026-12-21T18:07:10+00:00",
+          "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/1-4750",
+          "metername": "RAILTEMP",
+          "active": true,
+          "lastreading": "43.5",
+          "measurement": [
+            {
+              "measuredate": "2026-12-21T13:56:16+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/1-4750/measurement/0-2328",
+              "measurementvalue": 30.0
+            },
+            {
+              "measuredate": "2026-12-21T14:23:07+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/1-4750/measurement/1-2330",
+              "measurementvalue": 43.5
+            },
+            {
+              "measuredate": "2026-12-21T18:07:10+00:00",
+              "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/1-4750/measurement/2-2332",
+              "measurementvalue": 43.5
+            }
+          ]
+        }
+      ],
+      "orgid": "NWRAIL",
+      "assetnum": "9001040992-S3",
+      "siteid": "WALES",
+      "href": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--",
+      "status": "OPERATING"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 1
+  }
+}

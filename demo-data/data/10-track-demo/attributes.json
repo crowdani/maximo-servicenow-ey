@@ -1,0 +1,94 @@
+[
+ {
+  "assetattrid": "RRTRKUSE",
+  "description": "Track use group (main / freight / crossover / siding)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRTRKCAT",
+  "description": "Track category from the Track ID",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRTRKID",
+  "description": "Track ID (NWR Track Model)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRELR",
+  "description": "Engineering Line Reference",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRMILES",
+  "description": "Mileage from-to (miles.yards, NWR Track Model)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RROWNER",
+  "description": "Ownership (NWR Track Model)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRLINESPD",
+  "description": "Line speed, mph (illustrative)",
+  "datatype": "NUMERIC",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRRAIL",
+  "description": "Rail section (illustrative)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRSLEEPER",
+  "description": "Sleeper type (illustrative)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRCWR",
+  "description": "Continuous welded rail Y/N (illustrative)",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRNEUTRAL",
+  "description": "Stress-free (neutral) rail temperature (illustrative)",
+  "datatype": "NUMERIC",
+  "orgid": "NWRAIL",
+  "measureunitid": "DEGC"
+ },
+ {
+  "assetattrid": "RRBALLAST",
+  "description": "Design ballast depth (illustrative)",
+  "datatype": "NUMERIC",
+  "orgid": "NWRAIL",
+  "measureunitid": "MM"
+ },
+ {
+  "assetattrid": "RRCRIT",
+  "description": "Criticality 1 (low) to 5 (high) (illustrative)",
+  "datatype": "NUMERIC",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRINSPINT",
+  "description": "Routine inspection interval, days (illustrative)",
+  "datatype": "NUMERIC",
+  "orgid": "NWRAIL"
+ },
+ {
+  "assetattrid": "RRGAUGE",
+  "description": "Track gauge",
+  "datatype": "ALN",
+  "orgid": "NWRAIL"
+ }
+]

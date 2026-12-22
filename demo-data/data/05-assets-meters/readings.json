@@ -1,0 +1,72 @@
+[
+  {
+    "assetnum": "TS-1142-S3",
+    "siteid": "WALES",
+    "meter": "LATMOVE",
+    "hourly": [
+      {
+        "hours_ago": 6,
+        "value": "0.0"
+      },
+      {
+        "hours_ago": 5,
+        "value": "0.2"
+      },
+      {
+        "hours_ago": 4,
+        "value": "0.6"
+      },
+      {
+        "hours_ago": 3,
+        "value": "1.0"
+      },
+      {
+        "hours_ago": 2,
+        "value": "1.5"
+      },
+      {
+        "hours_ago": 1,
+        "value": "1.8"
+      },
+      {
+        "hours_ago": 0,
+        "value": "2.1"
+      }
+    ]
+  },
+  {
+    "assetnum": "TS-1142-S3",
+    "siteid": "WALES",
+    "meter": "RAILTEMP",
+    "hourly": [
+      {
+        "hours_ago": 6,
+        "value": "34.0"
+      },
+      {
+        "hours_ago": 5,
+        "value": "35.4"
+      },
+      {
+        "hours_ago": 4,
+        "value": "36.8"
+      },
+      {
+        "hours_ago": 3,
+        "value": "38.2"
+      },
+      {
+        "hours_ago": 2,
+        "value": "39.6"
+      },
+      {
+        "hours_ago": 1,
+        "value": "41.0"
+      },
+      {
+        "hours_ago": 0,
+        "value": "42.4"
+      }
+    ]
+  }
+]

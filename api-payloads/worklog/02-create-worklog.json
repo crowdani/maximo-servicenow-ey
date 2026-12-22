@@ -1,0 +1,74 @@
+{
+  "call": "POST create worklog (every RR-* decision is written this way)",
+  "purpose": "Record a decision, plan, reassessment, approval, closure, sign-off, defect or exception against an incident or work order.",
+  "used_by_app": "rr.add_log",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiworklog",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "worklogid"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "recordkey": "1035",
+      "class": "INCIDENT",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "logtype": "UPDATE",
+      "description": "RR-DECISION: Escalate",
+      "createby": "AMORENO",
+      "description_longdescription": "Forecast 53C vs 48C limit, 97% model confidence"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapiworklog/_MTAz"
+    },
+    "body": {
+      "worklogid": 103
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "recordkey": {
+        "is": "owner key",
+        "links_to": "incident.ticketid (class INCIDENT) or wo.wonum (class WORKORDER)",
+        "source": "incident/03 or workorder/07 response"
+      },
+      "class": {
+        "is": "owner type"
+      },
+      "description": {
+        "is": "TAG: short summary (<=100 chars)",
+        "tag_values": {
+          "RR-DECISION": "Judge (Escalate/Monitor)",
+          "RR-PLAN": "Plan, value '<wonum> <option>'",
+          "RR-REASSESS": "Alex reassess request",
+          "RR-APPROVAL": "Morgan Approve/Return",
+          "RR-CLOSURE": "Close",
+          "RR-SIGNOFF": "Jordan sign-off on the WO",
+          "RR-DEFECT": "defect found on the WO",
+          "RR-EXCEPTION": "work stopped"
+        }
+      },
+      "description_longdescription": {
+        "is": "free text, up to 30000"
+      },
+      "createby": {
+        "is": "person id",
+        "links_to": "person.personid"
+      },
+      "logtype": {
+        "is": "UPDATE for RR- tags; WORK for field notes/measurements"
+      }
+    }
+  }
+}

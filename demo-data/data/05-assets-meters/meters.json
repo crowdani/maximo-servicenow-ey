@@ -1,0 +1,16 @@
+[
+  {
+    "metername": "LATMOVE",
+    "description": "Lateral rail movement",
+    "metertype": "GAUGE",
+    "measureunitid": "MM",
+    "readingtype": "ACTUAL"
+  },
+  {
+    "metername": "RAILTEMP",
+    "description": "Rail temperature",
+    "metertype": "GAUGE",
+    "measureunitid": "DEGC",
+    "readingtype": "ACTUAL"
+  }
+]

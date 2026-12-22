@@ -1,0 +1,279 @@
+{
+  "member": [
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/73",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/0-73",
+      "describedBy": {
+        "fileName": "forecast-pack-01-grid.csv",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: forecast-pack-01-grid",
+        "title": "FORECAST-PACK-01-GRI",
+        "copylinktowo": false,
+        "docinfoid": 73,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:09+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/73",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "73",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:09+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/csv",
+          "label": "text/csv"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 400,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/74",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/1-74",
+      "describedBy": {
+        "fileName": "forecast-pack-02-peak.txt",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: forecast-pack-02-peak",
+        "title": "FORECAST-PACK-02-PEA",
+        "copylinktowo": false,
+        "docinfoid": 74,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:09+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/74",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "74",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:09+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/plain",
+          "label": "text/plain"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 154,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/75",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/2-75",
+      "describedBy": {
+        "fileName": "telemetry-03-sensor-health.txt",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: telemetry-03-sensor-health",
+        "title": "TELEMETRY-03-SENSOR-",
+        "copylinktowo": false,
+        "docinfoid": 75,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:09+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/75",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "75",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:09+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/plain",
+          "label": "text/plain"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 131,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/76",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/3-76",
+      "describedBy": {
+        "fileName": "geometry-02-defects.csv",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: geometry-02-defects",
+        "title": "GEOMETRY-02-DEFECTS.",
+        "copylinktowo": false,
+        "docinfoid": 76,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:10+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/76",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "76",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:10+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/csv",
+          "label": "text/csv"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 64,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/77",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/4-77",
+      "describedBy": {
+        "fileName": "inspection-01-last-visit.txt",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: inspection-01-last-visit",
+        "title": "INSPECTION-01-LAST-V",
+        "copylinktowo": false,
+        "docinfoid": 77,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:10+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/77",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "77",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:10+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/plain",
+          "label": "text/plain"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 127,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/78",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/5-78",
+      "describedBy": {
+        "fileName": "possession-01-permit.txt",
+        "upload": false,
+        "show": false,
+        "description": "Evidence pack: possession-01-permit",
+        "title": "POSSESSION-01-PERMIT",
+        "copylinktowo": false,
+        "docinfoid": 78,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T14:24:10+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/78",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "78",
+        "docType": "Attachments",
+        "created": "2026-12-21T14:24:10+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/text/plain",
+          "label": "text/plain"
+        },
+        "ownerid": 355,
+        "ownertable": "INCIDENT",
+        "attachmentSize": 91,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/79",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/6-79",
+      "describedBy": {
+        "fileName": "19281-before-before.png",
+        "upload": false,
+        "show": false,
+        "description": "BEFORE photo before.png",
+        "title": "19281-BEFORE-BEFORE.",
+        "copylinktowo": false,
+        "docinfoid": 79,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T17:40:44+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/79",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "79",
+        "docType": "Attachments",
+        "created": "2026-12-21T17:40:44+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/image/png",
+          "label": "image/png"
+        },
+        "ownerid": 56949,
+        "ownertable": "WORKORDER",
+        "attachmentSize": 70,
+        "getlatestversion": true
+      }
+    },
+    {
+      "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/80",
+      "localref": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/7-80",
+      "describedBy": {
+        "fileName": "19281-after-after.png",
+        "upload": false,
+        "show": false,
+        "description": "AFTER photo after.png",
+        "title": "19281-AFTER-AFTER.PN",
+        "copylinktowo": false,
+        "docinfoid": 80,
+        "urlType": "FILE",
+        "createby": "CROW",
+        "isstitchedimage": false,
+        "plusxinferreq": false,
+        "printthrulink": true,
+        "modified": "2026-12-21T17:40:45+00:00",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/meta/80",
+        "isdefault": false,
+        "addinfo": false,
+        "identifier": "80",
+        "docType": "Attachments",
+        "created": "2026-12-21T17:40:45+00:00",
+        "changeby": "CROW",
+        "format": {
+          "href": "http://purl.org/NET/mediatypes/image/png",
+          "label": "image/png"
+        },
+        "ownerid": 56949,
+        "ownertable": "WORKORDER",
+        "attachmentSize": 70,
+        "getlatestversion": true
+      }
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 8
+  }
+}

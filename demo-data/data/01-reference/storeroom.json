@@ -1,0 +1,10 @@
+[
+  {
+    "location": "STR-CWMBACH",
+    "description": "Cwmbach permanent-way store",
+    "type": "STOREROOM",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING"
+  }
+]

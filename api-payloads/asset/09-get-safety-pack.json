@@ -1,0 +1,139 @@
+{
+  "call": "GET automation script RR_SAFETYPACK (hazards, permits, work orders for an asset)",
+  "purpose": "One call that returns the asset's hazards with precautions, current permits and work orders (the Deliver / Plan safety pack).",
+  "used_by_app": "rr.event_bundle, rr.wo_view",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/script/RR_SAFETYPACK",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "assetnum": "9001040992",
+      "siteid": "WALES"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE",
+    "body": {
+      "asset": {
+        "assetnum": "9001040992",
+        "classstructureid": "2338",
+        "description": "48.0 degC, 53.0|0.966|2026-12-22|12|scenario, Main line, Up main fast, 1100, SWM2, 170.1184 to 171.1",
+        "details": "ELR SWM2, track ID 1100 (UP MAIN FAST).\nMileage 170.1184 to 171.1077 (miles.yards).\nOwnership: Network Rail 100%.\nSource: NWR Track Model 20261123, ASSET_ID 900...",
+        "health": 100.0,
+        "location": "ELR-SWM2",
+        "status": "OPERATING"
+      },
+      "assetnum": "9001040992",
+      "hazards": [
+        {
+          "description": "Heat buckling: sudden rail movement",
+          "hazardid": "RRHTBUCK",
+          "precautions": [
+            {
+              "description": "Measure rail temperature before starting; no work above the limit without the TSR in force",
+              "precautionid": "RRP103"
+            },
+            {
+              "description": "Stop work and tell the Route Controller at once if the rail moves, cracks or makes noise",
+              "precautionid": "RRP102"
+            }
+          ],
+          "source": "ASSET"
+        },
+        {
+          "description": "Hot rail: contact burns and heat stress",
+          "hazardid": "RRHOTRL",
+          "precautions": [
+            {
+              "description": "Carry drinking water; rest break at least every 45 minutes when working in the sun",
+              "precautionid": "RRP302"
+            },
+            {
+              "description": "Heat-resistant gloves; no bare-skin contact with rail above 45 C",
+              "precautionid": "RRP301"
+            }
+          ],
+          "source": "ASSET"
+        }
+      ],
+      "location": {
+        "description": "Engineering Line Reference SWM2 - 666 track lines",
+        "details": "",
+        "location": "ELR-SWM2"
+      },
+      "permits": [
+        {
+          "description": "Line block for 9001040992 (scenario)",
+          "permitworknum": "1006",
+          "status": "ISSUED"
+        }
+      ],
+      "siteid": "WALES",
+      "workorders": [
+        {
+          "description": "Main line inspection 9001040992 ELR SWM2",
+          "jpnum": "JP-TRK-VIS",
+          "origrecordid": "",
+          "status": "WAPPR",
+          "tasks": [
+            {
+              "description": "PTS card, COSS briefing and line block checked; lookout system tested",
+              "task": "10"
+            },
+            {
+              "description": "Walk the line: rail, fastenings, sleepers, ballast shoulder and drainage",
+              "task": "20"
+            }
+          ],
+          "wonum": "WO-9001040992-I"
+        },
+        {
+          "description": "Heat-risk response - 9001040992 (1035)",
+          "jpnum": "JP-CWR-04",
+          "origrecordid": "1035",
+          "status": "APPR",
+          "tasks": [
+            {
+              "description": "Brief crew, confirm line block LB-0412 and PTS/COSS protection",
+              "task": "10"
+            },
+            {
+              "description": "Inspect ballast profile and measure ballast depth at 41+300 to 41+700",
+              "task": "20"
+            }
+          ],
+          "wonum": "19288"
+        }
+      ]
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "asset",
+        "source": "caller"
+      },
+      "hazards[].hazardid": {
+        "is": "hazard",
+        "links_to": "wosafetylink.hazardid on the work order (call WO 07)"
+      },
+      "hazards[].precautions[].precautionid": {
+        "is": "precaution",
+        "links_to": "hazard"
+      },
+      "permits / workorders": {
+        "is": "records attached to this asset",
+        "links_to": "permit.permitworknum, wo.wonum"
+      }
+    },
+    "notes": [
+      "Script source: maximo-scripts/RR_SAFETYPACK.py in this repo."
+    ]
+  }
+}

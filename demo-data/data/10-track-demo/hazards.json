@@ -1,0 +1,92 @@
+[
+ {
+  "hazardid": "RRELEC",
+  "description": "Electrified line: overhead equipment may be live nearby",
+  "orgid": "NWRAIL",
+  "precautionenabled": true,
+  "precaution": [
+   {
+    "precautionid": "RRP601",
+    "description": "Confirm OLE isolation with the Route Controller; treat every wire as live until proved dead",
+    "siteid": "WALES"
+   },
+   {
+    "precautionid": "RRP602",
+    "description": "Keep tools, ladders and long items at least 2 m from any overhead line equipment",
+    "siteid": "WALES"
+   }
+  ]
+ },
+ {
+  "hazardid": "RRSWPNT",
+  "description": "Points and crossings: moving switches, trapping and crushing",
+  "orgid": "NWRAIL",
+  "precautionenabled": true,
+  "precaution": [
+   {
+    "precautionid": "RRP701",
+    "description": "Never put hands or feet in the switch gap; points must be scotched and clipped before work",
+    "siteid": "WALES"
+   },
+   {
+    "precautionid": "RRP702",
+    "description": "Watch for uneven surfaces at crossings: trip hazard, wear safety boots with ankle support",
+    "siteid": "WALES"
+   }
+  ]
+ },
+ {
+  "hazardid": "RRSHUNT",
+  "description": "Yard and siding movements: unsignalled vehicles and shunting",
+  "orgid": "NWRAIL",
+  "precautionenabled": true,
+  "precaution": [
+   {
+    "precautionid": "RRP801",
+    "description": "Agree the yard protection with the yard controller; no work until movements are stopped",
+    "siteid": "WALES"
+   },
+   {
+    "precautionid": "RRP802",
+    "description": "Assume any vehicle may move without warning; stay clear of the 6-foot and wagon ends",
+    "siteid": "WALES"
+   }
+  ]
+ },
+ {
+  "hazardid": "RRFRGHT",
+  "description": "Freight line: heavy wagons, fuel and ballast spillage",
+  "orgid": "NWRAIL",
+  "precautionenabled": true,
+  "precaution": [
+   {
+    "precautionid": "RRP901",
+    "description": "Check for spillage and leaks before working; report and cordon any contamination",
+    "siteid": "WALES"
+   },
+   {
+    "precautionid": "RRP902",
+    "description": "Heavy trains stop slowly: use the lookout and warning system, not eyesight alone",
+    "siteid": "WALES"
+   }
+  ]
+ },
+ {
+  "hazardid": "RRTHDPTY",
+  "description": "Third-party land: no Network Rail authority, permission and induction needed",
+  "orgid": "NWRAIL",
+  "precautionenabled": true,
+  "precaution": [
+   {
+    "precautionid": "RRP611",
+    "description": "Get the owner's written permission and site induction before entering",
+    "siteid": "WALES"
+   },
+   {
+    "precautionid": "RRP612",
+    "description": "Follow the owner's site rules; Network Rail PTS alone does not authorise access",
+    "siteid": "WALES"
+   }
+  ]
+ }
+]

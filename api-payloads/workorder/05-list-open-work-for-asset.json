@@ -1,0 +1,54 @@
+{
+  "call": "GET open work orders on an asset",
+  "purpose": "Is anything already booked on this section (conflict check).",
+  "used_by_app": "rr.event_bundle",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "assetnum=\"9001040992\" and siteid=\"WALES\" and istask=0 and status!=\"CLOSE\" and status!=\"CAN\"",
+      "oslc.select": "wonum,status,description,worktype,schedstart,schedfinish,owner,origrecordid",
+      "oslc.pageSize": "30"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "description": "Main line inspection 9001040992 ELR SWM2",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvV08tOTAwMTA0MDk5Mi1J",
+        "worktype": "PM",
+        "wonum": "WO-9001040992-I",
+        "schedfinish": "2027-01-27T05:00:00+00:00",
+        "schedstart": "2027-01-27T01:00:00+00:00",
+        "status": "WAPPR"
+      },
+      {
+        "description": "Heat-risk response - 9001040992 (1035)",
+        "origrecordid": "1035",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-",
+        "owner": "SPATEL",
+        "worktype": "EM",
+        "wonum": "19288",
+        "schedfinish": "2026-12-22T05:00:00+00:00",
+        "schedstart": "2026-12-22T01:00:00+00:00",
+        "status": "APPR"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "asset filter",
+        "links_to": "asset/01"
+      }
+    }
+  }
+}

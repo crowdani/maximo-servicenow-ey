@@ -1,0 +1,63 @@
+# Resilient Railway apps. Apply after the namespace and the `rr-maximo` secret exist (deploy/deploy.sh does all of it).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: resilient-railway
+  namespace: resilient-railway
+  labels: {app: resilient-railway}
+spec:
+  replicas: 1                       # the app keeps a 5 s in-memory cache; one replica keeps screens consistent
+  selector:
+    matchLabels: {app: resilient-railway}
+  template:
+    metadata:
+      labels: {app: resilient-railway}
+    spec:
+      containers:
+        - name: apps
+          image: image-registry.openshift-image-registry.svc:5000/resilient-railway/resilient-railway:latest
+          ports:
+            - containerPort: 8780
+          env:
+            - {name: MAXIMO_BASE_URL, valueFrom: {secretKeyRef: {name: rr-maximo, key: MAXIMO_BASE_URL}}}
+            - {name: MAXIMO_APIKEY,   valueFrom: {secretKeyRef: {name: rr-maximo, key: MAXIMO_APIKEY}}}
+            - {name: MAXIMO_SITE,     valueFrom: {secretKeyRef: {name: rr-maximo, key: MAXIMO_SITE}}}
+            - {name: MAXIMO_ORG,      valueFrom: {secretKeyRef: {name: rr-maximo, key: MAXIMO_ORG}}}
+          readinessProbe:
+            httpGet: {path: /, port: 8780}
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /, port: 8780}
+            initialDelaySeconds: 20
+            periodSeconds: 20
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+            limits: {cpu: "1", memory: 768Mi}     # the track extract is about 9 MB of JSON, held in memory
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: [ALL]}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: resilient-railway
+  namespace: resilient-railway
+  labels: {app: resilient-railway}
+spec:
+  selector: {app: resilient-railway}
+  ports:
+    - {name: http, port: 8780, targetPort: 8780}
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: resilient-railway
+  namespace: resilient-railway
+  labels: {app: resilient-railway}
+spec:
+  to: {kind: Service, name: resilient-railway}
+  port: {targetPort: http}
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect

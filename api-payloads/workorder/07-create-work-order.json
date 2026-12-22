@@ -1,0 +1,102 @@
+{
+  "call": "POST create work order from an incident",
+  "purpose": "Plan: create the emergency heat-risk WO, linked to the event, asset, job plan and permit, with hazards attached.",
+  "used_by_app": "rr.create_plan",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "wonum,status"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "description": "Heat-risk response - 9001040992 (1035)",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "worktype": "EM",
+      "wopriority": 1,
+      "jpnum": "JP-CWR-04",
+      "origrecordid": "1035",
+      "origrecordclass": "INCIDENT",
+      "schedstart": "2026-12-21T22:00:00+00:00",
+      "schedfinish": "2026-12-22T03:00:00+00:00",
+      "reportedby": "SPATEL",
+      "description_longdescription": "Planned from 1035. Option: Booked block",
+      "owner": "SPATEL",
+      "supervisor": "JREYES",
+      "plusgpermitworknum": "1006",
+      "wosafetylink": [
+        {
+          "hazardid": "RRELEC"
+        },
+        {
+          "hazardid": "RRACCESS"
+        },
+        {
+          "hazardid": "RRTRAFFC"
+        },
+        {
+          "hazardid": "RRMANHND"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-"
+    },
+    "body": {
+      "wonum": "19288",
+      "status": "WAPPR"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid": {
+        "is": "incident ticketid",
+        "links_to": "incident/02",
+        "source": "event number"
+      },
+      "origrecordclass": {
+        "is": "'INCIDENT'"
+      },
+      "assetnum": {
+        "is": "asset",
+        "links_to": "asset/01"
+      },
+      "jpnum": {
+        "is": "job plan (generates the 6 tasks automatically)",
+        "links_to": "supporting/jobplan"
+      },
+      "plusgpermitworknum": {
+        "is": "permit number",
+        "links_to": "supporting/permit-get",
+        "source": "permit lookup (supporting/permit-get)"
+      },
+      "wosafetylink[].hazardid": {
+        "is": "hazards",
+        "links_to": "asset/09 hazards[].hazardid"
+      },
+      "owner/supervisor/reportedby": {
+        "is": "person ids"
+      },
+      "wonum (response)": {
+        "is": "NEW work order number",
+        "links_to": "used in every later WO call; tasks 19289.. are created automatically",
+        "source": "response / Location href"
+      }
+    },
+    "notes": [
+      "Next: workorder/08 (labour+materials), then workorder/09 (APPR), then worklog/02 with RR-PLAN."
+    ]
+  }
+}

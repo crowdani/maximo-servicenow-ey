@@ -1,0 +1,64 @@
+{
+  "call": "GET sensor asset with meters and measurement history",
+  "purpose": "The track sensor (asset <assetnum>-S3) holds RAILTEMP and LATMOVE meters; the measurement array is the time series shown on the screens.",
+  "used_by_app": "rr.sensor",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiasset",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "assetnum=\"9001040992-S%\" and siteid=\"WALES\"",
+      "oslc.select": "assetnum,assetmeter{metername,lastreading,lastreadingdate,measurement{measuredate,measurementvalue}}",
+      "oslc.pageSize": "5"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "assetnum": "9001040992-S3",
+        "assetmeter": [
+          {
+            "lastreadingdate": "2026-12-21T18:07:10+00:00",
+            "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749",
+            "metername": "LATMOVE",
+            "lastreading": "2.7",
+            "measurement": [
+              {
+                "measuredate": "2026-12-21T13:56:16+00:00",
+                "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--/int_assetmeter/0-4749/measurement/0-2327",
+                "measurementvalue": 0.4
+              }
+            ]
+          }
+        ],
+        "href": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi1TMy9XQUxFUw--"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum '9001040992-S3'": {
+        "is": "sensor asset",
+        "links_to": "parent track section = assetnum without the '-S3' suffix"
+      },
+      "assetmeter[].metername": {
+        "is": "meter name",
+        "meaning": "RAILTEMP = rail temperature C ; LATMOVE = lateral movement mm"
+      },
+      "assetmeter[].lastreading": {
+        "is": "latest reading as a STRING",
+        "note": "cast to number"
+      },
+      "measurement[].measuredate/measurementvalue": {
+        "is": "history point"
+      }
+    }
+  }
+}

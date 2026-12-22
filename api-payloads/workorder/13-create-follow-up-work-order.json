@@ -1,0 +1,54 @@
+{
+  "call": "POST create follow-up (corrective) work order",
+  "purpose": "A defect found during work becomes a CM work order linked back to the parent WO.",
+  "used_by_app": "rr.wo_defect",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "wonum"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "description": "Follow-up: loose clip at 41+420 (19281)",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "worktype": "CM",
+      "wopriority": 2,
+      "origrecordid": "19281",
+      "origrecordclass": "WORKORDER",
+      "reportedby": "JREYES"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyOTA-"
+    },
+    "body": {
+      "wonum": "19290"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "origrecordid": {
+        "is": "PARENT work order wonum",
+        "links_to": "workorder/02 wonum"
+      },
+      "origrecordclass": {
+        "is": "'WORKORDER' (not INCIDENT)"
+      }
+    },
+    "notes": [
+      "Find follow-ups later with workorder/14."
+    ]
+  }
+}

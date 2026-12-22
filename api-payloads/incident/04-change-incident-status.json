@@ -1,0 +1,46 @@
+{
+  "call": "POST changeStatus on an incident",
+  "purpose": "Walk the incident NEW -> QUEUED -> INPROG -> RESOLVED -> CLOSED. Escalate = QUEUED, close the event = RESOLVED.",
+  "used_by_app": "rr.walk_incident, rr.decide",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzNQ--",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "status",
+      "x-method-override": "PATCH"
+    },
+    "query": {
+      "lean": "1",
+      "action": "wsmethod:changeStatus"
+    },
+    "body": {
+      "status": "QUEUED",
+      "memo": "Escalated by A. Moreno"
+    }
+  },
+  "response": {
+    "status": 204,
+    "source": "SHAPE: 204 No Content. Re-read the record to confirm status"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "incident href id",
+        "decode": "base64('INCIDENT/1035')",
+        "source": "incident/02"
+      },
+      "status": {
+        "is": "target status",
+        "ladder": "NEW,QUEUED,INPROG,RESOLVED,CLOSED (cannot skip: send each in turn)"
+      },
+      "memo": {
+        "is": "history note",
+        "limit": "50 characters"
+      }
+    }
+  }
+}

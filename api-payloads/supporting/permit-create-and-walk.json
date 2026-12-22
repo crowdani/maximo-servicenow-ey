@@ -1,0 +1,164 @@
+{
+  "call": "POST create permit then walk DRAFT > PREPCOMP > APPR > ISSUED",
+  "purpose": "Permit creation sequence (five calls on one record).",
+  "used_by_app": "rr.ensure_permit",
+  "request": {
+    "steps": [
+      {
+        "n": 1,
+        "method": "POST",
+        "url": "{{BASE}}/api/os/mxapiplusgpermitwork",
+        "headers": {
+          "apikey": "{{MAXIMO_APIKEY}}",
+          "Accept": "application/json",
+          "x-public-uri": "{{BASE}}/api",
+          "Content-Type": "application/json",
+          "properties": "permitworknum"
+        },
+        "query": {
+          "lean": "1"
+        },
+        "body": {
+          "description": "Line block for 9001040992",
+          "siteid": "WALES",
+          "orgid": "NWRAIL",
+          "assetnum": "9001040992"
+        }
+      },
+      {
+        "n": 2,
+        "method": "POST",
+        "url": "{{BASE}}/api/os/mxapiplusgpermitwork/<permitHref>?action=wsmethod:changeStatus",
+        "headers": {
+          "x-method-override": "PATCH",
+          "properties": "status"
+        },
+        "body": {
+          "status": "DRAFT",
+          "memo": "Permit"
+        }
+      },
+      {
+        "n": 3,
+        "method": "POST",
+        "url": "{{BASE}}/api/os/mxapiplusgpermitwork/<permitHref>",
+        "headers": {
+          "apikey": "{{MAXIMO_APIKEY}}",
+          "Accept": "application/json",
+          "x-public-uri": "{{BASE}}/api",
+          "Content-Type": "application/json",
+          "properties": "permitworknum",
+          "x-method-override": "PATCH",
+          "patchtype": "MERGE"
+        },
+        "query": {
+          "lean": "1"
+        },
+        "body": {
+          "permitvalidity": 4,
+          "permitunits": "HOURS",
+          "plusgperworkappr": [
+            {
+              "personid": "CROW",
+              "approved": true,
+              "signoffdate": "<ISO>",
+              "comments": "Approved"
+            }
+          ]
+        }
+      },
+      {
+        "n": 4,
+        "method": "POST",
+        "url": "{{BASE}}/api/os/mxapiplusgpermitwork/<permitHref>?action=wsmethod:changeStatus",
+        "body": {
+          "status": "PREPCOMP"
+        },
+        "then": {
+          "status": "APPR"
+        }
+      },
+      {
+        "n": 5,
+        "method": "POST",
+        "url": "{{BASE}}/api/os/mxapiplusgpermitwork/<permitHref>",
+        "headers": {
+          "apikey": "{{MAXIMO_APIKEY}}",
+          "Accept": "application/json",
+          "x-public-uri": "{{BASE}}/api",
+          "Content-Type": "application/json",
+          "properties": "permitworknum",
+          "x-method-override": "PATCH",
+          "patchtype": "MERGE"
+        },
+        "query": {
+          "lean": "1"
+        },
+        "body": {
+          "plusgperworkiss": [
+            {
+              "personid": "CROW",
+              "issued": true,
+              "signoffdate": "<ISO>",
+              "startdate": "<ISO>",
+              "finishdate": "<ISO+4h>",
+              "comments": "Issued"
+            }
+          ]
+        },
+        "then": "changeStatus ISSUED"
+      }
+    ]
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: step 1 returns permitworknum (e.g. 1006)"
+  },
+  "_annotations": {
+    "ids": {
+      "permitworknum (step 1 response)": {
+        "is": "new permit number",
+        "links_to": "wo.plusgpermitworknum"
+      },
+      "<permitHref>": {
+        "decode": "base64('NWRAIL/1006/WALES') = _TldSQUlMLzEwMDYvV0FMRVM- (key = ORGID/PERMITWORKNUM/SITEID). Easiest: use the Location header of step 1.",
+        "is": "href id of the permit"
+      },
+      "personid": {
+        "is": "approver / issuer",
+        "links_to": "person.personid"
+      }
+    }
+  },
+  "readback_sample": {
+    "source": "LIVE",
+    "body": [
+      {
+        "description": "Line block for 9001040992 (scenario)",
+        "permitvalidity": 4,
+        "permitunits": "HOURS",
+        "assetnum": "9001040992",
+        "plusgperworkiss": [
+          {
+            "localref": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-/plusgperworkiss/0-41",
+            "finishdate": "2026-12-21T22:08:10+00:00",
+            "personid": "CROW",
+            "issued": true,
+            "startdate": "2026-12-21T18:08:10+00:00"
+          }
+        ],
+        "href": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-",
+        "permitworknum": "1006",
+        "plusgperworkappr": [
+          {
+            "approved": true,
+            "signoffdate": "2026-12-21T18:08:10+00:00",
+            "localref": "{{BASE}}/api/os/mxapiplusgpermitwork/_TldSQUlMLzEwMDYvV0FMRVM-/plusgperworkappr/0-61",
+            "personid": "CROW"
+          }
+        ],
+        "status": "ISSUED"
+      }
+    ]
+  }
+}

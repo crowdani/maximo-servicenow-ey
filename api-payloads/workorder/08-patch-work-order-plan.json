@@ -1,0 +1,64 @@
+{
+  "call": "PATCH work order: planned labour and materials",
+  "purpose": "Add the plan lines to the new WO.",
+  "used_by_app": "rr.create_plan",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODg-",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "wonum",
+      "x-method-override": "PATCH",
+      "patchtype": "MERGE"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "wplabor": [
+        {
+          "craft": "TRK",
+          "laborhrs": 4.0,
+          "quantity": 6
+        }
+      ],
+      "wpmaterial": [
+        {
+          "itemnum": "BALLAST-T",
+          "itemqty": 14.0,
+          "location": "STR-CWMBACH",
+          "storelocsite": "WALES"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "SHAPE: returns {\"wonum\":\"19288\"} when properties=wonum"
+  },
+  "_annotations": {
+    "ids": {
+      "URL id": {
+        "is": "WO href id",
+        "decode": "base64('WALES/19288')",
+        "source": "Location header of workorder/07"
+      },
+      "wplabor[].craft": {
+        "is": "craft",
+        "links_to": "craft master"
+      },
+      "wpmaterial[].itemnum + location": {
+        "is": "item + storeroom",
+        "links_to": "supporting/inventory (itemnum, location)",
+        "source": "inventory call"
+      },
+      "storelocsite": {
+        "is": "site of the storeroom",
+        "value": "WALES"
+      }
+    }
+  }
+}

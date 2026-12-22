@@ -1,0 +1,51 @@
+{
+  "call": "GET assets with limit/prediction (alert board)",
+  "purpose": "Every section that holds a heat limit or prediction, for ranking alerts.",
+  "used_by_app": "rr.alerts",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiasset",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "siteid=\"WALES\"",
+      "oslc.select": "assetnum,location,assethealth,assetspec{assetattrid,numvalue,alnvalue}",
+      "oslc.pageSize": "200"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "assethealth": 100.0,
+        "assetnum": "9001040992",
+        "assetspec": [
+          {
+            "assetattrid": "RRMAXTEMP",
+            "localref": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--/assetspecclass/0-3084",
+            "numvalue": 48.0
+          }
+        ],
+        "location": "ELR-SWM2",
+        "href": "{{BASE}}/api/os/mxapiasset/_OTAwMTA0MDk5Mi9XQUxFUw--"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "track section",
+        "links_to": "call 05 sensor readings via '-S3'"
+      },
+      "assetspec RRMAXTEMP/RRPREDICTION": {
+        "is": "limit and forecast",
+        "source": "set by call 03"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "measureunitid": "MGT",
+  "description": "Million gross tonnes",
+  "abbreviation": "MGT"
+ },
+ {
+  "measureunitid": "MILES",
+  "description": "Miles",
+  "abbreviation": "mi"
+ },
+ {
+  "measureunitid": "YARDS",
+  "description": "Yards",
+  "abbreviation": "yd"
+ }
+]

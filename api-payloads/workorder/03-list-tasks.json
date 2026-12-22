@@ -1,0 +1,72 @@
+{
+  "call": "GET the tasks (steps) of a work order",
+  "purpose": "The six job-plan steps. They are separate work-order records whose `parent` is the WO.",
+  "used_by_app": "rr.wo_view",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "parent=\"19281\" and siteid=\"WALES\"",
+      "oslc.select": "wonum,taskid,description,status,parent,href",
+      "oslc.pageSize": "50",
+      "oslc.orderBy": "+taskid"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "parent": "19281",
+        "description": "Brief crew, confirm line block LB-0412 and PTS/COSS protection",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODI-",
+        "taskid": 10,
+        "wonum": "19282",
+        "status": "CLOSE"
+      },
+      {
+        "parent": "19281",
+        "description": "Inspect ballast profile and measure ballast depth at 41+300 to 41+700",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODM-",
+        "taskid": 20,
+        "wonum": "19283",
+        "status": "CLOSE"
+      },
+      {
+        "parent": "19281",
+        "description": "Top up ballast (14.2 t) and tamp",
+        "href": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODQ-",
+        "taskid": 30,
+        "wonum": "19284",
+        "status": "CLOSE"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "parent": {
+        "is": "parent WO",
+        "links_to": "wo.wonum (workorder/02)"
+      },
+      "wonum": {
+        "is": "the task's OWN number (19282...)",
+        "note": "do not confuse with parent"
+      },
+      "taskid": {
+        "is": "step number 10,20..60",
+        "links_to": "job plan task jptask"
+      },
+      "href": {
+        "is": "task record URL",
+        "use_for": "changeStatus COMP (workorder/10)",
+        "decode": "base64('WALES/19282') = _V0FMRVMvMTkyODI-"
+      }
+    }
+  }
+}

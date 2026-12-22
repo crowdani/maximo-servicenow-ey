@@ -1,0 +1,10 @@
+{
+  "permitworknum": "LB-0412",
+  "siteid": "WALES",
+  "signer": "CROW",
+  "signer_authorisations": {"plusgptwrevapp": true, "plusgperissueauth": true, "plusgperperfauth": true},
+  "validity": {"permitvalidity": 4, "permitunits": "HOURS"},
+  "approval_comment": "Approved - line block Wed 01:00-05:00, Up Main 41+200-41+950",
+  "issue_comment": "Issued for line block Wed 01:00-05:00",
+  "path": ["DRAFT", "PREPCOMP", "APPR", "ISSUED"]
+}

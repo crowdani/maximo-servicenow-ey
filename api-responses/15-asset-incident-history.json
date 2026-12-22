@@ -1,0 +1,96 @@
+{
+  "member": [
+    {
+      "status_description": "Queued",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "reportdate": "2026-12-21T18:08:11+00:00",
+      "description": "Heat buckling risk - 9001040992 (scenario)",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzNQ--",
+      "reportedby": "CROW",
+      "ticketid": "1035",
+      "status": "QUEUED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2026-12-21T14:24:09+00:00",
+      "description": "Heat buckling risk - 9001040992 (scenario)",
+      "actualfinish": "2026-12-21T17:41:27+00:00",
+      "reportedby": "CROW",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "actualstart": "2026-12-21T17:41:27+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzMg--",
+      "ticketid": "1032",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2026-12-21T13:22:35+00:00",
+      "description": "Heat buckling risk - 9001040992 (Monitor TRACK-01, illustrative)",
+      "actualfinish": "2026-12-21T14:24:06+00:00",
+      "reportedby": "CROW",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "actualstart": "2026-12-21T14:24:06+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzMQ--",
+      "ticketid": "1031",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2026-09-13T12:00:00+00:00",
+      "description": "Heat buckling risk 9001040992: TSR 20 mph 9 d (forecast breach, illustrative)",
+      "actualfinish": "2026-09-22T12:00:00+00:00",
+      "reportedby": "AMORENO",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "actualstart": "2026-09-13T12:00:00+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvSEUtTjAwOTA-",
+      "ticketid": "HE-N0090",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2026-08-27T13:00:00+00:00",
+      "description": "Heat buckling risk 9001040992: TSR 20 mph 12 d (forecast breach, illustrative)",
+      "actualfinish": "2026-09-08T13:00:00+00:00",
+      "reportedby": "AMORENO",
+      "urgency": 1,
+      "assetnum": "9001040992",
+      "actualstart": "2026-08-27T13:00:00+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvSEUtTjAwODQ-",
+      "ticketid": "HE-N0084",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2025-12-19T07:00:00+00:00",
+      "description": "Heat alert 9001040992: rail temp forecast near threshold, monitored (illustrative)",
+      "actualfinish": "2025-12-19T18:00:00+00:00",
+      "reportedby": "AMORENO",
+      "urgency": 3,
+      "assetnum": "9001040992",
+      "actualstart": "2025-12-19T07:00:00+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvSEUtTjAwNDU-",
+      "ticketid": "HE-N0045",
+      "status": "CLOSED"
+    },
+    {
+      "status_description": "Closed",
+      "reportdate": "2025-08-02T16:00:00+00:00",
+      "description": "Heat alert 9001040992: rail temp forecast near threshold, monitored (illustrative)",
+      "actualfinish": "2025-08-02T22:00:00+00:00",
+      "reportedby": "AMORENO",
+      "urgency": 3,
+      "assetnum": "9001040992",
+      "actualstart": "2025-08-02T16:00:00+00:00",
+      "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvSEUtTjAwMjc-",
+      "ticketid": "HE-N0027",
+      "status": "CLOSED"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 7
+  }
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>3 · Sam – Delivery planning</title>
+<link rel="stylesheet" href="styles.css"></head><body><div class="app">
+<div class="top"><div class="logo">ServiceNow <b>●</b> Rail Resilience Workspace</div><div class="search">Search work, crews, possessions…</div><div class="sp"></div><div class="user">Sam Patel <span class="avatar">SP</span></div></div>
+<div class="persona"><span class="pill">PERSONA 3 · Plan</span><span class="name">Sam</span><span class="role">Section Planner – safe, resourced, operationally viable delivery</span><span class="quote">“I turn urgency into a plan”</span></div>
+
+<div class="main">
+<div class="c12 page-title"><div><h1>Plan delivery for EVT-2041 · TS-1142</h1><div class="sub">Engineering requirement from Alex: inspect + ballast intervention <b>before Thu 10:00</b> (breach window opens 14:00)</div></div>
+<div class="actions"><span class="btn">Constraints</span><span class="btn primary">Create work order in Maximo</span></div></div>
+
+<div class="c12 card"><h3>Delivery options compared – auto-assembled from access, crews, materials, service impact</h3>
+<table><tr><th></th><th>Option</th><th>Meets deadline</th><th>Access</th><th>Qualified crew</th><th>Materials</th><th>Working-time</th><th>Service impact</th><th>Safety</th></tr>
+<tr class="sel"><td><b>★</b></td><td><b>A · Existing line block LB-0412<br><span class="small muted">Wed 01:00–05:00</span></b></td><td><span class="tag t-ok">YES</span></td><td><span class="tag t-ok">Booked</span></td><td><span class="tag t-ok">Crew 4 · PTS ✓</span></td><td><span class="tag t-ok">In depot</span></td><td><span class="tag t-ok">Within limits</span></td><td><span class="tag t-ok">0 extra delays</span></td><td><span class="tag t-ok">Low</span></td></tr>
+<tr><td></td><td><b>B · New emergency possession<br><span class="small muted">Tue 22:00–02:00</span></b></td><td><span class="tag t-ok">YES</span></td><td><span class="tag t-warn">New request</span></td><td><span class="tag t-warn">Overtime</span></td><td><span class="tag t-ok">In depot</span></td><td><span class="tag t-warn">Near limit</span></td><td><span class="tag t-risk">14 services</span></td><td><span class="tag t-warn">Medium</span></td></tr>
+<tr><td></td><td><b>C · Scheduled tamping WO-88231<br><span class="small muted">Fri 01:00</span></b></td><td><span class="tag t-risk">NO</span></td><td><span class="tag t-ok">Booked</span></td><td><span class="tag t-ok">OK</span></td><td><span class="tag t-warn">Awaiting</span></td><td><span class="tag t-ok">OK</span></td><td><span class="tag t-ok">0</span></td><td><span class="tag t-risk">Too late</span></td></tr></table></div>
+
+<div class="c6 card"><h3>Selected plan – Option A <span class="tag t-ok">RECOMMENDED</span></h3>
+<dl class="kv"><dt>Window</dt><dd>Wed 01:00 – 05:00 (4 h, LB-0412)</dd><dt>Labour</dt><dd>Crew 4 (Jordan + 5) · 24 labour-h</dd><dt>Materials</dt><dd>14 t ballast · 2 × rail clamps</dd><dt>Equipment</dt><dd>Tamper T-17 · Hi-rail truck</dd><dt>Service impact</dt><dd>None beyond booked block</dd><dt>Rationale</dt><dd>Meets deadline with least avoidable disruption</dd></dl>
+<div class="auto" style="margin-top:12px"><b>Automation:</b> one click creates the Maximo work order with labour, materials, schedule; ServiceNow tracks it. No repeated data entry.</div></div>
+
+<div class="c6 card"><h3>Week view – possession & crew load</h3>
+<svg viewBox="0 0 520 190" width="100%">
+<g font-size="11" fill="#5b6672"><text x="6" y="30">Mon</text><text x="6" y="62">Tue</text><text x="6" y="94">Wed</text><text x="6" y="126">Thu</text><text x="6" y="158">Fri</text></g>
+<g stroke="#dfe3e8"><line x1="50" y1="10" x2="510" y2="10"/><line x1="50" y1="42" x2="510" y2="42"/><line x1="50" y1="74" x2="510" y2="74"/><line x1="50" y1="106" x2="510" y2="106"/><line x1="50" y1="138" x2="510" y2="138"/><line x1="50" y1="170" x2="510" y2="170"/></g>
+<rect x="60" y="78" width="70" height="24" rx="4" fill="#198038"/><text x="66" y="94" font-size="11" fill="#fff">LB-0412 · Crew 4</text>
+<rect x="355" y="112" width="150" height="22" rx="4" fill="#fcf4d6" stroke="#da1e28" stroke-dasharray="4 3"/><text x="362" y="127" font-size="10" fill="#da1e28">Breach window 14:00–20:00</text>
+<rect x="60" y="144" width="70" height="22" rx="4" fill="#d0d4d8"/><text x="66" y="159" font-size="10" fill="#525252">WO-88231 (too late)</text>
+<rect x="170" y="48" width="150" height="22" rx="4" fill="#f4f4f4" stroke="#8d96a0"/><text x="176" y="63" font-size="10" fill="#525252">Other works – Crew 2</text></svg>
+<div style="margin-top:6px"><span class="tag t-ok">Crew 4 qualified</span> <span class="tag t-ok">Materials reserved</span> <span class="tag t-ok">Block confirmed</span></div></div>
+</div>
+<div class="footnav"><a href="02-alex-judge.html">← 2 Alex</a> · <a href="index.html">⌂ Journey</a> · <a href="04-jordan-deliver-mobile.html">4 Jordan · Deliver →</a></div>
+</div></body></html>

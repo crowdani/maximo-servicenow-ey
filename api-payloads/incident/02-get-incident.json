@@ -1,0 +1,61 @@
+{
+  "call": "GET one incident by ticketid",
+  "purpose": "Event detail; its href is needed for attachments (doclinks) and status changes.",
+  "used_by_app": "rr.event_bundle",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiincident",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1",
+      "oslc.where": "ticketid=\"1035\" and class=\"INCIDENT\"",
+      "oslc.select": "ticketid,ticketuid,description,description_longdescription,status,urgency,assetnum,location,reportdate,reportedby,href",
+      "oslc.pageSize": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: real response from the demo Maximo (trimmed to the fields requested)",
+    "body": [
+      {
+        "ticketuid": 452,
+        "reportdate": "2026-12-21T18:08:11+00:00",
+        "description": "Heat buckling risk - 9001040992 (scenario)",
+        "reportedby": "CROW",
+        "urgency": 1,
+        "assetnum": "9001040992",
+        "siteid": "WALES",
+        "href": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzNQ--",
+        "affectedperson": "CROW",
+        "class": "INCIDENT",
+        "ticketid": "1035",
+        "status": "QUEUED"
+      }
+    ]
+  },
+  "_annotations": {
+    "ids": {
+      "ticketid": {
+        "is": "business key shown to users",
+        "links_to": "wo.origrecordid"
+      },
+      "ticketuid": {
+        "is": "database id (452)",
+        "links_to": "doclinks meta `ownerid` when ownertable=INCIDENT (an attachment's ownerid = incident ticketuid)"
+      },
+      "href": {
+        "is": "record URL",
+        "decode": "base64('INCIDENT/1035') = _SU5DSURFTlQvMTAzNQ--",
+        "use_for": "doclinks, changeStatus, PATCH"
+      },
+      "assetnum": {
+        "is": "asset",
+        "links_to": "asset/01"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "location": "UP-MAIN",
+    "description": "Up Main line, North Route",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": null
+      }
+    ]
+  },
+  {
+    "location": "UP-MAIN-S1",
+    "description": "Up Main km 0-10",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "UP-MAIN-S2",
+    "description": "Up Main km 10-20",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "UP-MAIN-S3",
+    "description": "Up Main km 20-30",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "UP-MAIN-S4",
+    "description": "Up Main km 30-40",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  },
+  {
+    "location": "UP-MAIN-S5",
+    "description": "Up Main km 40-50",
+    "type": "OPERATING",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "status": "OPERATING",
+    "lochierarchy": [
+      {
+        "systemid": "NRTRACK",
+        "parent": "UP-MAIN"
+      }
+    ]
+  }
+]

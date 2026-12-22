@@ -1,0 +1,1 @@
+Sensor TS-1142-S3: battery 91%, last heartbeat 14 min ago.

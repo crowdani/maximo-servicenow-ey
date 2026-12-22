@@ -1,0 +1,118 @@
+{
+  "member": [
+    {
+      "description_longdescription": "Scenario created by the apps. Simulated for the 9001040992 scenario; not a real forecast or sensor. Limit 48.0 C, forecast peak 53.0 C, model probability 0.966 (logistic on the margin, not a trained model). Sensor 9001040992-S3 and permit 1005 were created for this scenario.",
+      "createdate": "2026-12-21T14:24:10+00:00",
+      "description": "Scenario created on 9001040992",
+      "orgid": "NWRAIL",
+      "createby": "CROW",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 91,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTE-",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Forecast 53C vs 48C limit, 97% model confidence",
+      "createdate": "2026-12-21T17:38:56+00:00",
+      "description": "RR-DECISION: Escalate",
+      "orgid": "NWRAIL",
+      "createby": "AMORENO",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 92,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTI-",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Plan A",
+      "createdate": "2026-12-21T17:39:21+00:00",
+      "description": "RR-PLAN: 19281 A · existing permit",
+      "orgid": "NWRAIL",
+      "createby": "SPATEL",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 93,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTM-",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "createby": "JREYES",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "createdate": "2026-12-21T17:41:14+00:00",
+      "description": "19281 work complete; signed off by Jordan Reyes",
+      "siteid": "WALES",
+      "worklogid": 98,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTg-",
+      "class": "INCIDENT",
+      "orgid": "NWRAIL",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Ballast depth restored to 160 mm; residual risk low.",
+      "createdate": "2026-12-21T17:41:17+00:00",
+      "description": "RR-REASSESS: Confirm controlled",
+      "orgid": "NWRAIL",
+      "createby": "AMORENO",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 99,
+      "href": "{{BASE}}/api/os/mxapiworklog/_OTk-",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Approved: lift the restriction",
+      "createdate": "2026-12-21T17:41:21+00:00",
+      "description": "RR-APPROVAL: Approve AR-99",
+      "orgid": "NWRAIL",
+      "createby": "MELLIS",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 100,
+      "href": "{{BASE}}/api/os/mxapiworklog/_MTAw",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Closed 19281; event resolved",
+      "createdate": "2026-12-21T17:41:25+00:00",
+      "description": "RR-CLOSURE: 19281 closed, event resolved",
+      "orgid": "NWRAIL",
+      "createby": "MELLIS",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 101,
+      "href": "{{BASE}}/api/os/mxapiworklog/_MTAx",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    },
+    {
+      "description_longdescription": "Scenario reset: the event was abandoned and the simulated records removed.",
+      "createdate": "2026-12-21T18:08:04+00:00",
+      "description": "Scenario reset",
+      "orgid": "NWRAIL",
+      "createby": "CROW",
+      "logtype": "UPDATE",
+      "recordkey": "1032",
+      "siteid": "WALES",
+      "worklogid": 103,
+      "href": "{{BASE}}/api/os/mxapiworklog/_MTAz",
+      "class": "INCIDENT",
+      "logtype_description": "Update"
+    }
+  ],
+  "responseInfo": {
+    "totalCount": 8
+  }
+}

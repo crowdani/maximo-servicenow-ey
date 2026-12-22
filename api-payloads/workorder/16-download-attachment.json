@@ -1,0 +1,33 @@
+{
+  "call": "GET attachment content",
+  "purpose": "Fetch the file bytes behind a doclink.",
+  "used_by_app": "rr.docs, wo_photo view",
+  "request": {
+    "method": "GET",
+    "url": "{{BASE}}/api/os/mxapiwodetail/_V0FMRVMvMTkyODE-/doclinks/73",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "*/*",
+      "x-public-uri": "{{BASE}}/api"
+    },
+    "query": {
+      "lean": "1"
+    }
+  },
+  "response": {
+    "status": 200,
+    "source": "LIVE: content-type text/csv; body is the raw file",
+    "headers": {
+      "content-type": "text/csv"
+    },
+    "body": "<file bytes>"
+  },
+  "_annotations": {
+    "ids": {
+      "73": {
+        "is": "docinfoid",
+        "source": "member[].href in workorder/15"
+      }
+    }
+  }
+}

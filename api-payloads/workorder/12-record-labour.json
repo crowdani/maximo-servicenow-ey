@@ -1,0 +1,79 @@
+{
+  "call": "POST create labour transaction",
+  "purpose": "Record actual hours worked by a person on the WO.",
+  "used_by_app": "rr.wo_labour",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapilabtrans",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "laborcode,refwo"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "refwo": "19281",
+      "laborcode": "NR0001",
+      "craft": "TRK",
+      "regularhrs": 4.0,
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "startdate": "2026-12-21T13:38:51+00:00",
+      "finishdate": "2026-12-21T17:38:51+00:00",
+      "transdate": "2026-12-21T17:38:51+00:00"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapilabtrans/_TlIwMDAxLzgvV0FMRVM-"
+    },
+    "body": {
+      "laborcode": "NR0001",
+      "refwo": "19281"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "refwo": {
+        "is": "work order number",
+        "links_to": "wo.wonum (workorder/02)"
+      },
+      "laborcode": {
+        "is": "worker",
+        "links_to": "supporting/labor laborcode"
+      },
+      "craft": {
+        "is": "craft the worker booked as",
+        "links_to": "labor.laborcraftrate.craft"
+      },
+      "regularhrs": {
+        "is": "hours 0-24"
+      }
+    },
+    "notes": [
+      "Read back: GET mxapilabtrans where refwo=\"19281\" (labtransid 8, laborcode NR0001, regularhrs 4.0)."
+    ]
+  },
+  "readback_sample": {
+    "request": "GET {{BASE}}/api/os/mxapilabtrans?lean=1&oslc.where=refwo=\"19281\"&oslc.select=labtransid,refwo,laborcode,craft,regularhrs,transdate,siteid",
+    "source": "LIVE",
+    "body": [
+      {
+        "regularhrs": 4.0,
+        "labtransid": 8,
+        "craft": "TRK",
+        "siteid": "WALES",
+        "href": "{{BASE}}/api/os/mxapilabtrans/_TlIwMDAxLzgvV0FMRVM-",
+        "transdate": "2026-12-21T17:38:51+00:00",
+        "refwo": "19281",
+        "laborcode": "NR0001"
+      }
+    ]
+  }
+}

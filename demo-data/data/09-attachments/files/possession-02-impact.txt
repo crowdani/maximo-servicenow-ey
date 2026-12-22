@@ -1,0 +1,1 @@
+Service impact: none beyond booked block.

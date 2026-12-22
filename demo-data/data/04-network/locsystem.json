@@ -1,0 +1,10 @@
+[
+  {
+    "systemid": "NRTRACK",
+    "description": "North Route track network",
+    "siteid": "WALES",
+    "orgid": "NWRAIL",
+    "network": false,
+    "primarysystem": true
+  }
+]

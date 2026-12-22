@@ -1,0 +1,47 @@
+[
+  {
+    "assetnum": "TS-1142",
+    "siteid": "WALES",
+    "classstructureid": "2338",
+    "assethealth": 62.0,
+    "location": "UP-MAIN-S5",
+    "methodname": null
+  },
+  {
+    "assetnum": "TS-0987",
+    "siteid": "WALES",
+    "classstructureid": "2338",
+    "assethealth": 58.0,
+    "methodname": null,
+    "location": "UP-MAIN-S1"
+  },
+  {
+    "assetnum": "TS-1201",
+    "siteid": "WALES",
+    "classstructureid": "2338",
+    "assethealth": 44.0,
+    "methodname": null,
+    "location": "UP-MAIN-S2"
+  },
+  {
+    "assetnum": "TS-0766",
+    "siteid": "WALES",
+    "classstructureid": "2338",
+    "assethealth": 76.0,
+    "methodname": null,
+    "location": "UP-MAIN-S3"
+  },
+  {
+    "assetnum": "TS-1330",
+    "siteid": "WALES",
+    "classstructureid": "2338",
+    "assethealth": 81.0,
+    "methodname": null,
+    "location": "UP-MAIN-S4"
+  },
+  {
+    "assetnum": "TS-1142-S3",
+    "siteid": "WALES",
+    "location": "UP-MAIN-S5"
+  }
+]

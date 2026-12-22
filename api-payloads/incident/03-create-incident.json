@@ -1,0 +1,60 @@
+{
+  "call": "POST create incident (raise an event)",
+  "purpose": "Raise a heat-risk event on a track section.",
+  "used_by_app": "rr.raise_event",
+  "request": {
+    "method": "POST",
+    "url": "{{BASE}}/api/os/mxapiincident",
+    "headers": {
+      "apikey": "{{MAXIMO_APIKEY}}",
+      "Accept": "application/json",
+      "x-public-uri": "{{BASE}}/api",
+      "Content-Type": "application/json",
+      "properties": "ticketid,status"
+    },
+    "query": {
+      "lean": "1"
+    },
+    "body": {
+      "class": "INCIDENT",
+      "description": "Heat buckling risk - 9001040992",
+      "assetnum": "9001040992",
+      "siteid": "WALES",
+      "orgid": "NWRAIL",
+      "urgency": 1,
+      "reportedby": "CROW"
+    }
+  },
+  "response": {
+    "status": 201,
+    "source": "SHAPE: Maximo returns 201, a Location header and (when `properties` is sent) these fields",
+    "headers": {
+      "Location": "{{BASE}}/api/os/mxapiincident/_SU5DSURFTlQvMTAzNQ--"
+    },
+    "body": {
+      "ticketid": "1035",
+      "status": "NEW"
+    }
+  },
+  "_annotations": {
+    "ids": {
+      "assetnum": {
+        "is": "affected section",
+        "links_to": "asset/01 (must exist)",
+        "source": "your alert"
+      },
+      "ticketid (response)": {
+        "is": "NEW event number",
+        "links_to": "pass as origrecordid to the work order create (workorder/07)",
+        "source": "response / Location href"
+      },
+      "reportedby": {
+        "is": "person id",
+        "links_to": "person.personid"
+      },
+      "class": {
+        "is": "constant 'INCIDENT'; use 'SR' for service requests"
+      }
+    }
+  }
+}
