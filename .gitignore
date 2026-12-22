@@ -1,5 +1,33 @@
-maximo.env
-.DS_Store
-monitor.env
-certs/
+# --- Secrets: never commit ---
+# Maximo / Monitor API keys, tokens, persona password (copy maximo.env.example to maximo.env)
+*.env
+!*.env.example
+# per-asset Monitor device tokens written by attach_track_to_monitor.py
 heat-devices.env
+# TLS material (MAS public CA, any keys)
+certs/
+*.pem
+*.key
+*.p12
+*.jks
+*.pfx
+# Bob MCP config holds API keys in server URLs/headers
+.bob/mcp.json
+# REST client private environments
+.thorclient/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Editor / OS ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Logs and scratch ---
+*.log
+nohup.out
+tmp/
